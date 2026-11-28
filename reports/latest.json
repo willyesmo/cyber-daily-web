@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T17:39:59.071696+00:00",
+  "generated": "2026-11-28T23:47:28.873069+00:00",
   "hours": 24,
   "items": [
     {
@@ -57,6 +57,17 @@
       "published": "2026-11-27T00:00:00+00:00"
     },
     {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "date": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "detail": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T17:45:59+00:00"
+    },
+    {
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "feed_id": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
@@ -68,26 +79,26 @@
       "published": "2026-11-28T15:32:49+00:00"
     },
     {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "date": "Fri, 27 Nov 2026 14:26:04 -0500",
-      "detail": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T19:26:04+00:00"
+      "title": "Gibson Hill, P.C. law firm (Houston, Texas) By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "5a154c2a44324cbaf904039c1b69be888fb19a6f597fa0eeed9940070878d616",
+      "date": "Sat, 28 Nov 2026 23:22:42 GMT",
+      "detail": "Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T23:22:42+00:00"
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "date": "Fri, 27 Nov 2026 13:57:42 -0500",
-      "detail": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T18:57:42+00:00"
+      "title": "netprevencion.app By puppeteer",
+      "url": "https://www.ransomlook.io//group/puppeteer",
+      "feed_id": "af97b1202b25423ab2152326f519229944f8259b7505e8905f934b01a286c63d",
+      "date": "Sat, 28 Nov 2026 18:17:05 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T18:17:05+00:00"
     },
     {
       "title": "Chaparral Software By rhysida",
@@ -123,26 +134,15 @@
       "published": "2026-11-28T16:17:19+00:00"
     },
     {
-      "title": "Multotec By rhysida",
-      "url": "https://www.ransomlook.io//group/rhysida",
-      "feed_id": "2b3ec54487f7bc219dbb305efd2210ffa18443770167ac6aa4736cb2c0f361ee",
-      "date": "Sat, 28 Nov 2026 14:17:53 GMT",
-      "detail": "Multotec Multotec.com (Multotec Canada, Longueuil, Quebec)259,791 files, 175.9 GB- Divorce and custody file, sworn declarations to 12/2025.- Confidential price lists and quotes 2025-2026 for 12 mine sites.- Agnico Eagle contract CAN-260-01-004; Northex/LONGi dispute; misconduct proof (WeChat).- Pan American Silver RMA incident; tax files 2022-2025. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "GAIA Group Srl (payload)",
+      "url": "https://cti.fyi/groups/payload.html",
+      "feed_id": "9183bf92c39ec720ae05ed17e14d11c6",
+      "date": "Sat, 28 Nov 2026 23:04:42 +0000",
+      "detail": "Intelligence Summary: An Italian engineering and technology company specializing in 3D laser scanning, surveying, and BIM services. Threat Syndicate: payload Claimed Victim: GAIA Group Srl Target Domain: gaiagroup.it Industry Sector: Technology Geographic Location: \ud83c\uddee\ud83c\uddf9 IT Date Discovered: 2026-11-28 23:04:42.623390 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/5668effb-68bd-453d-8466-29008b416336 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-11-28T14:17:53+00:00"
-    },
-    {
-      "title": "Servicios Integrales de Salud SiSalud By rhysida",
-      "url": "https://www.ransomlook.io//group/rhysida",
-      "feed_id": "99bc66fe300bd12269a9fbf5ce53d9cba6d0fc3a84e6ecb5ee82c1fc140467db",
-      "date": "Sat, 28 Nov 2026 14:17:52 GMT",
-      "detail": "Servicios Integrales de Salud SiSalud SiSalud is a private multi-specialty clinic in Caracas, Venezuela, providing 24/7 emergency care, outpatient consultations, laboratory and diagnostic imaging services, and surgical treatment. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-11-28T14:17:52+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-11-28T23:04:42+00:00"
     }
   ],
   "sources": [
@@ -219,8 +219,8 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 3,
-      "shown": 3,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -233,15 +233,15 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 19,
+      "recent": 18,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     }
   ]

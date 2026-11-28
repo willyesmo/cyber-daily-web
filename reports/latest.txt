@@ -1,4 +1,4 @@
-CYBER DAILY — 2026-11-28 17:39 UTC
+CYBER DAILY — 2026-11-28 23:47 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
 11 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
@@ -39,23 +39,29 @@ Uso conocido en ransomware: Unknown
 Notas de CISA: https://www.drupal.org/sa-core-2026-019 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136716
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716
 
+College Board confirms data breach after unauthorized password changes
+BleepingComputer | Research / advisory | 2026-11-28T17:45:59+00:00
+College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+
 Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
 BleepingComputer | Research / advisory | 2026-11-28T15:32:49+00:00
 Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
 
-pCloud confirms password manager hack after suspicious login alerts
-BleepingComputer | Research / advisory | 2026-11-27T19:26:04+00:00
-The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
+Gibson Hill, P.C. law firm (Houston, Texas) By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-28T23:22:42+00:00
+Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/
+https://www.ransomlook.io//group/rhysida
 
-New Boston Scientific data breach exposes personal, medical info
-BleepingComputer | Research / advisory | 2026-11-27T18:57:42+00:00
-Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]
+netprevencion.app By puppeteer
+RansomLook | Ransomware claim / observation | 2026-11-28T18:17:05+00:00
+ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/
+https://www.ransomlook.io//group/puppeteer
 
 Chaparral Software By rhysida
 RansomLook | Ransomware claim / observation | 2026-11-28T17:21:52+00:00
@@ -75,17 +81,11 @@ Director of the Immigration Bureau, get ready to resign. Please contact us as so
 CVEs: Not stated in feed
 https://www.ransomlook.io//group/hyflock
 
-Multotec By rhysida
-RansomLook | Ransomware claim / observation | 2026-11-28T14:17:53+00:00
-Multotec Multotec.com (Multotec Canada, Longueuil, Quebec)259,791 files, 175.9 GB- Divorce and custody file, sworn declarations to 12/2025.- Confidential price lists and quotes 2025-2026 for 12 mine sites.- Agnico Eagle contract CAN-260-01-004; Northex/LONGi dispute; misconduct proof (WeChat).- Pan American Silver RMA incident; tax files 2022-2025. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+GAIA Group Srl (payload)
+CTI.fyi | Ransomware claim / observation | 2026-11-28T23:04:42+00:00
+Intelligence Summary: An Italian engineering and technology company specializing in 3D laser scanning, surveying, and BIM services. Threat Syndicate: payload Claimed Victim: GAIA Group Srl Target Domain: gaiagroup.it Industry Sector: Technology Geographic Location: 🇮🇹 IT Date Discovered: 2026-11-28 23:04:42.623390 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/5668effb-68bd-453d-8466-29008b416336 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
-
-Servicios Integrales de Salud SiSalud By rhysida
-RansomLook | Ransomware claim / observation | 2026-11-28T14:17:52+00:00
-Servicios Integrales de Salud SiSalud SiSalud is a private multi-specialty clinic in Caracas, Venezuela, providing 24/7 emergency care, outpatient consultations, laboratory and diagnostic imaging services, and surgical treatment. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
+https://cti.fyi/groups/payload.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=3; shown=3; undated excluded=0
@@ -98,7 +98,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=3; shown=3; undated excluded=0
+BleepingComputer: OK; recent=2; shown=2; undated excluded=0
 SecurityWeek: OK; recent=0; shown=0; undated excluded=0
-RansomLook: OK; recent=19; shown=5; undated excluded=0
-CTI.fyi: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=18; shown=5; undated excluded=0
+CTI.fyi: OK; recent=1; shown=1; undated excluded=0

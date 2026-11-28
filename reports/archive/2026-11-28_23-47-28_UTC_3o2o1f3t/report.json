@@ -1,0 +1,248 @@
+{
+  "generated": "2026-11-28T23:47:28.873069+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705",
+      "date": "2026-11-27",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "OSGeo",
+        "Producto": "GeoServer",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-11-30",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+      },
+      "source": "CISA KEV",
+      "published": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243",
+      "date": "2026-11-27",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "OSGeo",
+        "Producto": "GeoServer",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-11-30",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+      },
+      "source": "CISA KEV",
+      "published": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716",
+      "date": "2026-11-27",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Drupal",
+        "Producto": "Core",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-11-30",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.drupal.org/sa-core-2026-019 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+      },
+      "source": "CISA KEV",
+      "published": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "date": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "detail": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T17:45:59+00:00"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "date": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "detail": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T15:32:49+00:00"
+    },
+    {
+      "title": "Gibson Hill, P.C. law firm (Houston, Texas) By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "5a154c2a44324cbaf904039c1b69be888fb19a6f597fa0eeed9940070878d616",
+      "date": "Sat, 28 Nov 2026 23:22:42 GMT",
+      "detail": "Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T23:22:42+00:00"
+    },
+    {
+      "title": "netprevencion.app By puppeteer",
+      "url": "https://www.ransomlook.io//group/puppeteer",
+      "feed_id": "af97b1202b25423ab2152326f519229944f8259b7505e8905f934b01a286c63d",
+      "date": "Sat, 28 Nov 2026 18:17:05 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T18:17:05+00:00"
+    },
+    {
+      "title": "Chaparral Software By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "065f40188fb49c10930ee3b205fb64803a3a7923603f748b3f36d00d76fa4a8e",
+      "date": "Sat, 28 Nov 2026 17:21:52 GMT",
+      "detail": "Chaparral Software Chaparral Software is an independent AI diagnostics and consulting firm based in Agoura Hills, California, providing technical due diligence and audits of AI initiatives. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T17:21:52+00:00"
+    },
+    {
+      "title": "Decor-rest Furniture By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "b81e5482f5d53fb7d0a9bfd36913d218905164cb26b41cd33cc66eaf0f2c2d87",
+      "date": "Sat, 28 Nov 2026 16:17:42 GMT",
+      "detail": "Furniture Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T16:17:42+00:00"
+    },
+    {
+      "title": "Dirjen Imigrasi Hendarsam Marantoko membantah By hyflock",
+      "url": "https://www.ransomlook.io//group/hyflock",
+      "feed_id": "7918f4b7d4d303c1b70ee2f3ab3f2d81b840691ea9250c5435ffb5f503c8c1fe",
+      "date": "Sat, 28 Nov 2026 16:17:19 GMT",
+      "detail": "Director of the Immigration Bureau, get ready to resign. Please contact us as soon as possible to resolve this matter. KODE_KEWARGANEGARAAN,KODE_JENIS_IDENTITAS,JENIS_IDENTITAS,NIK,TANGGAL_LAHIR,TEMPAT_LAHIR,KODE_JENIS_KELAMIN,JENIS_KELAMIN,KODE_STATUS_SIPIL,STATUS_SIPIL,NAMA_LENGKAP,NAMA_DI_PASPOR,ALAMAT_DOMISILI,PROVINSI_DOMISILI,KABUPATEN_DOMISILI,KECAMATAN_DOMISILI,EMAIL,NO_HP,KODE_PEKERJAAN,PEKERJAAN,KODE_JABATAN,JABATAN,KODE_INSTANSI,INSTANSI,KODE_BILLING,KODE_METODE_PEMBAYARAN,METODE_PEMBAYARAN,NTB,NTPN,MATA_UANG,TOTAL_BIAYA,TANGGAL_TRANSAKSI,STATUS_BILLING,KODE_PERMOHONAN,ID_SATUAN_KERJA,TAHUN_PERMOHONAN,TANGGAL_PERMOHONAN,KODE_JENIS_PERMOHONAN,JENIS_PERMOHONAN,KODE_JENIS_PASPOR,JENIS_PASPOR,KODE_JENIS_DOKUMEN,JENIS_DOKUMEN,KODE_TUJUAN_PERJALANAN,TUJUAN_PERJALANAN,KODE_ALASAN_PERJALANAN,ALASAN_PERJALANAN,KODE_TAHAPAN,TAHAPAN,KODE_STATUS_KEPUTUSAN,STATUS_KEPUTUSAN,PEMBUATAN_KEPUTUSAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,NO_PASPOR_LAMA,BMS_ID,TANGGAL_BIOMETRIK,NAMA_SATUAN_KERJA,NAMA_INDUK_SATUAN_KERJA,PROVINSI_SATUAN_KERJA,KABUPATEN_SATUAN_KERJA,KECAMATAN_SATUAN_KERJA,KODE_CHANNEL,CHANNEL,KODE_JENIS_LAYANAN,JENIS_LAYANAN,KODE_REGISTER,NO_SERIAL_NUMBER,TEMPAT_DIKELUARKAN_IDENTITAS,TANGGAL_DIKELUARKAN_IDENTITAS,ID_TKI,NO_BERITA_ACARA,NO_REKOMENDASI_KEMENAG,NO_REKOMENDASI_KEMNAKER,TANGGAL_PEMBATALAN,ALASAN_PEMBATALAN,TANGGAL_PENANGGUHAN,MASA_PENANGGUHAN,TANGGAL_PENCABUTAN,ALASAN_PENCABUTAN,FORMDATE,PAIDTIMESTAMP,MODIFIEDTIMESTAMP,SOURCE_DATA NIK,NAMA_LENGKAP,NAMA_DI_PASPOR,TEMPAT_LAHIR,TANGGAL_LAHIR,JENIS_KELAMIN,ALAMAT_DOMISILI,KECAMATAN_DOMISILI,KABUPATEN_DOMISILI,PROVINSI_DOMISILI,PEKERJAAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,EMAIL,NO_HP,JENIS_PASPOR,KODE_PERMOHONAN,BMS_ID Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T16:17:19+00:00"
+    },
+    {
+      "title": "GAIA Group Srl (payload)",
+      "url": "https://cti.fyi/groups/payload.html",
+      "feed_id": "9183bf92c39ec720ae05ed17e14d11c6",
+      "date": "Sat, 28 Nov 2026 23:04:42 +0000",
+      "detail": "Intelligence Summary: An Italian engineering and technology company specializing in 3D laser scanning, surveying, and BIM services. Threat Syndicate: payload Claimed Victim: GAIA Group Srl Target Domain: gaiagroup.it Industry Sector: Technology Geographic Location: \ud83c\uddee\ud83c\uddf9 IT Date Discovered: 2026-11-28 23:04:42.623390 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/5668effb-68bd-453d-8466-29008b416336 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-11-28T23:04:42+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 18,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    }
+  ]
+}
