@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T08:08:28.050411+00:00",
+  "generated": "2026-11-28T17:39:59.071696+00:00",
   "hours": 24,
   "items": [
     {
@@ -57,6 +57,17 @@
       "published": "2026-11-27T00:00:00+00:00"
     },
     {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "date": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "detail": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T15:32:49+00:00"
+    },
+    {
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
       "feed_id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -79,114 +90,59 @@
       "published": "2026-11-27T18:57:42+00:00"
     },
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "date": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "detail": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T17:06:13+00:00"
+      "title": "Chaparral Software By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "065f40188fb49c10930ee3b205fb64803a3a7923603f748b3f36d00d76fa4a8e",
+      "date": "Sat, 28 Nov 2026 17:21:52 GMT",
+      "detail": "Chaparral Software Chaparral Software is an independent AI diagnostics and consulting firm based in Agoura Hills, California, providing technical due diligence and audits of AI initiatives. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-28T17:21:52+00:00"
     },
     {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "date": "Fri, 27 Nov 2026 10:09:40 -0500",
-      "detail": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T15:09:40+00:00"
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "date": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "detail": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T15:00:10+00:00"
-    },
-    {
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "feed_id": "https://www.securityweek.com/?p=51100",
-      "date": "Fri, 27 Nov 2026 11:00:00 +0000",
-      "detail": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T11:00:00+00:00"
-    },
-    {
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "feed_id": "https://www.securityweek.com/?p=51104",
-      "date": "Fri, 27 Nov 2026 09:30:54 +0000",
-      "detail": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T09:30:54+00:00"
-    },
-    {
-      "title": "Thomas More University of Applied Sciences By qilin",
+      "title": "Decor-rest Furniture By qilin",
       "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "73634bf7685978b8647436add0e5e612ed58efb311474a862dde468f62de0254",
-      "date": "Sat, 28 Nov 2026 04:17:22 GMT",
-      "detail": "Education Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "b81e5482f5d53fb7d0a9bfd36913d218905164cb26b41cd33cc66eaf0f2c2d87",
+      "date": "Sat, 28 Nov 2026 16:17:42 GMT",
+      "detail": "Furniture Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-11-28T04:17:22+00:00"
+      "published": "2026-11-28T16:17:42+00:00"
     },
     {
-      "title": "Delco Trailers By anubis",
-      "url": "https://www.ransomlook.io//group/anubis",
-      "feed_id": "e6c9e1e1ace4b76fefc2e03253c49877ddeb26d21d3e247ba7623bbbe5c18ff9",
-      "date": "Fri, 27 Nov 2026 23:21:36 GMT",
-      "detail": "Steel trailer manufacturer data breach. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Dirjen Imigrasi Hendarsam Marantoko membantah By hyflock",
+      "url": "https://www.ransomlook.io//group/hyflock",
+      "feed_id": "7918f4b7d4d303c1b70ee2f3ab3f2d81b840691ea9250c5435ffb5f503c8c1fe",
+      "date": "Sat, 28 Nov 2026 16:17:19 GMT",
+      "detail": "Director of the Immigration Bureau, get ready to resign. Please contact us as soon as possible to resolve this matter. KODE_KEWARGANEGARAAN,KODE_JENIS_IDENTITAS,JENIS_IDENTITAS,NIK,TANGGAL_LAHIR,TEMPAT_LAHIR,KODE_JENIS_KELAMIN,JENIS_KELAMIN,KODE_STATUS_SIPIL,STATUS_SIPIL,NAMA_LENGKAP,NAMA_DI_PASPOR,ALAMAT_DOMISILI,PROVINSI_DOMISILI,KABUPATEN_DOMISILI,KECAMATAN_DOMISILI,EMAIL,NO_HP,KODE_PEKERJAAN,PEKERJAAN,KODE_JABATAN,JABATAN,KODE_INSTANSI,INSTANSI,KODE_BILLING,KODE_METODE_PEMBAYARAN,METODE_PEMBAYARAN,NTB,NTPN,MATA_UANG,TOTAL_BIAYA,TANGGAL_TRANSAKSI,STATUS_BILLING,KODE_PERMOHONAN,ID_SATUAN_KERJA,TAHUN_PERMOHONAN,TANGGAL_PERMOHONAN,KODE_JENIS_PERMOHONAN,JENIS_PERMOHONAN,KODE_JENIS_PASPOR,JENIS_PASPOR,KODE_JENIS_DOKUMEN,JENIS_DOKUMEN,KODE_TUJUAN_PERJALANAN,TUJUAN_PERJALANAN,KODE_ALASAN_PERJALANAN,ALASAN_PERJALANAN,KODE_TAHAPAN,TAHAPAN,KODE_STATUS_KEPUTUSAN,STATUS_KEPUTUSAN,PEMBUATAN_KEPUTUSAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,NO_PASPOR_LAMA,BMS_ID,TANGGAL_BIOMETRIK,NAMA_SATUAN_KERJA,NAMA_INDUK_SATUAN_KERJA,PROVINSI_SATUAN_KERJA,KABUPATEN_SATUAN_KERJA,KECAMATAN_SATUAN_KERJA,KODE_CHANNEL,CHANNEL,KODE_JENIS_LAYANAN,JENIS_LAYANAN,KODE_REGISTER,NO_SERIAL_NUMBER,TEMPAT_DIKELUARKAN_IDENTITAS,TANGGAL_DIKELUARKAN_IDENTITAS,ID_TKI,NO_BERITA_ACARA,NO_REKOMENDASI_KEMENAG,NO_REKOMENDASI_KEMNAKER,TANGGAL_PEMBATALAN,ALASAN_PEMBATALAN,TANGGAL_PENANGGUHAN,MASA_PENANGGUHAN,TANGGAL_PENCABUTAN,ALASAN_PENCABUTAN,FORMDATE,PAIDTIMESTAMP,MODIFIEDTIMESTAMP,SOURCE_DATA NIK,NAMA_LENGKAP,NAMA_DI_PASPOR,TEMPAT_LAHIR,TANGGAL_LAHIR,JENIS_KELAMIN,ALAMAT_DOMISILI,KECAMATAN_DOMISILI,KABUPATEN_DOMISILI,PROVINSI_DOMISILI,PEKERJAAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,EMAIL,NO_HP,JENIS_PASPOR,KODE_PERMOHONAN,BMS_ID Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-11-27T23:21:36+00:00"
+      "published": "2026-11-28T16:17:19+00:00"
     },
     {
-      "title": "Samlut and Company, P.A. By inc ransom",
-      "url": "https://www.ransomlook.io//group/inc%20ransom",
-      "feed_id": "53d4dbb13b939a3213b148be8a4231ae367f18dd547d9496854febf40e2cc503",
-      "date": "Fri, 27 Nov 2026 23:16:58 GMT",
-      "detail": "Samlut & Company, PA is an American accounting and auditing firm founded in 1997. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Multotec By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "2b3ec54487f7bc219dbb305efd2210ffa18443770167ac6aa4736cb2c0f361ee",
+      "date": "Sat, 28 Nov 2026 14:17:53 GMT",
+      "detail": "Multotec Multotec.com (Multotec Canada, Longueuil, Quebec)259,791 files, 175.9 GB- Divorce and custody file, sworn declarations to 12/2025.- Confidential price lists and quotes 2025-2026 for 12 mine sites.- Agnico Eagle contract CAN-260-01-004; Northex/LONGi dispute; misconduct proof (WeChat).- Pan American Silver RMA incident; tax files 2022-2025. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-11-27T23:16:58+00:00"
+      "published": "2026-11-28T14:17:53+00:00"
     },
     {
-      "title": "Cinelandia S.p.A By inc ransom",
-      "url": "https://www.ransomlook.io//group/inc%20ransom",
-      "feed_id": "f5a56f12370917d0c9a90834261ecbec6afe98923fec6daeebca0d3a103aff55",
-      "date": "Fri, 27 Nov 2026 22:21:50 GMT",
-      "detail": "Cinelandia S.p.A. is an Italian company that owns a large chain of modern multiplex cinemas and entertainment centers. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Servicios Integrales de Salud SiSalud By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "99bc66fe300bd12269a9fbf5ce53d9cba6d0fc3a84e6ecb5ee82c1fc140467db",
+      "date": "Sat, 28 Nov 2026 14:17:52 GMT",
+      "detail": "Servicios Integrales de Salud SiSalud SiSalud is a private multi-specialty clinic in Caracas, Venezuela, providing 24/7 emergency care, outpatient consultations, laboratory and diagnostic imaging services, and surgical treatment. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-11-27T22:21:50+00:00"
-    },
-    {
-      "title": "Brit Ltd / Brit Insurance (britinsurance.com) By inc ransom",
-      "url": "https://www.ransomlook.io//group/inc%20ransom",
-      "feed_id": "2997f75f5e883bd212c8ce84b1167438a5a143aff1324a5fa4b57aac07d010b8",
-      "date": "Fri, 27 Nov 2026 17:26:22 GMT",
-      "detail": "Brit Group Holdings Limited is a large international group operating in the commercial insurance and reinsurance sector, with its headquarters in London, United Kingdom. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-11-27T17:26:22+00:00"
+      "published": "2026-11-28T14:17:52+00:00"
     }
   ],
   "sources": [
@@ -263,15 +219,15 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 10,
-      "shown": 5,
+      "recent": 3,
+      "shown": 3,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {

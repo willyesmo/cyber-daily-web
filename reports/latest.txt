@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-11-28 08:08 UTC
+CYBER DAILY — 2026-11-28 17:39 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-15 entries selected. Feed excerpts, not full-article or AI analysis.
+11 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability
@@ -39,6 +39,12 @@ Uso conocido en ransomware: Unknown
 Notas de CISA: https://www.drupal.org/sa-core-2026-019 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136716
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716
 
+Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+BleepingComputer | Research / advisory | 2026-11-28T15:32:49+00:00
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+
 pCloud confirms password manager hack after suspicious login alerts
 BleepingComputer | Research / advisory | 2026-11-27T19:26:04+00:00
 The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
@@ -51,65 +57,35 @@ Medical technology company Boston Scientific is sending data breach notices to i
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/
 
-Unpatched Cacti zero-day with public PoC gives remote code execution
-BleepingComputer | Research / advisory | 2026-11-27T17:06:13+00:00
-A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]
+Chaparral Software By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-28T17:21:52+00:00
+Chaparral Software Chaparral Software is an independent AI diagnostics and consulting firm based in Agoura Hills, California, providing technical due diligence and audits of AI initiatives. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/
+https://www.ransomlook.io//group/rhysida
 
-US Air Force cloud platform reportedly hacked in latest federal breach
-BleepingComputer | Research / advisory | 2026-11-27T15:09:40+00:00
-Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/
-
-Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
-BleepingComputer | Research / advisory | 2026-11-27T15:00:10+00:00
-Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/
-
-In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities
-SecurityWeek | Research / advisory | 2026-11-27T11:00:00+00:00
-Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek .
-CVEs: Not stated in feed
-https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
-
-100,000 Potentially Impacted by Colorado Data Breach
-SecurityWeek | Research / advisory | 2026-11-27T09:30:54+00:00
-Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .
-CVEs: Not stated in feed
-https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/
-
-Thomas More University of Applied Sciences By qilin
-RansomLook | Ransomware claim / observation | 2026-11-28T04:17:22+00:00
-Education Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Decor-rest Furniture By qilin
+RansomLook | Ransomware claim / observation | 2026-11-28T16:17:42+00:00
+Furniture Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
 https://www.ransomlook.io//group/qilin
 
-Delco Trailers By anubis
-RansomLook | Ransomware claim / observation | 2026-11-27T23:21:36+00:00
-Steel trailer manufacturer data breach. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Dirjen Imigrasi Hendarsam Marantoko membantah By hyflock
+RansomLook | Ransomware claim / observation | 2026-11-28T16:17:19+00:00
+Director of the Immigration Bureau, get ready to resign. Please contact us as soon as possible to resolve this matter. KODE_KEWARGANEGARAAN,KODE_JENIS_IDENTITAS,JENIS_IDENTITAS,NIK,TANGGAL_LAHIR,TEMPAT_LAHIR,KODE_JENIS_KELAMIN,JENIS_KELAMIN,KODE_STATUS_SIPIL,STATUS_SIPIL,NAMA_LENGKAP,NAMA_DI_PASPOR,ALAMAT_DOMISILI,PROVINSI_DOMISILI,KABUPATEN_DOMISILI,KECAMATAN_DOMISILI,EMAIL,NO_HP,KODE_PEKERJAAN,PEKERJAAN,KODE_JABATAN,JABATAN,KODE_INSTANSI,INSTANSI,KODE_BILLING,KODE_METODE_PEMBAYARAN,METODE_PEMBAYARAN,NTB,NTPN,MATA_UANG,TOTAL_BIAYA,TANGGAL_TRANSAKSI,STATUS_BILLING,KODE_PERMOHONAN,ID_SATUAN_KERJA,TAHUN_PERMOHONAN,TANGGAL_PERMOHONAN,KODE_JENIS_PERMOHONAN,JENIS_PERMOHONAN,KODE_JENIS_PASPOR,JENIS_PASPOR,KODE_JENIS_DOKUMEN,JENIS_DOKUMEN,KODE_TUJUAN_PERJALANAN,TUJUAN_PERJALANAN,KODE_ALASAN_PERJALANAN,ALASAN_PERJALANAN,KODE_TAHAPAN,TAHAPAN,KODE_STATUS_KEPUTUSAN,STATUS_KEPUTUSAN,PEMBUATAN_KEPUTUSAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,NO_PASPOR_LAMA,BMS_ID,TANGGAL_BIOMETRIK,NAMA_SATUAN_KERJA,NAMA_INDUK_SATUAN_KERJA,PROVINSI_SATUAN_KERJA,KABUPATEN_SATUAN_KERJA,KECAMATAN_SATUAN_KERJA,KODE_CHANNEL,CHANNEL,KODE_JENIS_LAYANAN,JENIS_LAYANAN,KODE_REGISTER,NO_SERIAL_NUMBER,TEMPAT_DIKELUARKAN_IDENTITAS,TANGGAL_DIKELUARKAN_IDENTITAS,ID_TKI,NO_BERITA_ACARA,NO_REKOMENDASI_KEMENAG,NO_REKOMENDASI_KEMNAKER,TANGGAL_PEMBATALAN,ALASAN_PEMBATALAN,TANGGAL_PENANGGUHAN,MASA_PENANGGUHAN,TANGGAL_PENCABUTAN,ALASAN_PENCABUTAN,FORMDATE,PAIDTIMESTAMP,MODIFIEDTIMESTAMP,SOURCE_DATA NIK,NAMA_LENGKAP,NAMA_DI_PASPOR,TEMPAT_LAHIR,TANGGAL_LAHIR,JENIS_KELAMIN,ALAMAT_DOMISILI,KECAMATAN_DOMISILI,KABUPATEN_DOMISILI,PROVINSI_DOMISILI,PEKERJAAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,EMAIL,NO_HP,JENIS_PASPOR,KODE_PERMOHONAN,BMS_ID Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/anubis
+https://www.ransomlook.io//group/hyflock
 
-Samlut and Company, P.A. By inc ransom
-RansomLook | Ransomware claim / observation | 2026-11-27T23:16:58+00:00
-Samlut & Company, PA is an American accounting and auditing firm founded in 1997. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Multotec By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-28T14:17:53+00:00
+Multotec Multotec.com (Multotec Canada, Longueuil, Quebec)259,791 files, 175.9 GB- Divorce and custody file, sworn declarations to 12/2025.- Confidential price lists and quotes 2025-2026 for 12 mine sites.- Agnico Eagle contract CAN-260-01-004; Northex/LONGi dispute; misconduct proof (WeChat).- Pan American Silver RMA incident; tax files 2022-2025. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/inc%20ransom
+https://www.ransomlook.io//group/rhysida
 
-Cinelandia S.p.A By inc ransom
-RansomLook | Ransomware claim / observation | 2026-11-27T22:21:50+00:00
-Cinelandia S.p.A. is an Italian company that owns a large chain of modern multiplex cinemas and entertainment centers. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Servicios Integrales de Salud SiSalud By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-28T14:17:52+00:00
+Servicios Integrales de Salud SiSalud SiSalud is a private multi-specialty clinic in Caracas, Venezuela, providing 24/7 emergency care, outpatient consultations, laboratory and diagnostic imaging services, and surgical treatment. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/inc%20ransom
-
-Brit Ltd / Brit Insurance (britinsurance.com) By inc ransom
-RansomLook | Ransomware claim / observation | 2026-11-27T17:26:22+00:00
-Brit Group Holdings Limited is a large international group operating in the commercial insurance and reinsurance sector, with its headquarters in London, United Kingdom. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/inc%20ransom
+https://www.ransomlook.io//group/rhysida
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=3; shown=3; undated excluded=0
@@ -122,7 +98,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=10; shown=5; undated excluded=0
-SecurityWeek: OK; recent=2; shown=2; undated excluded=0
+BleepingComputer: OK; recent=3; shown=3; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
 RansomLook: OK; recent=19; shown=5; undated excluded=0
 CTI.fyi: OK; recent=0; shown=0; undated excluded=0
