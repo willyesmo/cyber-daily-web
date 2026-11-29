@@ -1,0 +1,86 @@
+CYBER DAILY — 2026-11-29 17:59 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+11 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)
+SANS Internet Storm Center | Research / advisory | 2026-11-29T09:24:12+00:00
+The "SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice" is now open and can be found here.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33544
+
+&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)
+SANS Internet Storm Center | Research / advisory | 2026-11-29T09:23:32+00:00
+YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33542
+
+Wireshark 4.6.10 Released, (Sun, Nov 29th)
+SANS Internet Storm Center | Research / advisory | 2026-11-29T09:21:14+00:00
+Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33540
+
+New Balance Japan suffers breach exposing 3.7 million customer records
+BleepingComputer | Research / advisory | 2026-11-29T15:16:42+00:00
+New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/
+
+Webz.io launches self-service dark web APIs with free monthly credits
+BleepingComputer | Research / advisory | 2026-11-29T14:20:29+00:00
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/
+
+Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted
+SecurityWeek | Research / advisory | 2026-11-29T08:30:58+00:00
+The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/
+
+Illinois Telephone By qilin
+RansomLook | Ransomware claim / observation | 2026-11-29T17:21:37+00:00
+Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Garcia Law, LLC By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-29T14:22:49+00:00
+Garcia Law, LLC 504,228 files, 669.4 GB- Grand jury subpoena returns: bank statements, checks, SSNs, 30+ full cards.- DEA and Homeland Security files: marijuana grows, leases, interviews.- Indictments, trial binders, inmate psychosocial assessments.- Internal affairs files of 30+ police officers.- Sealed grand-jury material More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+Ghana Civil Aviation Authority By eclipse
+RansomLook | Ransomware claim / observation | 2026-11-29T14:22:23+00:00
+Established in 1986, the Ghana Civil Aviation Authority (GCAA) is the regulatory agency for air transport in Ghana. We license air transport operations, maintain oversight of aviation safety and security, as well as provide air navigation services within the Accra Flight Information Region (FIR), which comprises the airspace of Ghana and a large area over the Atlantic Ocean in the Gulf of Guinea. We are also responsible for consumer protection and the promotion of the development of Ghanas air transport sector. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/eclipse
+
+Foxxcon By whitearmor
+RansomLook | Ransomware claim / observation | 2026-11-29T13:19:10+00:00
+Greetings, Foxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue was approximately NT$8.1 trillion (about US$257.2 billion). We hold Foxconn's HR and recruitment backbone: 205,512 candidate records with Chinese national IDs (身份证号), 1,546 full employee identities (empNo, name, ID card, phone, unit, role), 19,734 supplier rows, 236,580 factory station-pass records, 751 bidding sessions with configs, and employee vehicle records with home addresses, 30,120 files, 12GB. Our demand is $15,000,000 in BTC, instructions to follow by email. If you do not receive the instructions, you can find our contact information below: SESSION: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/whitearmor
+
+Unknown - China By vexy
+RansomLook | Ransomware claim / observation | 2026-11-29T11:18:58+00:00
+No description. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/vexy
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=2; shown=2; undated excluded=0
+SecurityWeek: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=14; shown=5; undated excluded=0
+CTI.fyi: OK; recent=0; shown=0; undated excluded=0

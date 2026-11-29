@@ -1,0 +1,227 @@
+{
+  "generated": "2026-11-29T17:59:33.217273+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33544",
+      "feed_id": "https://isc.sans.edu/diary/rss/33544",
+      "date": "Sun, 29 Nov 2026 09:24:12 GMT",
+      "detail": "The \"SANS 2026 Holiday Hack Challenge\u00e2\u201e\u00a2: The Pyramid on the Ice\" is now open and can be found here.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-11-29T09:24:12+00:00"
+    },
+    {
+      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33542",
+      "feed_id": "https://isc.sans.edu/diary/rss/33542",
+      "date": "Sun, 29 Nov 2026 09:23:32 GMT",
+      "detail": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-11-29T09:23:32+00:00"
+    },
+    {
+      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33540",
+      "feed_id": "https://isc.sans.edu/diary/rss/33540",
+      "date": "Sun, 29 Nov 2026 09:21:14 GMT",
+      "detail": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-11-29T09:21:14+00:00"
+    },
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "date": "Sun, 29 Nov 2026 10:16:42 -0500",
+      "detail": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-11-29T15:16:42+00:00"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "date": "Sun, 29 Nov 2026 09:20:29 -0500",
+      "detail": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-11-29T14:20:29+00:00"
+    },
+    {
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "feed_id": "https://www.securityweek.com/?p=51107",
+      "date": "Sun, 29 Nov 2026 08:30:58 +0000",
+      "detail": "The incident is under investigation with the White House\u2019s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-11-29T08:30:58+00:00"
+    },
+    {
+      "title": "Illinois Telephone By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "6ed9dfcd37a435bdb6a76e52c29293011d0a226f7287b5829d169d0a90926b24",
+      "date": "Sun, 29 Nov 2026 17:21:37 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-29T17:21:37+00:00"
+    },
+    {
+      "title": "Garcia Law, LLC By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "9fb14cd7e999348fd3cf71ca52b3d3307e2490a3d0d026222a9cdcbcc67876eb",
+      "date": "Sun, 29 Nov 2026 14:22:49 GMT",
+      "detail": "Garcia Law, LLC 504,228 files, 669.4 GB- Grand jury subpoena returns: bank statements, checks, SSNs, 30+ full cards.- DEA and Homeland Security files: marijuana grows, leases, interviews.- Indictments, trial binders, inmate psychosocial assessments.- Internal affairs files of 30+ police officers.- Sealed grand-jury material More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-29T14:22:49+00:00"
+    },
+    {
+      "title": "Ghana Civil Aviation Authority By eclipse",
+      "url": "https://www.ransomlook.io//group/eclipse",
+      "feed_id": "76d0f083bb8bdfcdb9bd500fe830cbf7d36931d10112df44daf03bb7de633352",
+      "date": "Sun, 29 Nov 2026 14:22:23 GMT",
+      "detail": "Established in 1986, the Ghana Civil Aviation Authority (GCAA) is the regulatory agency for air transport in Ghana. We license air transport operations, maintain oversight of aviation safety and security, as well as provide air navigation services within the Accra Flight Information Region (FIR), which comprises the airspace of Ghana and a large area over the Atlantic Ocean in the Gulf of Guinea. We are also responsible for consumer protection and the promotion of the development of Ghanas air transport sector. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-29T14:22:23+00:00"
+    },
+    {
+      "title": "Foxxcon By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "71cfb305d3eb4d46efb09f77ac01766f2e6d734b1c8ec73abca8fc1f9d28b148",
+      "date": "Sun, 29 Nov 2026 13:19:10 GMT",
+      "detail": "Greetings, Foxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue was approximately NT$8.1 trillion (about US$257.2 billion). We hold Foxconn's HR and recruitment backbone: 205,512 candidate records with Chinese national IDs (\u8eab\u4efd\u8bc1\u53f7), 1,546 full employee identities (empNo, name, ID card, phone, unit, role), 19,734 supplier rows, 236,580 factory station-pass records, 751 bidding sessions with configs, and employee vehicle records with home addresses, 30,120 files, 12GB. Our demand is $15,000,000 in BTC, instructions to follow by email. If you do not receive the instructions, you can find our contact information below: SESSION: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-29T13:19:10+00:00"
+    },
+    {
+      "title": "Unknown - China By vexy",
+      "url": "https://www.ransomlook.io//group/vexy",
+      "feed_id": "94fdcde76ffc345955abe47dbc2bf7e884e95e9761da28bf0c5cae3447f03c4f",
+      "date": "Sun, 29 Nov 2026 11:18:58 GMT",
+      "detail": "No description. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-11-29T11:18:58+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 14,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    }
+  ]
+}
