@@ -1,0 +1,62 @@
+CYBER DAILY — 2026-11-29 07:44 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+7 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+College Board confirms data breach after unauthorized password changes
+BleepingComputer | Research / advisory | 2026-11-28T17:45:59+00:00
+College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+
+Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+BleepingComputer | Research / advisory | 2026-11-28T15:32:49+00:00
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+
+Gibson Hill, P.C. law firm (Houston, Texas) By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-28T23:22:42+00:00
+Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,000 settlement, Pradaxa grid.- CFA: 33% fee before suit, 40% after. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+netprevencion.app By puppeteer
+RansomLook | Ransomware claim / observation | 2026-11-28T18:17:05+00:00
+ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/puppeteer
+
+Chaparral Software By rhysida
+RansomLook | Ransomware claim / observation | 2026-11-28T17:21:52+00:00
+Chaparral Software Chaparral Software is an independent AI diagnostics and consulting firm based in Agoura Hills, California, providing technical due diligence and audits of AI initiatives. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+Decor-rest Furniture By qilin
+RansomLook | Ransomware claim / observation | 2026-11-28T16:17:42+00:00
+Furniture Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Dirjen Imigrasi Hendarsam Marantoko membantah By hyflock
+RansomLook | Ransomware claim / observation | 2026-11-28T16:17:19+00:00
+Director of the Immigration Bureau, get ready to resign. Please contact us as soon as possible to resolve this matter. KODE_KEWARGANEGARAAN,KODE_JENIS_IDENTITAS,JENIS_IDENTITAS,NIK,TANGGAL_LAHIR,TEMPAT_LAHIR,KODE_JENIS_KELAMIN,JENIS_KELAMIN,KODE_STATUS_SIPIL,STATUS_SIPIL,NAMA_LENGKAP,NAMA_DI_PASPOR,ALAMAT_DOMISILI,PROVINSI_DOMISILI,KABUPATEN_DOMISILI,KECAMATAN_DOMISILI,EMAIL,NO_HP,KODE_PEKERJAAN,PEKERJAAN,KODE_JABATAN,JABATAN,KODE_INSTANSI,INSTANSI,KODE_BILLING,KODE_METODE_PEMBAYARAN,METODE_PEMBAYARAN,NTB,NTPN,MATA_UANG,TOTAL_BIAYA,TANGGAL_TRANSAKSI,STATUS_BILLING,KODE_PERMOHONAN,ID_SATUAN_KERJA,TAHUN_PERMOHONAN,TANGGAL_PERMOHONAN,KODE_JENIS_PERMOHONAN,JENIS_PERMOHONAN,KODE_JENIS_PASPOR,JENIS_PASPOR,KODE_JENIS_DOKUMEN,JENIS_DOKUMEN,KODE_TUJUAN_PERJALANAN,TUJUAN_PERJALANAN,KODE_ALASAN_PERJALANAN,ALASAN_PERJALANAN,KODE_TAHAPAN,TAHAPAN,KODE_STATUS_KEPUTUSAN,STATUS_KEPUTUSAN,PEMBUATAN_KEPUTUSAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,NO_PASPOR_LAMA,BMS_ID,TANGGAL_BIOMETRIK,NAMA_SATUAN_KERJA,NAMA_INDUK_SATUAN_KERJA,PROVINSI_SATUAN_KERJA,KABUPATEN_SATUAN_KERJA,KECAMATAN_SATUAN_KERJA,KODE_CHANNEL,CHANNEL,KODE_JENIS_LAYANAN,JENIS_LAYANAN,KODE_REGISTER,NO_SERIAL_NUMBER,TEMPAT_DIKELUARKAN_IDENTITAS,TANGGAL_DIKELUARKAN_IDENTITAS,ID_TKI,NO_BERITA_ACARA,NO_REKOMENDASI_KEMENAG,NO_REKOMENDASI_KEMNAKER,TANGGAL_PEMBATALAN,ALASAN_PEMBATALAN,TANGGAL_PENANGGUHAN,MASA_PENANGGUHAN,TANGGAL_PENCABUTAN,ALASAN_PENCABUTAN,FORMDATE,PAIDTIMESTAMP,MODIFIEDTIMESTAMP,SOURCE_DATA NIK,NAMA_LENGKAP,NAMA_DI_PASPOR,TEMPAT_LAHIR,TANGGAL_LAHIR,JENIS_KELAMIN,ALAMAT_DOMISILI,KECAMATAN_DOMISILI,KABUPATEN_DOMISILI,PROVINSI_DOMISILI,PEKERJAAN,NO_PASPOR,TANGGAL_DIKELUARKAN_PASPOR,TANGGAL_MASA_BERLAKU_PASPOR,EMAIL,NO_HP,JENIS_PASPOR,KODE_PERMOHONAN,BMS_ID Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/hyflock
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=2; shown=2; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=11; shown=5; undated excluded=0
+CTI.fyi: OK; recent=0; shown=0; undated excluded=0
