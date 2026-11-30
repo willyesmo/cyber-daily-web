@@ -1,7 +1,13 @@
-CYBER DAILY — 2026-11-30 00:31 UTC
+CYBER DAILY — 2026-11-30 14:02 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-13 entries selected. Feed excerpts, not full-article or AI analysis.
+16 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
+
+ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)
+SANS Internet Storm Center | Research / advisory | 2026-11-30T02:00:03+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33558
 
 Backdoored PHP Obfuscator, (Sun, Nov 29th)
 SANS Internet Storm Center | Research / advisory | 2026-11-29T21:02:10+00:00
@@ -9,82 +15,94 @@ There are many reasons why someone would obfuscate backdoors. Few of them are "g
 CVEs: Not stated in feed
 https://isc.sans.edu/diary/rss/33556
 
-Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)
-SANS Internet Storm Center | Research / advisory | 2026-11-29T09:24:12+00:00
-The "SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice" is now open and can be found here.
-CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33544
-
-&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)
-SANS Internet Storm Center | Research / advisory | 2026-11-29T09:23:32+00:00
-YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.
-CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33542
-
-Wireshark 4.6.10 Released, (Sun, Nov 29th)
-SANS Internet Storm Center | Research / advisory | 2026-11-29T09:21:14+00:00
-Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.
-CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33540
-
 Defending against ARTEX with Microsoft Perception
 Microsoft Security | Research / advisory | 2026-11-29T18:15:41+00:00
 In this article Protect against a threat playbook Two articles, one playbook Try it In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and the operation continues at machine speed. That rapid evolution has caught the attention of Microsoft Threat Intelligence. Our October report on Storm-0940 examined the actor’s use of ARTEX, and our in-product Microsoft Defender Threat Intelligence report is tracking its abuse by cybercriminals targeting the financial sector. Microsoft Perception is a multi-agent system that drives security outcomes, and it puts that intelligence to work. Through playbooks, Perception brings agents together to carry out security workflows. With the Protect against a threat playbook, you can pick the Defender article from the drop-down, and four Perception agents work the threat end to end. Threat Intelligence breaks down the article, then Recon checks whether you’re exposed, Detection Authoring builds the detections, and Posture Prioritization ranks what to fix first. With ARTEX the attacker moves at machine speed, and having a single action that goes from threat intelligence to detections and fixes, and can rerun on every new report, is hugely valuable. Microsoft threat intelligence is built in with Perception, but it isn’t the only intelligence you can use. As threats like ARTEX evolve, Perception can also act on third-party sources. For this post, we ran the same playbook against two sources: our in-product Microsoft Defender Activity Profile covering ARTEX abuse targeting the financial sector and a Wiz Research article covering ARTEX activity targeting IT and software vendors. A good threat article tells you what the attacker does. It can’t tell you whether you’re exposed or what to fix first and closing that gap is usually days of analyst work. With only the article as input, we evaluated how far Perception could take the analysis, from understanding the threat to identifying exposure and recommended actions. Everything ran in Microsoft’s internal simulation environment, built to reflect a typical enterprise setup. Because it is simulated, the findings below do not represent a real production deployment. Protect against a threat playbook From Microsoft Perception, we launched the Protect against a threat playbook, which takes one input: a threat article. Pick one from the Microsoft Defender drop-down or paste in a URL. The Threat Intelligence Agent goes first, analyzing the article to identify the threat actors, indicators, vulnerabilities, malware, tactics, and techniques behind the attack. From there, the Recon, Detection Authoring and Posture Prioritization Agents use its report to analyze the security posture and answer three questions: Am I exposed? Can I detect it? And what should I fix first? The result is a set of end-to-end recommendations for protecting your environment against the threat. Running it on Microsoft Defender threat intelligence We started with the Defender Activity Profile, ARTEX abuse expands as cybercriminals target financial sector , picked straight from the drop-down. Figure 1. Launching the Protect against a threat playbook in Perception. The Defender Activity Profile is picked as the only input, and the four agents that will run are listed before the session starts. The Threat Intelligence Agent identified the actor as Storm-3358, a financially motivated cluster based in Cambodia that has been going after financial-sector organizations, mostly in Southeast Asia, using ARTEX alongside conventional automation. It mapped 11 MITRE ATT&CK techniques. ARTEX scanned internet-facing web apps at machine speed and exploited anonymous file upload and SSRF bugs. Its agents then pulled down web shells and RATs with curl and netcat, and the same automation ran password sprays, API enumeration, database dumps and exfiltration. It pulled out the eight campaign IPs from the article. The report also came with two hunting queries ready to run, one for new files pulled down with curl and one that checks the campaign IPs across 30 days of network logs. Figure 2. The completed session for the Defender article. All four agents finished, with the Threat Intelligence report open. ARTEX uses familiar techniques. What it adds is speed, and an agent scanning at machine speed can find an anonymous upload endpoint long before a person working through a list would. That is why the Recon Agent went looking for what ARTEX’s scanners would hit first: public web apps and APIs that could expose the upload and SSRF entry points. It found 183 internet-facing candidate resources in our demo tenant. From configuration data alone it couldn’t confirm whether any had an upload or SSRF flaw, and it said so. But the shortlist was still worth examining. Four Function Apps accept anonymous HTTP calls, including one with a route named upload-screenshot. An API Management service has an uploadFile operation across three APIs that don’t require a subscription. And three storage accounts have public containers named financials and staging. With so many potential starting points, it skipped attack-path modeling. The Detection Authoring Agent proposed nine detections covering all 11 techniques. It rated three as ready to deploy: a web server spawning shells, executable files being written to web roots, and a password spray followed by a successful sign-in. ARTEX drives commonly used tools, so these detections focus on the resulting behavior rather than ARTEX itself. The other six needed tuning. Because the demo tenant had no baseline for measuring noise, those ratings are estimates. Each proposal also shows which existing detections provide similar coverage, so you can see where they overlap before adding more. The Posture Prioritization Agent ranked seven risks and called the demo tenant exposed. At the top were four internet-facing API Management operations that Defender flagged for allowing anonymous access. Next came nine web and Function Apps with no platform authentication, nine internet-reachable VMs with high or critical CVEs with known exploits, and 23 storage accounts that allow public or shared-key access. Figure 3. The Microsoft Defender run at a glance, one column per agent. Results reflect this tenant’s configuration, not the source of the intel. Running it on third-party research from Wiz We ran the Protect against a threat playbook again, this time using the Wiz article as input. Figure 4. Starting the same playbook from the Wiz article. The URL is the only input. The Threat Intelligence Agent mapped the campaign to MITRE ATT&CK, from source-map and OpenAPI scraping through password spraying, OAuth callback tampering and alg:none JWT forgery, to cross-tenant probing. It also identified five campaign IPs and 20 user agents. Wiz notes that many of those user agents are noisy on their own, so the agent’s hunting guidance focuses instead on behavioral patterns, such as failed sign-ins about a second apart across hundreds of users. Figure 5. The completed session for the Wiz article. All four agents finished, with the Threat Intelligence report open. The Recon Agent found seven public workloads with managed identities in our demo tenant. It assumed each one was compromised, then followed its identity to determine what an attacker could reach. One path came out high impact, two medium, four low. The analysis was based entirely on configuration data. Nothing was exploited, a limitation the report explicitly calls out. The Detection Authoring Agent proposed eight detections covering 12 of the 13 techniques it tracked, from Entra and Okta spray bursts to the source-map-to-API chain. The agent replayed all eight against 14 days of demo-tenant data and found zero hits. In a quiet tenant, that result primarily shows that the queries run without generating obvious noise rather than proving they are ready to deploy, so they still require review before being enabled. The Posture Prioritization Agent ranked 19 risks and called the demo tenant significantly exposed. At the top were risks that closely matched the attacker’s path: Function Apps reachable from the internet, VMs behind broad network rules, Function Apps missing app authentication and public storage settings. Figure 6. The Wiz run at a glance, one column per agent. Results reflect this tenant’s configuration, not the source of the intel. Two articles, one playbook Two articles on two different ARTEX actors, one from Microsoft and one from Wiz. Each run produced an exposure verdict with evidence, detections to review and a ranked list of fixes, all tied back to the behavior described in the article. The numbers aren’t a scorecard. Each run reflects how the underlying tenant is configured, not where the intelligence came from. Different tenants, different actors, yet both runs put internet-facing Function Apps without app authentication near the top of the fix list. Keep it current Campaigns like this change frequently. When Wiz or any other entity publishes new ARTEX behavior, run Protect against a threat on the new article. Do it for every ARTEX report you trust, whether it comes from Microsoft, Wiz or your own team, and plug the holes each one turns up before the attacker finds them. Try it Microsoft Perception is now generally available to Microsoft Defender customers. Open Perception in the Defender portal, start Protect against a threat and paste in the article you care about. Learn more here , and get started today. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .
 CVEs: Not stated in feed
 https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
 
-New Balance Japan suffers breach exposing 3.7 million customer records
-BleepingComputer | Research / advisory | 2026-11-29T15:16:42+00:00
-New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
+Insurance provider Pacific Blue Cross investigates cyberattack
+BleepingComputer | Research / advisory | 2026-11-30T13:08:08+00:00
+Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/
+https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
 
-Webz.io launches self-service dark web APIs with free monthly credits
-BleepingComputer | Research / advisory | 2026-11-29T14:20:29+00:00
-Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
+AI-powered React2Keys campaign steals secrets from 400 organizations
+BleepingComputer | Research / advisory | 2026-11-30T12:39:54+00:00
+An automated AI-powered credential theft campaign dubbed "React2Keys" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/
+https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
 
-Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted
-SecurityWeek | Research / advisory | 2026-11-29T08:30:58+00:00
-The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .
+Com group leader gets 14.5 years for blackmailing young girls
+BleepingComputer | Research / advisory | 2026-11-30T11:24:10+00:00
+One of the leaders of "The Com," an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]
 CVEs: Not stated in feed
-https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/
+https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/
 
-High Rise Financial LLC By qilin
-RansomLook | Ransomware claim / observation | 2026-11-29T20:17:13+00:00
-Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+RuneScape dev discloses breach, warns players to change passwords
+BleepingComputer | Research / advisory | 2026-11-30T10:10:14+00:00
+Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/
 
-Digital Software & Solutions By qilin
-RansomLook | Ransomware claim / observation | 2026-11-29T20:17:12+00:00
-Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+easyDNS data breach exposes customer personal info, AWS keys
+BleepingComputer | Research / advisory | 2026-11-30T08:53:56+00:00
+Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
 
-Illinois Telephone By qilin
-RansomLook | Ransomware claim / observation | 2026-11-29T17:21:37+00:00
-Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask
+SecurityWeek | Research / advisory | 2026-11-30T12:00:00+00:00
+Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/
 
-Garcia Law, LLC By rhysida
-RansomLook | Ransomware claim / observation | 2026-11-29T14:22:49+00:00
-Garcia Law, LLC 504,228 files, 669.4 GB- Grand jury subpoena returns: bank statements, checks, SSNs, 30+ full cards.- DEA and Homeland Security files: marijuana grows, leases, interviews.- Indictments, trial binders, inmate psychosocial assessments.- Internal affairs files of 30+ police officers.- Sealed grand-jury material More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Boston Scientific Data Breach Exposes 177,000 People
+SecurityWeek | Research / advisory | 2026-11-30T10:02:45+00:00
+The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
+https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/
 
-Ghana Civil Aviation Authority By eclipse
-RansomLook | Ransomware claim / observation | 2026-11-29T14:22:23+00:00
-Established in 1986, the Ghana Civil Aviation Authority (GCAA) is the regulatory agency for air transport in Ghana. We license air transport operations, maintain oversight of aviation safety and security, as well as provide air navigation services within the Accra Flight Information Region (FIR), which comprises the airspace of Ghana and a large area over the Atlantic Ocean in the Gulf of Guinea. We are also responsible for consumer protection and the promotion of the development of Ghanas air transport sector. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack
+SecurityWeek | Research / advisory | 2026-11-30T08:22:53+00:00
+The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/eclipse
+https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/
+
+Serena By the gentlemen
+RansomLook | Ransomware claim / observation | 2026-11-30T13:24:23+00:00
+serenaservizi.it Serena S.r.l. (Serena Servizi) — Italian integrated facility services company founded 1987 in Caserta (Campania), SGS-ISO 9001 certified, nationwide operations with cleaning, disinfection, pest control, gardening, maintenance, porterage and hotel services. Revenue €1.25M (2024), down 25% YoY from €2.3M (2022); profit only €23K (1.8% margin), 26-28 official employees (claims several hundred workers incl. contract staff). Core business = public/corporate tenders, ~43 contracts won worth €21M+ since 2008, dominated by Poste Italiane (€13M+ hygiene contract for Central Italy, 2023) plus IREN Energia, Vigili del Fuoco, local Campania authorities. P.IVA 01710040617, HQ Via San Donato 20 Sala di Caserta, offices Caserta + Mercato San Severino (SA); team trained continuously, advanced equipment, national coverage but Campania-rooted. Risks: revenue decline, thin margins, heavy dependence on public procurement and one major client (Poste Italiane). Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/the%20gentlemen
+
+Ziebart By the gentlemen
+RansomLook | Ransomware claim / observation | 2026-11-30T13:24:22+00:00
+ziebart.com Revenue $134.6 Million Ziebart International Corporation — Troy, MI-based global franchisor of automotive appearance & protection services founded 1959 by German mechanic Kurt Ziebart (inventor of car rustproofing), 400+ franchise locations / 1,300 service centers in 37 countries, 25M+ vehicles protected, $194M worldwide dealer sales (2023). Employee-owned via ESOP since 1994 (led by Thomas E. Wolfe, now Chairman; son Thomas A. Wolfe CEO since 2022) — rare stability vs PE-owned peers; avg franchise ownership 26 years. Services evolved from rustproofing (80% of 1980s revenue, now < 20%) to detailing, Z-Gloss ceramic coatings, Z-Shield PPF, window tint, Rhino Linings bed liners, accessories. FDD 2026: franchise fee $45K (waived for US veterans), 8% royalty + 2% ad fund, total investment $450K–$924K, average unit volume $1.35M (top 50%: $2.09M) with 51% gross margin. Record 2025 (+45% leads, +13.3% sales growth), 2026 franchise inquiries +285%; new master franchises in Mexico. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/the%20gentlemen
+
+The Atlas Group By aurora
+RansomLook | Ransomware claim / observation | 2026-11-30T12:16:03+00:00
+The Atlas Group, USA (Aerostructures Acquisition LLC) — a Wichita, KS-based aerospace and defense Tier-1 complex assembly manufacturer operating since 2018 under PE ownership (AE Industrial Partners), with facilities in Park City KS (FMI/WASI), Phoenix AZ (Vitron), Bensalem PA (Brenner Aerostructures), and Chihuahua MX, serving Boeing, Spirit AeroSystems, Raytheon, Textron/Cessna, Gulfstream, Bell, and Northrop Grumman across 22 active programs including F-35 Joint Strike Fighter (DPAS-rated), Boeing 737/747/767/777/787, Airbus A350/A220, and Gulfstream G500/600/650. The dataset includes complete server mirrors from 10 internal volumes spanning HR, finance, engineering, manufacturing, IT infrastructure, email, and source code, capturing the company's entire digital footprint: Board-level MNPI under CFO/ (24 subdirectories including Board Meetings, M&A pipeline, Legal, Debt facility documents), 68+ FP&A files (budget forecasts, ASC 606 revenue recognition, EBITDA bridges, 5-year models, customer P&L), and 8 Access databases totaling 1.6 GB (cost absorption 550M, overhead expense 395M, AR aging 42M, revenue details 8.7M, Bell Helicopter part data), plus IT Enterprise Modernization/Epicor ERP migration planning documents ~200K engineering drawings and CAD files across ATLASNAS02 (Boeing, Cessna, Gulfstream, Spirit, Textron programs), 15K+ CNC manufacturing programs across VITRONNAS03/04 (Phoenix) and ICT NAS (Millprograms, CNCRouter), 82 .sln source code repositories in AX Reports Dev with hardcoded credentials and SQL-injection-vulnerable patterns (string-replacement sanitization instead of parameterized queries), 65 GB Lansweeper IT asset database (7 backup copies) containing complete enterprise reconnaissance data (every machine, user, installed software, vulnerability, network topology), and a DocuWare document management archive with 1M+ scanned documents across accounting and corporate cabinets FMI supply-chain data (21 GB — purchase orders, supplier performance, NCRs, AX data), 115+ MSSQL backup files including SQL Server master/msdb databases (all login definitions, job schedules), ManagementReporter, SharePoint, DocuWare system/workflow/notification databases, and APECal calibration system backups Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/aurora
+
+Tozin International Co., Ltd. Data Breach By hyflock
+RansomLook | Ransomware claim / observation | 2026-11-30T11:16:51+00:00
+Tozzhin International Corporation Co., Ltd. is a metal and engineering plastics trading and processing company headquartered in Bangkok, Thailand. Company Profile • Date of Establishment: February 5, 2002. • Core Business: Importing ferrous and non-ferrous metals from around the world and providing customized material and logistics solutions for Thailand and Southeast Asia. • Address: 152 Soi 31 Chalongkren, Lampraiti District, Lat Krabang, Bangkok, Thailand, ZIP Code 10520. • Business Hours: Monday–Friday, 8:30 a.m.–5:30 p.m. (Some operations are open Saturday, 8:30 a.m.–5:00 p.m.). Main Products and Services Category Specific Items Aluminum (Aluminum) Aluminum Composite Panels, Aluminum Sheets/Bars, Aluminum Reflective Sheets, Aluminum Alloys Steel (Steel) Aluminized Steel, Carbon Steel, Hot-Rolled Coils (HRC), Cold-Rolled Coils (CRC) Stainless Steel Cold-Rolled Stainless Steel for Springs (CSP), Hot-Rolled/Cold-Rolled Stainless Steel, Wire Rod/Music Wire Other Metals and Materials Copper and Copper Alloys, Brass, Engineering Plastics Processing and Supporting Services Slitting, Cut-to-Length, Sheet Cutting, Shearing, PE Protective Film Application, and Packaging Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/hyflock
+
+private(negotiating) By black x
+RansomLook | Ransomware claim / observation | 2026-11-30T11:16:44+00:00
+ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/black%20x
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=0; shown=0; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=4; shown=4; undated excluded=0
+SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=1; shown=1; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
@@ -92,7 +110,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=2; shown=2; undated excluded=0
-SecurityWeek: OK; recent=1; shown=1; undated excluded=0
-RansomLook: OK; recent=14; shown=5; undated excluded=0
+BleepingComputer: OK; recent=7; shown=5; undated excluded=0
+SecurityWeek: OK; recent=3; shown=3; undated excluded=0
+RansomLook: OK; recent=20; shown=5; undated excluded=0
 CTI.fyi: OK; recent=0; shown=0; undated excluded=0
