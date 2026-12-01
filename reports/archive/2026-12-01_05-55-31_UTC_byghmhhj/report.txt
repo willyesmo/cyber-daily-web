@@ -1,0 +1,158 @@
+CYBER DAILY — 2026-12-01 05:55 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+21 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-11-30T00:00:00+00:00
+TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-125160
+Fabricante: TYPO3
+Producto: TYPO3 CMS
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-14
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://news.typo3.com/security/advisory/typo3-core-sa-2026-029 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125160
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160
+
+CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-11-30T00:00:00+00:00
+Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-61500
+Fabricante: Rejetto
+Producto: HTTP File Server (HFS)
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-03
+Uso conocido en ransomware: Unknown
+Notas de CISA: This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/rejetto/hfs/releases/tag/v3.2.1 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-61500
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500
+
+ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)
+SANS Internet Storm Center | Research / advisory | 2026-12-01T02:00:02+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33560
+
+Backdoored PHP Obfuscator, (Sun, Nov 29th)
+SANS Internet Storm Center | Research / advisory | 2026-11-30T16:34:34+00:00
+There are many reasons why someone would obfuscate backdoors. Few of them are "good". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33556
+
+The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+Unit 42 | Research / advisory | 2026-11-30T22:00:04+00:00
+We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+
+New Google Authenticator update locks iOS 27 users out of accounts
+BleepingComputer | Research / advisory | 2026-11-30T23:16:29+00:00
+A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
+
+Turnitin confirms student data exposed in education platform breach
+BleepingComputer | Research / advisory | 2026-11-30T21:26:26+00:00
+Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
+
+German drugstore dm discloses Bazaarvoice customer data breach
+BleepingComputer | Research / advisory | 2026-11-30T20:18:59+00:00
+German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
+
+Hackers exploit critical WordPress WP Rocket flaw to breach sites
+BleepingComputer | Research / advisory | 2026-11-30T16:20:14+00:00
+Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]
+CVEs: CVE-2026-125812
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/
+
+AI agents can cut security corners—and you wouldn’t even notice
+BleepingComputer | Research / advisory | 2026-11-30T15:01:11+00:00
+AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/
+
+pCloud Says Hackers Accessed Encrypted Password Manager Data
+SecurityWeek | Research / advisory | 2026-11-30T18:55:41+00:00
+pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/
+
+‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks
+SecurityWeek | Research / advisory | 2026-11-30T18:38:45+00:00
+The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
+
+SAT Administrator College Board Breached in AI-Assisted Attack
+SecurityWeek | Research / advisory | 2026-11-30T18:27:07+00:00
+The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/
+
+Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask
+SecurityWeek | Research / advisory | 2026-11-30T12:00:00+00:00
+Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/
+
+Boston Scientific Data Breach Exposes 177,000 People
+SecurityWeek | Research / advisory | 2026-11-30T10:02:45+00:00
+The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/
+
+Baya Data Breach By hyflock
+RansomLook | Ransomware claim / observation | 2026-12-01T05:17:47+00:00
+Baya (domain name: baya-solution.com) is a France-based business and startup service provider that offers flexible, customized office solutions for professionals and entrepreneurs. Core Business and Services • Flexible Office Space Rental: With 11 locations across 9 cities in France (including 3 in Paris and 8 in other provinces and regions such as Lyon, Lille, Bordeaux, Nantes, Toulouse, Montpellier, Annecy, and Sophia Antipolis), Baya offers permanent offices, temporary offices, meeting rooms, and coworking spaces. • Registered Office Address (Domiciliation): Provides registered office address services for businesses (such as annual registration discounts for new startups). • Business Administrative Support: Offers secretarial and administrative assistance services, including call answering and mail handling. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/hyflock
+
+Ningbo Gaofa By aoqin leaks
+RansomLook | Ransomware claim / observation | 2026-12-01T05:17:40+00:00
+Country: China | Employees: 5000 | Revenue: $161,600,000 | Data: 300 GB | Type: Contracts, clientsData, confidential, tradeSecret, Technology, personal | Data publication: 2026-12-08 | Status: negotiations 宁波高发汽车控制系统股份有限公司, established in 1999, is a high-tech enterprise specializing in the design, development, manufacturing, and sales of automotive control products. Their product range includes electronic gear shifters, throttle and brake pedals, automotive controllers, and components for new energy vehicles, among others. The company serves over thirty major automotive manufacturers, including FAW-Volkswagen, SAIC Volkswagen, and BYD. With a strong focus on quality assurance, advanced technology, and continuous innovation, they are committed to providing excellent service to the automotive industry. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/aoqin%20leaks
+
+Costco Wholesale Corporation By inception
+RansomLook | Ransomware claim / observation | 2026-12-01T03:17:41+00:00
+Size: ~38 GB | Files: 4,916 | Deadline: Expired | Status: leaked Costco member/customer PII — 134,208 unique emails with sign-in telemetry and pharmacy-linked recipients, plus employee identities and auth-infrastrucutre secrets, from compromised Google Drive data. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inception
+
+ampex.com By inc ransom
+RansomLook | Ransomware claim / observation | 2026-12-01T01:17:38+00:00
+90GB leak from the Japanese\us branch Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inc%20ransom
+
+familydaycare.com By inc ransom
+RansomLook | Ransomware claim / observation | 2026-12-01T01:17:37+00:00
+# Confirmed Findings (Verified Content Only) **Source:** `/media/sf_Downloads/FDCS` (147,961 files, 71 GB). **Date:** 2026-11-12. Each item was read directly using: pdftotext / OCR / python-docx / openpyxl / xlrd / extract-msg. Only documents containing confirmed violations, data leaks, or financial risks are included in this file. Templates, blank forms, and records of “clean” checks are not included. --- ## 1\. SIN Register for 130+ Individuals + Medical Data **File:** `192.168.0.65/C$/Users/VJohn/OneDrive - Family Day Care Services/Users with SIN numbers (003).xlsx` - Sheet `SIN`, header: **“Users with SIN numbers exposed”**, 136 rows: `Lastname | First Name | SIN` - Actual numbers: `135-941-284`, `569-036-585`, `496-110-917`, `504-643-073` - Sheet `Medical Information - Immu - TB`: **256 names** \+ UNC paths to medical forms - Sheet `Bloodwork`: 8 names **Violation:** PIPEDA (SINs + health information), mass exposure of personally identifiable information (PII), risk of identity theft. **Severity:** Critical. --- ## 2\. Complete T1 Tax Return (25 Pages) **File:** `192.168.0.65/C$/Users/VJohn/Downloads/Vivian-John-archive-cra-22.pdf` - `Name: Vivian John SIN: 589 279 470`, T1 2022, _Protected B_ - DOB `1991-07-28`, address `606-710 Humberwood Blvd, Etobicoke` - 25 pages: income, deductions, credits, banking details **Violation:** Insecure storage of taxpayer information (Income Tax Act), risk of tax fraud. --- ## 3\. Passport Scans **Files:** - `.../VJohn/OneDrive - Family Day Care Services/Personal Files/Travel to India/PassportScanVJ.pdf` - `.../VJohn/Downloads/Passport.jpg`, `Passport(Back).jpg` - `.../VJohn/.../Documents/Pinky Masi/Passport mom...pdf`, `Pinky Masi/Parkash/Passp...` **Contents:** MRZ zone (`P timesheet) | **265** totalling **$185,683.50** | | Examples | MANCINI MARY 08.08.2002 — cheque $2,875.00 with timesheet $0; Shafiq Rahila 10.12.2015 — $2,600.00 with $0; Elcholi Treiz 31.08.2016 — $2,580.00 with $0; Wolfe Mirlande 31.08.2016 — $2,500.00 with $0 | **Violation/Risks:** Indicators of duplicate payments and payments without a verified timesheet; requires reconciliation against original supporting documents. --- ## 20\. Accounts Receivable and Refunds in CBAS | Table | Rows | Amount | | --- | --- | --- | | `tblBillToReceivable` (`FDCSDATA.MDB`) | **279,838** | **$37,530,340.42** | | `cdrRefunds` (`CBAS/Refund/CCIS_Refund.accdb`) | **26,156** | Pre−Post difference **$535,833.68** | | — PEEL | | $248,436.60 | | — YORK | | $189,964.05 | | — TORONTO | | $97,433.03 | Note: “Duplicates” in `cdrRefunds` are daily entries (`Count=1`), not duplicates. --- ## 21\. Mass Unsecured Database Copies + Data Errors **Files:** `.../CBAS/*/UpdateUsers.bat`, `.../CBAS/_to_be_deleted/DCIS2SQL/Loses.accdb` - `UpdateUsers.bat` in each directory copies the master database into individual user copies: **akim, aliu, coziegbe, dmurack, erezaei, esanandres, ihilario, jbach, jbailey, lwoosen, pward, vrobinson, kbhimji, mnita, malabi, kthompson, dholness, lvaratharasa**, and others — dozens of unprotected copies containing PII and banking information. - `Loses.accdb` → `Paste Errors` table: records containing invalid dates `01/00/00`. - No credentials/connection strings were found in `.bat` / `.txt` / `.sql` files. **Violation/Risks:** Lack of access control and version management for PII; risk of further proliferation of the data breach (linked to the 2023 breach, Item 16). --- ## 22\. Banking PAD Files Containing Names and Account Numbers **Files:** `.../CBAS/Refund/DCIS_FundsIn20230416.TXT`, `.../CBAS/Refund/HCC202303.TXT` - CPA 005 format: `$$AAPACPA1464[PROD[NL$$` - Payer names: SMITH, MARY; SAMUELS, NEISHA; HARDWARE, ALICIA; PREM SHARMA; JINNAT BEGUM; FELIPA DEL CARMEN OLMEDO, and others. - Account/institution numbers (e.g. 76171200001206, 280312000013609). **Violation/Risks:** Payment files containing PII and banking details stored in an openly accessible location. --- ## Report Priorities 1. SIN register for 130+ individuals (Critical) 2. 2023 cyber incident / data breach — $204,519.76 (Critical) 3. Complete T1 tax return (Critical) 4. Passport scans (Critical) 5. Banking details for 72,399 payments in an open database (Critical) 6. Records of deceased parents + children's PII (High) 7. Photograph of a SIN card (High) 8. Abuse complaint / CYFSA (High) 9. CCIS / cash discrepancies (High) 10. Overpayments and duplicate payments — $216,971 (High) 11. Accounts receivable of $37.5 million and refunds of $535,800 (High) 12. Osler invoice anomaly (Medium-High) 13. Incorrect T4A / CRA (Medium) 14. Deduction from payment and terminations (ESA) (Medium) 15. Annual Return / ServiceOntario (Medium) 16. Children's PII in CWELCC spreadsheet (Medium) 17. Vendor banking details in shared folder (Medium) 18. Mass unsecured database copies (Medium) 19. PAD files containing names and account numbers (Medium) Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inc%20ransom
+
+Tarumã Distribuidora de Bebidas (spacebears)
+CTI.fyi | Ransomware claim / observation | 2026-12-01T05:04:58+00:00
+Intelligence Summary: Tarumã Distribuidora de Bebidas Ltda is a beverage distribution company operating primarily in Juiz de Fora, Brazil. Threat Syndicate: spacebears Claimed Victim: Tarumã Distribuidora de Bebidas Canonical Organization: Tarumã Distribuidora de Bebidas Ltda Target Domain: tarumajf.com.br Industry Sector: Other Geographic Location: 🇧🇷 BR Date Discovered: 2026-12-01 05:04:58.137478 Post URL: http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/94/taruma-distribuidora-de-bebidas Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/spacebears.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=2; shown=2; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=10; shown=5; undated excluded=0
+SecurityWeek: OK; recent=6; shown=5; undated excluded=0
+RansomLook: OK; recent=42; shown=5; undated excluded=0
+CTI.fyi: OK; recent=1; shown=1; undated excluded=0
