@@ -1,0 +1,140 @@
+CYBER DAILY — 2026-12-03 02:44 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+20 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)
+SANS Internet Storm Center | Research / advisory | 2026-12-03T02:00:03+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33572
+
+SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)
+SANS Internet Storm Center | Research / advisory | 2026-12-02T20:15:39+00:00
+People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more often than before.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33570
+
+When a "significant" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)
+SANS Internet Storm Center | Research / advisory | 2026-12-02T19:03:55+00:00
+Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new exploitation vectors for vulnerabilities in PHP[2], or â€“ somewhat outside of the realm of cyber security, though not entirely unrelated to it â€“ the recent proof of the Riemann hypothesis[3,4] and the reported proof of the VP â‰ VNP conjecture[5].
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33562
+
+Perspectives on the Cryptographic Threat Horizon
+Unit 42 | Research / advisory | 2026-12-02T23:00:38+00:00
+Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
+
+Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
+Unit 42 | Research / advisory | 2026-12-02T15:00:42+00:00
+We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+
+Osaic Wealth data breach impacts personal info of 3.3 million people
+BleepingComputer | Research / advisory | 2026-12-02T22:32:39+00:00
+Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
+
+Autonomous AI attack targeted Perplexity to steal cloud credentials
+BleepingComputer | Research / advisory | 2026-12-02T21:06:22+00:00
+Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/
+
+New TZRat Android malware silently livestreams victims’ screens
+BleepingComputer | Research / advisory | 2026-12-02T20:57:23+00:00
+A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/
+
+AI pentest tool used to breach ISP’s Linux servers, steal customer data
+BleepingComputer | Research / advisory | 2026-12-02T19:30:57+00:00
+Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/
+
+Foxconn confirms security breach after hackers demand $15 million
+BleepingComputer | Research / advisory | 2026-12-02T19:28:48+00:00
+Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/
+
+Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model
+SecurityWeek | Research / advisory | 2026-12-02T14:40:38+00:00
+Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/
+
+Mint Security Emerges From Stealth With $35 Million in Funding
+SecurityWeek | Research / advisory | 2026-12-02T14:24:38+00:00
+The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/
+
+2026 CISO Salary Report: Company Size Matters More Than AI
+SecurityWeek | Research / advisory | 2026-12-02T14:00:00+00:00
+Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/
+
+Chrome 158 Update Patches 229 Vulnerabilities
+SecurityWeek | Research / advisory | 2026-12-02T13:59:24+00:00
+Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/
+
+Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million
+SecurityWeek | Research / advisory | 2026-12-02T13:11:38+00:00
+A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/
+
+Delta Air Lines, Inc. By inception
+RansomLook | Ransomware claim / observation | 2026-12-03T00:17:20+00:00
+Size: 144 GB | Files: 108,964 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. ~433k consumer emails/names/phones, 138,594 passport numbers with 80,745 full identity records, 982 valid full card PANs, 109,793 gift/eCredit numbers, 1.16M SkyMiles IDs, 395k booking PNRs, 95k intimate/medical support disclosures, 53,712 internal employee records with phones/emails, and ~127k internal corporate documents including payroll, CyberArk credential procedures, and 10 GB of packet captures. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inception
+
+Hilton Hotels & Resorts By inception
+RansomLook | Ransomware claim / observation | 2026-12-03T00:17:19+00:00
+Size: ~101 GB | Files: ~43,000 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. Corporate OneDrive data (32 zips, ~43k unique files) — mostly training/event videos, PowerPoint decks, ERP/finance spreadsheets, and cyber-security materials — containing moderate-to-high sensitivity content like named employee recordings, a 120k-row Salesforce account list, and possible embedded certificates/credentials. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inception
+
+Vail Resorts, Inc. By inception
+RansomLook | Ransomware claim / observation | 2026-12-03T00:17:18+00:00
+Size: 270 GB | Files: 154,595 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. 120k+ employee records with compensation and payroll data, 329k+ customer emails with engagement history, 1,798 password-reset emails enabling account takeover, 69 GB of Tableau BI extracts (78 classified high-PII), and 24,707 Confluence pages plus 7,117 Jira issues spanning security, HR, and pricing systems. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inception
+
+Texas Roadhouse By inception
+RansomLook | Ransomware claim / observation | 2026-12-03T00:17:17+00:00
+Size: 70 GB | Files: 5,132 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. Texas Roadhouse's entire digital customer estate — 57M orders from 2023-2026 / $2.3B sales ledger, 27.4M customer CRM profiles from 2018-2026 (25.5M unique emails, 16.6M full names), PII: 66k home street addresses, 16.5M phone numbers, 38k customer IPs, 18.3k card tokens (brand + last-4 + auth codes + CVV/AVS), 9.1M marketing-consent records, delivery instructions, full purchase histories, 1594-store directory across 5 brands, plus 40GB corporate OneDrive. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inception
+
+F. Hoffmann-La Roche AG By inception
+RansomLook | Ransomware claim / observation | 2026-12-03T00:17:16+00:00
+Size: 169 GB | Files: 406,147 | Deadline: 2026-12-04 | Status: warning 3,061,816 unique real persons (dedupe key last+first+DOB; includes no-DOB persons. Patient-class: 2,889,464 — non-patients (HCPs, employees, caregivers, partners): ~172,352. 3,534,580 total records in persons.jsonl (3,228,040 with names + 306,540 nameless identity rows). Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inception
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=2; shown=2; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=11; shown=5; undated excluded=0
+SecurityWeek: OK; recent=10; shown=5; undated excluded=0
+RansomLook: OK; recent=50; shown=5; undated excluded=0
+CTI.fyi: OK; recent=0; shown=0; undated excluded=0

@@ -1,0 +1,326 @@
+{
+  "generated": "2026-12-03T02:44:19.552064+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33572",
+      "feed_id": "https://isc.sans.edu/diary/rss/33572",
+      "date": "Thu, 03 Dec 2026 02:00:03 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-03T02:00:03+00:00"
+    },
+    {
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33570",
+      "feed_id": "https://isc.sans.edu/diary/rss/33570",
+      "date": "Wed, 02 Dec 2026 20:15:39 GMT",
+      "detail": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more often than before.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-02T20:15:39+00:00"
+    },
+    {
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "feed_id": "https://isc.sans.edu/diary/rss/33562",
+      "date": "Wed, 02 Dec 2026 19:03:55 GMT",
+      "detail": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers \u00e2\u20ac\u201c whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new exploitation vectors for vulnerabilities in PHP[2], or \u00e2\u20ac\u201c somewhat outside of the realm of cyber security, though not entirely unrelated to it \u00e2\u20ac\u201c the recent proof of the Riemann hypothesis[3,4] and the reported proof of the VP \u00e2\u2030 VNP conjecture[5].",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-02T19:03:55+00:00"
+    },
+    {
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=190855",
+      "date": "Wed, 02 Dec 2026 23:00:38 +0000",
+      "detail": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-02T23:00:38+00:00"
+    },
+    {
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=190752",
+      "date": "Wed, 02 Dec 2026 15:00:42 +0000",
+      "detail": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-02T15:00:42+00:00"
+    },
+    {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "date": "Wed, 02 Dec 2026 17:32:39 -0500",
+      "detail": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T22:32:39+00:00"
+    },
+    {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "date": "Wed, 02 Dec 2026 16:06:22 -0500",
+      "detail": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T21:06:22+00:00"
+    },
+    {
+      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "date": "Wed, 02 Dec 2026 15:57:23 -0500",
+      "detail": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T20:57:23+00:00"
+    },
+    {
+      "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "date": "Wed, 02 Dec 2026 14:30:57 -0500",
+      "detail": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T19:30:57+00:00"
+    },
+    {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "date": "Wed, 02 Dec 2026 14:28:48 -0500",
+      "detail": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T19:28:48+00:00"
+    },
+    {
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "feed_id": "https://www.securityweek.com/?p=51177",
+      "date": "Wed, 02 Dec 2026 14:40:38 +0000",
+      "detail": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T14:40:38+00:00"
+    },
+    {
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+      "feed_id": "https://www.securityweek.com/?p=51172",
+      "date": "Wed, 02 Dec 2026 14:24:38 +0000",
+      "detail": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T14:24:38+00:00"
+    },
+    {
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "feed_id": "https://www.securityweek.com/?p=51165",
+      "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "detail": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T14:00:00+00:00"
+    },
+    {
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+      "feed_id": "https://www.securityweek.com/?p=51166",
+      "date": "Wed, 02 Dec 2026 13:59:24 +0000",
+      "detail": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated \u2018critical\u2019. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T13:59:24+00:00"
+    },
+    {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "feed_id": "https://www.securityweek.com/?p=51163",
+      "date": "Wed, 02 Dec 2026 13:11:38 +0000",
+      "detail": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T13:11:38+00:00"
+    },
+    {
+      "title": "Delta Air Lines, Inc. By inception",
+      "url": "https://www.ransomlook.io//group/inception",
+      "feed_id": "1b76cf9eefcab2f4c729a2fc1e05dbf4a425943d6b467d0778b8552264df041b",
+      "date": "Thu, 03 Dec 2026 00:17:20 GMT",
+      "detail": "Size: 144 GB | Files: 108,964 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. ~433k consumer emails/names/phones, 138,594 passport numbers with 80,745 full identity records, 982 valid full card PANs, 109,793 gift/eCredit numbers, 1.16M SkyMiles IDs, 395k booking PNRs, 95k intimate/medical support disclosures, 53,712 internal employee records with phones/emails, and ~127k internal corporate documents including payroll, CyberArk credential procedures, and 10 GB of packet captures. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-03T00:17:20+00:00"
+    },
+    {
+      "title": "Hilton Hotels & Resorts By inception",
+      "url": "https://www.ransomlook.io//group/inception",
+      "feed_id": "b783fa7f9ad93bd8ae18f4c833d78be8075264f364889523fa33e98c3047b80b",
+      "date": "Thu, 03 Dec 2026 00:17:19 GMT",
+      "detail": "Size: ~101 GB | Files: ~43,000 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. Corporate OneDrive data (32 zips, ~43k unique files) \u2014 mostly training/event videos, PowerPoint decks, ERP/finance spreadsheets, and cyber-security materials \u2014 containing moderate-to-high sensitivity content like named employee recordings, a 120k-row Salesforce account list, and possible embedded certificates/credentials. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-03T00:17:19+00:00"
+    },
+    {
+      "title": "Vail Resorts, Inc. By inception",
+      "url": "https://www.ransomlook.io//group/inception",
+      "feed_id": "9fe6b05181a401dbdb3370a59a2887c3d1bd6481fee0b917d50542262c98dff5",
+      "date": "Thu, 03 Dec 2026 00:17:18 GMT",
+      "detail": "Size: 270 GB | Files: 154,595 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. 120k+ employee records with compensation and payroll data, 329k+ customer emails with engagement history, 1,798 password-reset emails enabling account takeover, 69 GB of Tableau BI extracts (78 classified high-PII), and 24,707 Confluence pages plus 7,117 Jira issues spanning security, HR, and pricing systems. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-03T00:17:18+00:00"
+    },
+    {
+      "title": "Texas Roadhouse By inception",
+      "url": "https://www.ransomlook.io//group/inception",
+      "feed_id": "27b5c6fa4d62d9ec2b1201e134a73cd673a1e23b4925de1f123dd45ade6ca86c",
+      "date": "Thu, 03 Dec 2026 00:17:17 GMT",
+      "detail": "Size: 70 GB | Files: 5,132 | Deadline: 2026-12-04 | Status: warning Contact us via Tox within 48 hours or your data will be available for download. Texas Roadhouse's entire digital customer estate \u2014 57M orders from 2023-2026 / $2.3B sales ledger, 27.4M customer CRM profiles from 2018-2026 (25.5M unique emails, 16.6M full names), PII: 66k home street addresses, 16.5M phone numbers, 38k customer IPs, 18.3k card tokens (brand + last-4 + auth codes + CVV/AVS), 9.1M marketing-consent records, delivery instructions, full purchase histories, 1594-store directory across 5 brands, plus 40GB corporate OneDrive. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-03T00:17:17+00:00"
+    },
+    {
+      "title": "F. Hoffmann-La Roche AG By inception",
+      "url": "https://www.ransomlook.io//group/inception",
+      "feed_id": "d372cfa726a1952726636d1beecaacbf546557c51dd5444bb2b00ecb3cfba6d9",
+      "date": "Thu, 03 Dec 2026 00:17:16 GMT",
+      "detail": "Size: 169 GB | Files: 406,147 | Deadline: 2026-12-04 | Status: warning 3,061,816 unique real persons (dedupe key last+first+DOB; includes no-DOB persons. Patient-class: 2,889,464 \u2014 non-patients (HCPs, employees, caregivers, partners): ~172,352. 3,534,580 total records in persons.jsonl (3,228,040 with names + 306,540 nameless identity rows). Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-03T00:17:16+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 11,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 10,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 50,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    }
+  ]
+}
