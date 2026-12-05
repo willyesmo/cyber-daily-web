@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T08:06:58.168961+00:00",
+  "generated": "2026-12-05T18:13:12.600198+00:00",
   "hours": 24,
   "items": [
     {
@@ -57,15 +57,26 @@
       "published": "2026-12-04T00:00:00+00:00"
     },
     {
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33576",
-      "feed_id": "https://isc.sans.edu/diary/rss/33576",
-      "date": "Fri, 04 Dec 2026 17:26:31 GMT",
-      "detail": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "date": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "detail": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-04T17:26:31+00:00"
+      "source": "BleepingComputer",
+      "published": "2026-12-05T15:05:15+00:00"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "date": "Sat, 05 Dec 2026 09:10:19 -0500",
+      "detail": "[...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-05T14:10:19+00:00"
     },
     {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -90,202 +101,114 @@
       "published": "2026-12-04T19:18:19+00:00"
     },
     {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "date": "Fri, 04 Dec 2026 13:09:49 -0500",
-      "detail": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T18:09:49+00:00"
-    },
-    {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "date": "Fri, 04 Dec 2026 10:00:10 -0500",
-      "detail": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T15:00:10+00:00"
-    },
-    {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "date": "Fri, 04 Dec 2026 09:15:23 -0500",
-      "detail": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T14:15:23+00:00"
-    },
-    {
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-      "feed_id": "https://www.securityweek.com/?p=51234",
-      "date": "Fri, 04 Dec 2026 15:13:53 +0000",
-      "detail": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-04T15:13:53+00:00"
-    },
-    {
-      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-      "feed_id": "https://www.securityweek.com/?p=51216",
-      "date": "Fri, 04 Dec 2026 13:18:36 +0000",
-      "detail": "Experts commented on the NSA\u2019s call to speed up the post-quantum transition, Anthropic\u2019s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-04T13:18:36+00:00"
-    },
-    {
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "feed_id": "https://www.securityweek.com/?p=51211",
-      "date": "Fri, 04 Dec 2026 11:50:11 +0000",
-      "detail": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-04T11:50:11+00:00"
-    },
-    {
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "feed_id": "https://www.securityweek.com/?p=51209",
-      "date": "Fri, 04 Dec 2026 11:34:01 +0000",
-      "detail": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-04T11:34:01+00:00"
-    },
-    {
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "feed_id": "https://www.securityweek.com/?p=51207",
-      "date": "Fri, 04 Dec 2026 10:51:24 +0000",
-      "detail": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-04T10:51:24+00:00"
-    },
-    {
-      "title": "Turkish Airlines Business Class Services By soul",
-      "url": "https://www.ransomlook.io//group/soul",
-      "feed_id": "f44d0d62546fa06ecbfc3cbce6733a22b80e7687c3d345cc6886802e5bbeb850",
-      "date": "Sat, 05 Dec 2026 06:16:52 GMT",
-      "detail": "Sector: Business (general) aviation | Location: Turkey | Employees: 183 | Revenue: $9.8 million | Deadline: 2026-12-06 04:25 UTC This company maintains fixed-wing and rotary-wing aircraft. Its core services include aircraft management (AOC), aircraft maintenance, charter services, and hangar services. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "iDocket By wallstreet",
+      "url": "https://www.ransomlook.io//group/wallstreet",
+      "feed_id": "567e2f864c085084ecb433f3798c4306d82dc111ade76b8c0a74741d57dc49fc",
+      "date": "Sat, 05 Dec 2026 17:18:31 GMT",
+      "detail": "iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-05T06:16:52+00:00"
+      "published": "2026-12-05T17:18:31+00:00"
     },
     {
-      "title": "specialty-hospital.com By scarlettgroup",
-      "url": "https://www.ransomlook.io//group/scarlettgroup",
-      "feed_id": "72af796897d0d0073a85c2fff6b745a8f681e73849c6984a9a70ce1472678a44",
-      "date": "Sat, 05 Dec 2026 05:17:12 GMT",
-      "detail": "The Specialty Hospital is a private teaching hospital in Amman, Jordan, established in 1993, offering advanced medical care and specialized surgical services to local and international patients. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Hunza Group By lamashtu",
+      "url": "https://www.ransomlook.io//group/lamashtu",
+      "feed_id": "16b41ba2d71f670bdc16ff8f22ff4b91208f89ec3a6b5e9ca8976328ee6e2eca",
+      "date": "Sat, 05 Dec 2026 17:18:08 GMT",
+      "detail": "hunzagroup.com - With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-05T05:17:12+00:00"
+      "published": "2026-12-05T17:18:08+00:00"
     },
     {
-      "title": "University of Rochester Medical Center LEAK DATE: 2026-12-04 By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "268c992a5d64e15c9d0c43d6c915fff6d6554af44485464f04c34550bcb10f96",
-      "date": "Sat, 05 Dec 2026 05:17:10 GMT",
-      "detail": "University of Rochester Medical Center (URMC) is a US academic health system (urmc.rochester.edu, $6.0B revenue) Today, we are leaking the following data: 3,421,361 research and survey records across 521 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Enteracloud By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "9da651b8fbf2e05c1c15fd5468f8aba73579420472c59d7cb1e74b73143b7d1a",
+      "date": "Sat, 05 Dec 2026 15:17:11 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-05T05:17:10+00:00"
+      "published": "2026-12-05T15:17:11+00:00"
     },
     {
-      "title": "UChicago Medicine LEAK DATE: 2026-12-04 By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "6f5c2ae375bd33fec71eab4d7f8cf58e2644f670f914d56709d709ffd48d6de4",
-      "date": "Sat, 05 Dec 2026 05:17:09 GMT",
-      "detail": "UChicago Medicine is a US academic health system (uchicagomedicine.org, $5.2B revenue) Today, we are leaking the following data: 2,516,602 research and survey records across 232 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "ZYCA (Zamsky Yao Chartered Accountants) By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "b34aa735289c8fe908e5f0886704f5e7979075eb9b131b2589b9a07711fbb24e",
+      "date": "Sat, 05 Dec 2026 13:19:11 GMT",
+      "detail": "Accounting Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-05T05:17:09+00:00"
+      "published": "2026-12-05T13:19:11+00:00"
     },
     {
-      "title": "Liberty Mutual LEAK DATE: 2026-12-04 By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "c4ebb81d051e3b3a3dd798b0c551a7380ef21415653a01043c5fcd449c607591",
-      "date": "Sat, 05 Dec 2026 05:17:08 GMT",
-      "detail": "Liberty Mutual is a US insurance company and one of the largest property and casualty insurers in the world (libertymutual.com, $50.5B revenue) Today, we are leaking the following data (47 GB compressed): 165,014 insurance project records with customer names, home addresses, property details, conditions, and claim information 257,063 customer home photos: interiors, exteriors, roofs, and property documentation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "NCM Engineering By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "bbebfbfdb93d891e73eb79a9cdc7e61c7f0e934a4032ca3f00c79523ecf4ff4d",
+      "date": "Sat, 05 Dec 2026 13:19:10 GMT",
+      "detail": "Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-05T05:17:08+00:00"
+      "published": "2026-12-05T13:19:10+00:00"
     },
     {
-      "title": "Turkish Airlines Business Class Services (soul)",
-      "url": "https://cti.fyi/groups/soul.html",
-      "feed_id": "26a96ea961e7a0297fcdea45f6725a7e",
-      "date": "Sat, 05 Dec 2026 05:09:18 +0000",
-      "detail": "Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "SUPERYACHTSCREW (MarineMax / Northrop and Johnson) (h4x0r LAaB)",
+      "url": "https://cti.fyi/groups/h4x0r LAaB.html",
+      "feed_id": "4ae65a4beb111726925b6d81500ba319",
+      "date": "Sat, 05 Dec 2026 18:10:31 +0000",
+      "detail": "Threat Syndicate: h4x0r LAaB Claimed Victim: SUPERYACHTSCREW (MarineMax / Northrop and Johnson) Date Discovered: 2026-12-05 18:10:31.161560 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#superyachtscrew-marinemax-northrop-and-johnson Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-05T05:09:18+00:00"
+      "published": "2026-12-05T18:10:31+00:00"
     },
     {
-      "title": "Ochsner Health (Redwire)",
-      "url": "https://cti.fyi/groups/Redwire.html",
-      "feed_id": "f10ce53e92839e85b74c22e690abc793",
-      "date": "Sat, 05 Dec 2026 04:09:41 +0000",
-      "detail": "Threat Syndicate: Redwire Claimed Victim: Ochsner Health Date Discovered: 2026-12-05 04:09:41.940392 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#ochsner-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "MUFON (h4x0r LAaB)",
+      "url": "https://cti.fyi/groups/h4x0r LAaB.html",
+      "feed_id": "c043e9321831b56a7be460187f8cccb3",
+      "date": "Sat, 05 Dec 2026 18:10:31 +0000",
+      "detail": "Threat Syndicate: h4x0r LAaB Claimed Victim: MUFON Date Discovered: 2026-12-05 18:10:31.161560 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#mufon Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-05T04:09:41+00:00"
+      "published": "2026-12-05T18:10:31+00:00"
     },
     {
-      "title": "OBSOFT Opens a New Front (OBSOFT)",
-      "url": "https://cti.fyi/groups/OBSOFT.html",
-      "feed_id": "9ee866f83cd09bfab5c244960ffb234b",
-      "date": "Sat, 05 Dec 2026 03:48:00 +0000",
-      "detail": "Threat Syndicate: OBSOFT Claimed Victim: OBSOFT Opens a New Front Date Published: 2026-12-05 03:48:00 Date Discovered: 2026-12-05 04:08:19.718351 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/sfultpdkjrphwqmsfbgkwqlimwzemb Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Balcke-Duerr - Pomodoro (Mutares Only).zip (BrainCipher)",
+      "url": "https://cti.fyi/groups/BrainCipher.html",
+      "feed_id": "26be5352251e423e9f9ac47ad1ea4b7f",
+      "date": "Sat, 05 Dec 2026 18:01:56 +0000",
+      "detail": "Threat Syndicate: BrainCipher Claimed Victim: Balcke-Duerr - Pomodoro (Mutares Only).zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Balcke-Duerr%20-%20Pomodoro%20%28Mutares%20Only%29.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-05T03:48:00+00:00"
+      "published": "2026-12-05T18:01:56+00:00"
     },
     {
-      "title": "specialty-hospital.com (Scarlettgroup)",
-      "url": "https://cti.fyi/groups/Scarlettgroup.html",
-      "feed_id": "46fbc17e7b427347e4852b4e0e4ab154",
-      "date": "Sat, 05 Dec 2026 03:36:27 +0000",
-      "detail": "Threat Syndicate: Scarlettgroup Claimed Victim: specialty-hospital.com Date Published: 2026-12-05 03:36:27 Date Discovered: 2026-12-05 04:08:18.712604 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#bf3070016cf1cc1e49 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Cherry - Documents.zip (BrainCipher)",
+      "url": "https://cti.fyi/groups/BrainCipher.html",
+      "feed_id": "0059635376a6c53a85447b061e50e8df",
+      "date": "Sat, 05 Dec 2026 18:01:56 +0000",
+      "detail": "Threat Syndicate: BrainCipher Claimed Victim: Cherry - Documents.zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Cherry%20-%20Documents.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-05T03:36:27+00:00"
+      "published": "2026-12-05T18:01:56+00:00"
     },
     {
-      "title": "KFC Corporation (Inception)",
-      "url": "https://cti.fyi/groups/Inception.html",
-      "feed_id": "f239ed243a87f8f71bf748917fe8f873",
-      "date": "Sat, 05 Dec 2026 00:00:00 +0000",
-      "detail": "Threat Syndicate: Inception Claimed Victim: KFC Corporation Date Published: 2026-12-05 00:00:00 Date Discovered: 2026-12-04 01:07:21.490534 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#kfc-corporation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Conexus_Legal II invio 7 giu.zip (BrainCipher)",
+      "url": "https://cti.fyi/groups/BrainCipher.html",
+      "feed_id": "684dd7bc426abb4b3aacde0b63f49861",
+      "date": "Sat, 05 Dec 2026 18:01:56 +0000",
+      "detail": "Threat Syndicate: BrainCipher Claimed Victim: Conexus_Legal II invio 7 giu.zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Conexus_Legal%20II%20invio%207%20giu.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-05T00:00:00+00:00"
+      "published": "2026-12-05T18:01:56+00:00"
     }
   ],
   "sources": [
@@ -306,8 +229,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -362,28 +285,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 9,
-      "shown": 5,
+      "recent": 4,
+      "shown": 4,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 7,
-      "shown": 5,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 50,
+      "recent": 49,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 23,
+      "recent": 34,
       "shown": 5,
       "undated": 0
     }

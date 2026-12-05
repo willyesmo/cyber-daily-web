@@ -1,0 +1,140 @@
+CYBER DAILY — 2026-12-05 18:13 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+17 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-04T00:00:00+00:00
+Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-139934
+Fabricante: Microsoft
+Producto: Azure API Management (APIM)
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-07
+Uso conocido en ransomware: Unknown
+Notas de CISA: Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934
+
+CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-04T00:00:00+00:00
+Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-80325
+Fabricante: Ping Identity
+Producto: PingIDM
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-07
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325
+
+CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-04T00:00:00+00:00
+Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-80326
+Fabricante: Ping Identity
+Producto: PingIDM
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-07
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326
+
+GL.iNet admits using reverse shells on routers during breach response
+BleepingComputer | Research / advisory | 2026-12-05T15:05:15+00:00
+GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+
+CTM360: Fake Google Play and App Store pages push casino scams
+BleepingComputer | Research / advisory | 2026-12-05T14:10:19+00:00
+[...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/
+
+G.SKILL website hacked to distribute malware in software downloads
+BleepingComputer | Research / advisory | 2026-12-04T21:56:42+00:00
+The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
+
+Critical JetBrains TeamCity flaw exploited to hijack build agents
+BleepingComputer | Research / advisory | 2026-12-04T19:18:19+00:00
+Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
+CVEs: CVE-2026-136858
+https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
+
+iDocket By wallstreet
+RansomLook | Ransomware claim / observation | 2026-12-05T17:18:31+00:00
+iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/wallstreet
+
+Hunza Group By lamashtu
+RansomLook | Ransomware claim / observation | 2026-12-05T17:18:08+00:00
+hunzagroup.com - With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lamashtu
+
+Enteracloud By qilin
+RansomLook | Ransomware claim / observation | 2026-12-05T15:17:11+00:00
+Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+ZYCA (Zamsky Yao Chartered Accountants) By qilin
+RansomLook | Ransomware claim / observation | 2026-12-05T13:19:11+00:00
+Accounting Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+NCM Engineering By qilin
+RansomLook | Ransomware claim / observation | 2026-12-05T13:19:10+00:00
+Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+SUPERYACHTSCREW (MarineMax / Northrop and Johnson) (h4x0r LAaB)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:10:31+00:00
+Threat Syndicate: h4x0r LAaB Claimed Victim: SUPERYACHTSCREW (MarineMax / Northrop and Johnson) Date Discovered: 2026-12-05 18:10:31.161560 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#superyachtscrew-marinemax-northrop-and-johnson Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/h4x0r LAaB.html
+
+MUFON (h4x0r LAaB)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:10:31+00:00
+Threat Syndicate: h4x0r LAaB Claimed Victim: MUFON Date Discovered: 2026-12-05 18:10:31.161560 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#mufon Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/h4x0r LAaB.html
+
+Balcke-Duerr - Pomodoro (Mutares Only).zip (BrainCipher)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:01:56+00:00
+Threat Syndicate: BrainCipher Claimed Victim: Balcke-Duerr - Pomodoro (Mutares Only).zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Balcke-Duerr%20-%20Pomodoro%20%28Mutares%20Only%29.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/BrainCipher.html
+
+Cherry - Documents.zip (BrainCipher)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:01:56+00:00
+Threat Syndicate: BrainCipher Claimed Victim: Cherry - Documents.zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Cherry%20-%20Documents.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/BrainCipher.html
+
+Conexus_Legal II invio 7 giu.zip (BrainCipher)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:01:56+00:00
+Threat Syndicate: BrainCipher Claimed Victim: Conexus_Legal II invio 7 giu.zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Conexus_Legal%20II%20invio%207%20giu.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/BrainCipher.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=3; shown=3; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=4; shown=4; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=49; shown=5; undated excluded=0
+CTI.fyi: OK; recent=34; shown=5; undated excluded=0

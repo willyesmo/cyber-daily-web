@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-05 08:06 UTC
+CYBER DAILY — 2026-12-05 18:13 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-24 entries selected. Feed excerpts, not full-article or AI analysis.
+17 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability
@@ -39,11 +39,17 @@ Uso conocido en ransomware: Unknown
 Notas de CISA: https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326
 
-Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)
-SANS Internet Storm Center | Research / advisory | 2026-12-04T17:26:31+00:00
-About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.
-CVEs: CVE-2026-114938
-https://isc.sans.edu/diary/rss/33576
+GL.iNet admits using reverse shells on routers during breach response
+BleepingComputer | Research / advisory | 2026-12-05T15:05:15+00:00
+GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+
+CTM360: Fake Google Play and App Store pages push casino scams
+BleepingComputer | Research / advisory | 2026-12-05T14:10:19+00:00
+[...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/
 
 G.SKILL website hacked to distribute malware in software downloads
 BleepingComputer | Research / advisory | 2026-12-04T21:56:42+00:00
@@ -57,118 +63,70 @@ Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a c
 CVEs: CVE-2026-136858
 https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
 
-Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
-BleepingComputer | Research / advisory | 2026-12-04T18:09:49+00:00
-Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]
+iDocket By wallstreet
+RansomLook | Ransomware claim / observation | 2026-12-05T17:18:31+00:00
+iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
+https://www.ransomlook.io//group/wallstreet
 
-Vibe hacking: AI lowers the bar for tinkerers and attackers
-BleepingComputer | Research / advisory | 2026-12-04T15:00:10+00:00
-AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]
+Hunza Group By lamashtu
+RansomLook | Ransomware claim / observation | 2026-12-05T17:18:08+00:00
+hunzagroup.com - With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/
+https://www.ransomlook.io//group/lamashtu
 
-Hackers use 820 YouTube videos to spread Roblox-themed malware
-BleepingComputer | Research / advisory | 2026-12-04T14:15:23+00:00
-A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]
+Enteracloud By qilin
+RansomLook | Ransomware claim / observation | 2026-12-05T15:17:11+00:00
+Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/
+https://www.ransomlook.io//group/qilin
 
-In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities
-SecurityWeek | Research / advisory | 2026-12-04T15:13:53+00:00
-Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .
+ZYCA (Zamsky Yao Chartered Accountants) By qilin
+RansomLook | Ransomware claim / observation | 2026-12-05T13:19:11+00:00
+Accounting Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/
+https://www.ransomlook.io//group/qilin
 
-Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday
-SecurityWeek | Research / advisory | 2026-12-04T13:18:36+00:00
-Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .
+NCM Engineering By qilin
+RansomLook | Ransomware claim / observation | 2026-12-05T13:19:10+00:00
+Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
+https://www.ransomlook.io//group/qilin
 
-DoorDash User Information Compromised in AI-Assisted Attack
-SecurityWeek | Research / advisory | 2026-12-04T11:50:11+00:00
-The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .
+SUPERYACHTSCREW (MarineMax / Northrop and Johnson) (h4x0r LAaB)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:10:31+00:00
+Threat Syndicate: h4x0r LAaB Claimed Victim: SUPERYACHTSCREW (MarineMax / Northrop and Johnson) Date Discovered: 2026-12-05 18:10:31.161560 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#superyachtscrew-marinemax-northrop-and-johnson Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+https://cti.fyi/groups/h4x0r LAaB.html
 
-Acquia Data Breach Puts Customer Credentials at Risk
-SecurityWeek | Research / advisory | 2026-12-04T11:34:01+00:00
-The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .
+MUFON (h4x0r LAaB)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:10:31+00:00
+Threat Syndicate: h4x0r LAaB Claimed Victim: MUFON Date Discovered: 2026-12-05 18:10:31.161560 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#mufon Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+https://cti.fyi/groups/h4x0r LAaB.html
 
-JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
-SecurityWeek | Research / advisory | 2026-12-04T10:51:24+00:00
-Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .
-CVEs: CVE-2026-136858
-https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
-
-Turkish Airlines Business Class Services By soul
-RansomLook | Ransomware claim / observation | 2026-12-05T06:16:52+00:00
-Sector: Business (general) aviation | Location: Turkey | Employees: 183 | Revenue: $9.8 million | Deadline: 2026-12-06 04:25 UTC This company maintains fixed-wing and rotary-wing aircraft. Its core services include aircraft management (AOC), aircraft maintenance, charter services, and hangar services. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Balcke-Duerr - Pomodoro (Mutares Only).zip (BrainCipher)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:01:56+00:00
+Threat Syndicate: BrainCipher Claimed Victim: Balcke-Duerr - Pomodoro (Mutares Only).zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Balcke-Duerr%20-%20Pomodoro%20%28Mutares%20Only%29.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/soul
+https://cti.fyi/groups/BrainCipher.html
 
-specialty-hospital.com By scarlettgroup
-RansomLook | Ransomware claim / observation | 2026-12-05T05:17:12+00:00
-The Specialty Hospital is a private teaching hospital in Amman, Jordan, established in 1993, offering advanced medical care and specialized surgical services to local and international patients. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Cherry - Documents.zip (BrainCipher)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:01:56+00:00
+Threat Syndicate: BrainCipher Claimed Victim: Cherry - Documents.zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Cherry%20-%20Documents.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/scarlettgroup
+https://cti.fyi/groups/BrainCipher.html
 
-University of Rochester Medical Center LEAK DATE: 2026-12-04 By redwire
-RansomLook | Ransomware claim / observation | 2026-12-05T05:17:10+00:00
-University of Rochester Medical Center (URMC) is a US academic health system (urmc.rochester.edu, $6.0B revenue) Today, we are leaking the following data: 3,421,361 research and survey records across 521 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Conexus_Legal II invio 7 giu.zip (BrainCipher)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T18:01:56+00:00
+Threat Syndicate: BrainCipher Claimed Victim: Conexus_Legal II invio 7 giu.zip Date Discovered: 2026-12-05 18:01:56.593221 Post URL: http://6fadokzetvvc645625hoqftpmsp73psewqtszaim5i7li6jxllfakfid.onion/Conexus_Legal%20II%20invio%207%20giu.zip Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/redwire
-
-UChicago Medicine LEAK DATE: 2026-12-04 By redwire
-RansomLook | Ransomware claim / observation | 2026-12-05T05:17:09+00:00
-UChicago Medicine is a US academic health system (uchicagomedicine.org, $5.2B revenue) Today, we are leaking the following data: 2,516,602 research and survey records across 232 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/redwire
-
-Liberty Mutual LEAK DATE: 2026-12-04 By redwire
-RansomLook | Ransomware claim / observation | 2026-12-05T05:17:08+00:00
-Liberty Mutual is a US insurance company and one of the largest property and casualty insurers in the world (libertymutual.com, $50.5B revenue) Today, we are leaking the following data (47 GB compressed): 165,014 insurance project records with customer names, home addresses, property details, conditions, and claim information 257,063 customer home photos: interiors, exteriors, roofs, and property documentation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/redwire
-
-Turkish Airlines Business Class Services (soul)
-CTI.fyi | Ransomware claim / observation | 2026-12-05T05:09:18+00:00
-Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/soul.html
-
-Ochsner Health (Redwire)
-CTI.fyi | Ransomware claim / observation | 2026-12-05T04:09:41+00:00
-Threat Syndicate: Redwire Claimed Victim: Ochsner Health Date Discovered: 2026-12-05 04:09:41.940392 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#ochsner-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Redwire.html
-
-OBSOFT Opens a New Front (OBSOFT)
-CTI.fyi | Ransomware claim / observation | 2026-12-05T03:48:00+00:00
-Threat Syndicate: OBSOFT Claimed Victim: OBSOFT Opens a New Front Date Published: 2026-12-05 03:48:00 Date Discovered: 2026-12-05 04:08:19.718351 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/sfultpdkjrphwqmsfbgkwqlimwzemb Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/OBSOFT.html
-
-specialty-hospital.com (Scarlettgroup)
-CTI.fyi | Ransomware claim / observation | 2026-12-05T03:36:27+00:00
-Threat Syndicate: Scarlettgroup Claimed Victim: specialty-hospital.com Date Published: 2026-12-05 03:36:27 Date Discovered: 2026-12-05 04:08:18.712604 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#bf3070016cf1cc1e49 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Scarlettgroup.html
-
-KFC Corporation (Inception)
-CTI.fyi | Ransomware claim / observation | 2026-12-05T00:00:00+00:00
-Threat Syndicate: Inception Claimed Victim: KFC Corporation Date Published: 2026-12-05 00:00:00 Date Discovered: 2026-12-04 01:07:21.490534 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#kfc-corporation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Inception.html
+https://cti.fyi/groups/BrainCipher.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=3; shown=3; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
@@ -176,7 +134,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=9; shown=5; undated excluded=0
-SecurityWeek: OK; recent=7; shown=5; undated excluded=0
-RansomLook: OK; recent=50; shown=5; undated excluded=0
-CTI.fyi: OK; recent=23; shown=5; undated excluded=0
+BleepingComputer: OK; recent=4; shown=4; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=49; shown=5; undated excluded=0
+CTI.fyi: OK; recent=34; shown=5; undated excluded=0
