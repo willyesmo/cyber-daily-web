@@ -1,0 +1,391 @@
+{
+  "generated": "2026-12-05T08:06:58.168961+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+      "date": "2026-12-04",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Microsoft",
+        "Producto": "Azure API Management (APIM)",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-07",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
+      "date": "2026-12-04",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Ping Identity",
+        "Producto": "PingIDM",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-07",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+      "date": "2026-12-04",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Ping Identity",
+        "Producto": "PingIDM",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-07",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "feed_id": "https://isc.sans.edu/diary/rss/33576",
+      "date": "Fri, 04 Dec 2026 17:26:31 GMT",
+      "detail": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-04T17:26:31+00:00"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "date": "Fri, 04 Dec 2026 16:56:42 -0500",
+      "detail": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T21:56:42+00:00"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "date": "Fri, 04 Dec 2026 14:18:19 -0500",
+      "detail": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T19:18:19+00:00"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "date": "Fri, 04 Dec 2026 13:09:49 -0500",
+      "detail": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T18:09:49+00:00"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "date": "Fri, 04 Dec 2026 10:00:10 -0500",
+      "detail": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T15:00:10+00:00"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "date": "Fri, 04 Dec 2026 09:15:23 -0500",
+      "detail": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T14:15:23+00:00"
+    },
+    {
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "feed_id": "https://www.securityweek.com/?p=51234",
+      "date": "Fri, 04 Dec 2026 15:13:53 +0000",
+      "detail": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-04T15:13:53+00:00"
+    },
+    {
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "feed_id": "https://www.securityweek.com/?p=51216",
+      "date": "Fri, 04 Dec 2026 13:18:36 +0000",
+      "detail": "Experts commented on the NSA\u2019s call to speed up the post-quantum transition, Anthropic\u2019s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-04T13:18:36+00:00"
+    },
+    {
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "feed_id": "https://www.securityweek.com/?p=51211",
+      "date": "Fri, 04 Dec 2026 11:50:11 +0000",
+      "detail": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-04T11:50:11+00:00"
+    },
+    {
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "feed_id": "https://www.securityweek.com/?p=51209",
+      "date": "Fri, 04 Dec 2026 11:34:01 +0000",
+      "detail": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-04T11:34:01+00:00"
+    },
+    {
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "feed_id": "https://www.securityweek.com/?p=51207",
+      "date": "Fri, 04 Dec 2026 10:51:24 +0000",
+      "detail": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-04T10:51:24+00:00"
+    },
+    {
+      "title": "Turkish Airlines Business Class Services By soul",
+      "url": "https://www.ransomlook.io//group/soul",
+      "feed_id": "f44d0d62546fa06ecbfc3cbce6733a22b80e7687c3d345cc6886802e5bbeb850",
+      "date": "Sat, 05 Dec 2026 06:16:52 GMT",
+      "detail": "Sector: Business (general) aviation | Location: Turkey | Employees: 183 | Revenue: $9.8 million | Deadline: 2026-12-06 04:25 UTC This company maintains fixed-wing and rotary-wing aircraft. Its core services include aircraft management (AOC), aircraft maintenance, charter services, and hangar services. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-05T06:16:52+00:00"
+    },
+    {
+      "title": "specialty-hospital.com By scarlettgroup",
+      "url": "https://www.ransomlook.io//group/scarlettgroup",
+      "feed_id": "72af796897d0d0073a85c2fff6b745a8f681e73849c6984a9a70ce1472678a44",
+      "date": "Sat, 05 Dec 2026 05:17:12 GMT",
+      "detail": "The Specialty Hospital is a private teaching hospital in Amman, Jordan, established in 1993, offering advanced medical care and specialized surgical services to local and international patients. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-05T05:17:12+00:00"
+    },
+    {
+      "title": "University of Rochester Medical Center LEAK DATE: 2026-12-04 By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "268c992a5d64e15c9d0c43d6c915fff6d6554af44485464f04c34550bcb10f96",
+      "date": "Sat, 05 Dec 2026 05:17:10 GMT",
+      "detail": "University of Rochester Medical Center (URMC) is a US academic health system (urmc.rochester.edu, $6.0B revenue) Today, we are leaking the following data: 3,421,361 research and survey records across 521 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-05T05:17:10+00:00"
+    },
+    {
+      "title": "UChicago Medicine LEAK DATE: 2026-12-04 By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "6f5c2ae375bd33fec71eab4d7f8cf58e2644f670f914d56709d709ffd48d6de4",
+      "date": "Sat, 05 Dec 2026 05:17:09 GMT",
+      "detail": "UChicago Medicine is a US academic health system (uchicagomedicine.org, $5.2B revenue) Today, we are leaking the following data: 2,516,602 research and survey records across 232 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-05T05:17:09+00:00"
+    },
+    {
+      "title": "Liberty Mutual LEAK DATE: 2026-12-04 By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "c4ebb81d051e3b3a3dd798b0c551a7380ef21415653a01043c5fcd449c607591",
+      "date": "Sat, 05 Dec 2026 05:17:08 GMT",
+      "detail": "Liberty Mutual is a US insurance company and one of the largest property and casualty insurers in the world (libertymutual.com, $50.5B revenue) Today, we are leaking the following data (47 GB compressed): 165,014 insurance project records with customer names, home addresses, property details, conditions, and claim information 257,063 customer home photos: interiors, exteriors, roofs, and property documentation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-05T05:17:08+00:00"
+    },
+    {
+      "title": "Turkish Airlines Business Class Services (soul)",
+      "url": "https://cti.fyi/groups/soul.html",
+      "feed_id": "26a96ea961e7a0297fcdea45f6725a7e",
+      "date": "Sat, 05 Dec 2026 05:09:18 +0000",
+      "detail": "Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-05T05:09:18+00:00"
+    },
+    {
+      "title": "Ochsner Health (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "f10ce53e92839e85b74c22e690abc793",
+      "date": "Sat, 05 Dec 2026 04:09:41 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Ochsner Health Date Discovered: 2026-12-05 04:09:41.940392 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#ochsner-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-05T04:09:41+00:00"
+    },
+    {
+      "title": "OBSOFT Opens a New Front (OBSOFT)",
+      "url": "https://cti.fyi/groups/OBSOFT.html",
+      "feed_id": "9ee866f83cd09bfab5c244960ffb234b",
+      "date": "Sat, 05 Dec 2026 03:48:00 +0000",
+      "detail": "Threat Syndicate: OBSOFT Claimed Victim: OBSOFT Opens a New Front Date Published: 2026-12-05 03:48:00 Date Discovered: 2026-12-05 04:08:19.718351 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/sfultpdkjrphwqmsfbgkwqlimwzemb Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-05T03:48:00+00:00"
+    },
+    {
+      "title": "specialty-hospital.com (Scarlettgroup)",
+      "url": "https://cti.fyi/groups/Scarlettgroup.html",
+      "feed_id": "46fbc17e7b427347e4852b4e0e4ab154",
+      "date": "Sat, 05 Dec 2026 03:36:27 +0000",
+      "detail": "Threat Syndicate: Scarlettgroup Claimed Victim: specialty-hospital.com Date Published: 2026-12-05 03:36:27 Date Discovered: 2026-12-05 04:08:18.712604 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#bf3070016cf1cc1e49 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-05T03:36:27+00:00"
+    },
+    {
+      "title": "KFC Corporation (Inception)",
+      "url": "https://cti.fyi/groups/Inception.html",
+      "feed_id": "f239ed243a87f8f71bf748917fe8f873",
+      "date": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "detail": "Threat Syndicate: Inception Claimed Victim: KFC Corporation Date Published: 2026-12-05 00:00:00 Date Discovered: 2026-12-04 01:07:21.490534 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#kfc-corporation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-05T00:00:00+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 9,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 7,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 50,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 23,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}

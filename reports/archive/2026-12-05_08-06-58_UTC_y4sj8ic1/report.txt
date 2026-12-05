@@ -1,0 +1,182 @@
+CYBER DAILY — 2026-12-05 08:06 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+24 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-04T00:00:00+00:00
+Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-139934
+Fabricante: Microsoft
+Producto: Azure API Management (APIM)
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-07
+Uso conocido en ransomware: Unknown
+Notas de CISA: Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934
+
+CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-04T00:00:00+00:00
+Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-80325
+Fabricante: Ping Identity
+Producto: PingIDM
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-07
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325
+
+CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-04T00:00:00+00:00
+Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-80326
+Fabricante: Ping Identity
+Producto: PingIDM
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-07
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326
+
+Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)
+SANS Internet Storm Center | Research / advisory | 2026-12-04T17:26:31+00:00
+About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.
+CVEs: CVE-2026-114938
+https://isc.sans.edu/diary/rss/33576
+
+G.SKILL website hacked to distribute malware in software downloads
+BleepingComputer | Research / advisory | 2026-12-04T21:56:42+00:00
+The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
+
+Critical JetBrains TeamCity flaw exploited to hijack build agents
+BleepingComputer | Research / advisory | 2026-12-04T19:18:19+00:00
+Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
+CVEs: CVE-2026-136858
+https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
+
+Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+BleepingComputer | Research / advisory | 2026-12-04T18:09:49+00:00
+Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
+
+Vibe hacking: AI lowers the bar for tinkerers and attackers
+BleepingComputer | Research / advisory | 2026-12-04T15:00:10+00:00
+AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/
+
+Hackers use 820 YouTube videos to spread Roblox-themed malware
+BleepingComputer | Research / advisory | 2026-12-04T14:15:23+00:00
+A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/
+
+In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities
+SecurityWeek | Research / advisory | 2026-12-04T15:13:53+00:00
+Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/
+
+Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday
+SecurityWeek | Research / advisory | 2026-12-04T13:18:36+00:00
+Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
+
+DoorDash User Information Compromised in AI-Assisted Attack
+SecurityWeek | Research / advisory | 2026-12-04T11:50:11+00:00
+The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+
+Acquia Data Breach Puts Customer Credentials at Risk
+SecurityWeek | Research / advisory | 2026-12-04T11:34:01+00:00
+The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+
+JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
+SecurityWeek | Research / advisory | 2026-12-04T10:51:24+00:00
+Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .
+CVEs: CVE-2026-136858
+https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
+
+Turkish Airlines Business Class Services By soul
+RansomLook | Ransomware claim / observation | 2026-12-05T06:16:52+00:00
+Sector: Business (general) aviation | Location: Turkey | Employees: 183 | Revenue: $9.8 million | Deadline: 2026-12-06 04:25 UTC This company maintains fixed-wing and rotary-wing aircraft. Its core services include aircraft management (AOC), aircraft maintenance, charter services, and hangar services. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/soul
+
+specialty-hospital.com By scarlettgroup
+RansomLook | Ransomware claim / observation | 2026-12-05T05:17:12+00:00
+The Specialty Hospital is a private teaching hospital in Amman, Jordan, established in 1993, offering advanced medical care and specialized surgical services to local and international patients. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/scarlettgroup
+
+University of Rochester Medical Center LEAK DATE: 2026-12-04 By redwire
+RansomLook | Ransomware claim / observation | 2026-12-05T05:17:10+00:00
+University of Rochester Medical Center (URMC) is a US academic health system (urmc.rochester.edu, $6.0B revenue) Today, we are leaking the following data: 3,421,361 research and survey records across 521 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+UChicago Medicine LEAK DATE: 2026-12-04 By redwire
+RansomLook | Ransomware claim / observation | 2026-12-05T05:17:09+00:00
+UChicago Medicine is a US academic health system (uchicagomedicine.org, $5.2B revenue) Today, we are leaking the following data: 2,516,602 research and survey records across 232 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+Liberty Mutual LEAK DATE: 2026-12-04 By redwire
+RansomLook | Ransomware claim / observation | 2026-12-05T05:17:08+00:00
+Liberty Mutual is a US insurance company and one of the largest property and casualty insurers in the world (libertymutual.com, $50.5B revenue) Today, we are leaking the following data (47 GB compressed): 165,014 insurance project records with customer names, home addresses, property details, conditions, and claim information 257,063 customer home photos: interiors, exteriors, roofs, and property documentation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+Turkish Airlines Business Class Services (soul)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T05:09:18+00:00
+Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/soul.html
+
+Ochsner Health (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T04:09:41+00:00
+Threat Syndicate: Redwire Claimed Victim: Ochsner Health Date Discovered: 2026-12-05 04:09:41.940392 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#ochsner-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Redwire.html
+
+OBSOFT Opens a New Front (OBSOFT)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T03:48:00+00:00
+Threat Syndicate: OBSOFT Claimed Victim: OBSOFT Opens a New Front Date Published: 2026-12-05 03:48:00 Date Discovered: 2026-12-05 04:08:19.718351 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/sfultpdkjrphwqmsfbgkwqlimwzemb Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/OBSOFT.html
+
+specialty-hospital.com (Scarlettgroup)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T03:36:27+00:00
+Threat Syndicate: Scarlettgroup Claimed Victim: specialty-hospital.com Date Published: 2026-12-05 03:36:27 Date Discovered: 2026-12-05 04:08:18.712604 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#bf3070016cf1cc1e49 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Scarlettgroup.html
+
+KFC Corporation (Inception)
+CTI.fyi | Ransomware claim / observation | 2026-12-05T00:00:00+00:00
+Threat Syndicate: Inception Claimed Victim: KFC Corporation Date Published: 2026-12-05 00:00:00 Date Discovered: 2026-12-04 01:07:21.490534 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#kfc-corporation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Inception.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=3; shown=3; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=9; shown=5; undated excluded=0
+SecurityWeek: OK; recent=7; shown=5; undated excluded=0
+RansomLook: OK; recent=50; shown=5; undated excluded=0
+CTI.fyi: OK; recent=23; shown=5; undated excluded=0
