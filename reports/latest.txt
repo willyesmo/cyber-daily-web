@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-06 00:18 UTC
+CYBER DAILY — 2026-12-06 07:52 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-11 entries selected. Feed excerpts, not full-article or AI analysis.
+14 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 Mixpanel discloses new security breach impacting customers
@@ -33,6 +33,12 @@ She urged developers to open their labs and technologies to testing and keep hum
 CVEs: Not stated in feed
 https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/
 
+Estes Express Lines By emperador
+RansomLook | Ransomware claim / observation | 2026-12-06T00:47:00+00:00
+The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations. The records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities. The personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees. The operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information. We also have a large archive of dispatch messages covering multiple years, providing additional insight into shipping and dispatch operations. An account mapping file is also included, identifying confirmed existing accounts. What we want: $100,000 in bitcoin or monero. The moment that timer hits zero the whole file goes public for free. Publication scheduled: 2026-12-26 00:47:57 UTC Size: 53.7 MB Sectors: Transportation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/emperador
+
 Mudajaya Group Berhad By lamashtu
 RansomLook | Ransomware claim / observation | 2026-12-05T21:17:55+00:00
 mudajaya.com - Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
@@ -57,11 +63,23 @@ iDocket.com is a platform for local-government and public-record services. Depen
 CVEs: Not stated in feed
 https://www.ransomlook.io//group/wallstreet
 
-Hunza Group By lamashtu
-RansomLook | Ransomware claim / observation | 2026-12-05T17:18:08+00:00
-hunzagroup.com - With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Turkish Airlines Business Class Services (soul)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T04:25:00+00:00
+Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Published: 2026-12-06 04:25:00 Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/lamashtu
+https://cti.fyi/groups/soul.html
+
+Mount Sinai Health System (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T03:09:43+00:00
+Threat Syndicate: Redwire Claimed Victim: Mount Sinai Health System Date Discovered: 2026-12-06 03:09:43.728681 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#mount-sinai-health-system Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Redwire.html
+
+Estes Express Lines (Emperador)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T00:47:00+00:00
+Threat Syndicate: Emperador Claimed Victim: Estes Express Lines Date Published: 2026-12-06 00:47:00 Date Discovered: 2026-12-06 01:07:18.729294 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Emperador.html
 
 bloomapp.com (Kotik)
 CTI.fyi | Ransomware claim / observation | 2026-12-06T00:00:00+00:00
@@ -82,5 +100,5 @@ ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
 BleepingComputer: OK; recent=4; shown=4; undated excluded=0
 SecurityWeek: OK; recent=1; shown=1; undated excluded=0
-RansomLook: OK; recent=17; shown=5; undated excluded=0
-CTI.fyi: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=11; shown=5; undated excluded=0
+CTI.fyi: OK; recent=4; shown=4; undated excluded=0

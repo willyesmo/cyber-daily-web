@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T00:18:24.487595+00:00",
+  "generated": "2026-12-06T07:52:43.211373+00:00",
   "hours": 24,
   "items": [
     {
@@ -58,6 +58,17 @@
       "published": "2026-12-05T18:48:22+00:00"
     },
     {
+      "title": "Estes Express Lines By emperador",
+      "url": "https://www.ransomlook.io//group/emperador",
+      "feed_id": "e3566e776b8773d6e644df740dcfd52fd7175fc3421ed1f69478a9a889c6b233",
+      "date": "Sun, 06 Dec 2026 00:47:00 GMT",
+      "detail": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations. The records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities. The personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees. The operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information. We also have a large archive of dispatch messages covering multiple years, providing additional insight into shipping and dispatch operations. An account mapping file is also included, identifying confirmed existing accounts. What we want: $100,000 in bitcoin or monero. The moment that timer hits zero the whole file goes public for free. Publication scheduled: 2026-12-26 00:47:57 UTC Size: 53.7 MB Sectors: Transportation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-06T00:47:00+00:00"
+    },
+    {
       "title": "Mudajaya Group Berhad By lamashtu",
       "url": "https://www.ransomlook.io//group/lamashtu",
       "feed_id": "6b82e5ef24626e20a192336241b7bc791b0fedff1fd565d9be9a33d2019335ff",
@@ -102,15 +113,37 @@
       "published": "2026-12-05T17:18:31+00:00"
     },
     {
-      "title": "Hunza Group By lamashtu",
-      "url": "https://www.ransomlook.io//group/lamashtu",
-      "feed_id": "16b41ba2d71f670bdc16ff8f22ff4b91208f89ec3a6b5e9ca8976328ee6e2eca",
-      "date": "Sat, 05 Dec 2026 17:18:08 GMT",
-      "detail": "hunzagroup.com - With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "Turkish Airlines Business Class Services (soul)",
+      "url": "https://cti.fyi/groups/soul.html",
+      "feed_id": "26a96ea961e7a0297fcdea45f6725a7e",
+      "date": "Sun, 06 Dec 2026 04:25:00 +0000",
+      "detail": "Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Published: 2026-12-06 04:25:00 Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-05T17:18:08+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-12-06T04:25:00+00:00"
+    },
+    {
+      "title": "Mount Sinai Health System (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "efb0c8274d3365fb5c8e3c1879d00312",
+      "date": "Sun, 06 Dec 2026 03:09:43 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Mount Sinai Health System Date Discovered: 2026-12-06 03:09:43.728681 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#mount-sinai-health-system Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-06T03:09:43+00:00"
+    },
+    {
+      "title": "Estes Express Lines (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "6592e44b46daffe30b1c42e02595b089",
+      "date": "Sun, 06 Dec 2026 00:47:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Estes Express Lines Date Published: 2026-12-06 00:47:00 Date Discovered: 2026-12-06 01:07:18.729294 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-06T00:47:00+00:00"
     },
     {
       "title": "bloomapp.com (Kotik)",
@@ -212,15 +245,15 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 17,
+      "recent": 11,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 4,
+      "shown": 4,
       "undated": 0
     }
   ]

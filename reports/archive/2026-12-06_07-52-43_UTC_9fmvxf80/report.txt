@@ -1,0 +1,104 @@
+CYBER DAILY — 2026-12-06 07:52 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+14 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Mixpanel discloses new security breach impacting customers
+BleepingComputer | Research / advisory | 2026-12-05T20:33:30+00:00
+Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/
+
+Anthropic, OpenAI confirm flaws in cryptography securing the internet
+BleepingComputer | Research / advisory | 2026-12-05T19:29:11+00:00
+Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+
+GL.iNet admits using reverse shells on routers during breach response
+BleepingComputer | Research / advisory | 2026-12-05T15:05:15+00:00
+GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+
+CTM360: Fake Google Play and App Store pages push casino scams
+BleepingComputer | Research / advisory | 2026-12-05T14:10:19+00:00
+[...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/
+
+British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead
+SecurityWeek | Research / advisory | 2026-12-05T18:48:22+00:00
+She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/
+
+Estes Express Lines By emperador
+RansomLook | Ransomware claim / observation | 2026-12-06T00:47:00+00:00
+The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations. The records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities. The personal information includes driver names, personal email addresses, phone numbers, associated with drivers, terminals, shippers, and consignees. The operational data includes terminal information, facility addresses, gate access details, door codes, padlock codes, and rail yard access information. We also have a large archive of dispatch messages covering multiple years, providing additional insight into shipping and dispatch operations. An account mapping file is also included, identifying confirmed existing accounts. What we want: $100,000 in bitcoin or monero. The moment that timer hits zero the whole file goes public for free. Publication scheduled: 2026-12-26 00:47:57 UTC Size: 53.7 MB Sectors: Transportation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/emperador
+
+Mudajaya Group Berhad By lamashtu
+RansomLook | Ransomware claim / observation | 2026-12-05T21:17:55+00:00
+mudajaya.com - Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lamashtu
+
+Cleveland Independent School District By interlock
+RansomLook | Ransomware claim / observation | 2026-12-05T19:17:47+00:00
+www.clevelandisd.org The Cleveland School District (Cleveland ISD) is an educational institution committed to providing a quality education. Instead, they pursue personal gain and neglect their own security, putting all of their staff and students at risk. The Cleveland School District was compromised. They had the opportunity to resolve the matter peacefully without compromising their students' personal information or their own reputation, but due to their greed, they chose not to. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/interlock
+
+UNKNOWN - United States By vexy
+RansomLook | Ransomware claim / observation | 2026-12-05T18:18:14+00:00
+No description. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/vexy
+
+iDocket By wallstreet
+RansomLook | Ransomware claim / observation | 2026-12-05T17:18:31+00:00
+iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/wallstreet
+
+Turkish Airlines Business Class Services (soul)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T04:25:00+00:00
+Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Published: 2026-12-06 04:25:00 Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/soul.html
+
+Mount Sinai Health System (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T03:09:43+00:00
+Threat Syndicate: Redwire Claimed Victim: Mount Sinai Health System Date Discovered: 2026-12-06 03:09:43.728681 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#mount-sinai-health-system Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Redwire.html
+
+Estes Express Lines (Emperador)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T00:47:00+00:00
+Threat Syndicate: Emperador Claimed Victim: Estes Express Lines Date Published: 2026-12-06 00:47:00 Date Discovered: 2026-12-06 01:07:18.729294 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Emperador.html
+
+bloomapp.com (Kotik)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T00:00:00+00:00
+Threat Syndicate: Kotik Claimed Victim: bloomapp.com Date Published: 2026-12-06 00:00:00 Date Discovered: 2026-12-05 13:08:20.636852 Post URL: http://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion/volume/0/bloomapp Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Kotik.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=4; shown=4; undated excluded=0
+SecurityWeek: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=11; shown=5; undated excluded=0
+CTI.fyi: OK; recent=4; shown=4; undated excluded=0
