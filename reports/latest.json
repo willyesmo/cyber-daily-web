@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-07T00:25:15.096796+00:00",
+  "generated": "2026-12-07T13:53:27.232733+00:00",
   "hours": 24,
   "items": [
+    {
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33580",
+      "feed_id": "https://isc.sans.edu/diary/rss/33580",
+      "date": "Mon, 07 Dec 2026 02:15:11 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-07T02:15:11+00:00"
+    },
     {
       "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
       "url": "https://isc.sans.edu/diary/rss/33578",
@@ -12,6 +23,50 @@
       "kind": "Research / advisory",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-06T21:21:01+00:00"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "date": "Mon, 07 Dec 2026 07:21:42 -0500",
+      "detail": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T12:21:42+00:00"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "date": "Mon, 07 Dec 2026 06:18:27 -0500",
+      "detail": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T11:18:27+00:00"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "date": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "detail": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T09:34:17+00:00"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "date": "Mon, 07 Dec 2026 03:30:41 -0500",
+      "detail": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T08:30:41+00:00"
     },
     {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -25,158 +80,169 @@
       "published": "2026-12-06T21:27:55+00:00"
     },
     {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "date": "Sun, 06 Dec 2026 16:01:30 -0500",
-      "detail": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+      "feed_id": "https://www.securityweek.com/?p=51258",
+      "date": "Mon, 07 Dec 2026 13:25:47 +0000",
+      "detail": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T21:01:30+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-07T13:25:47+00:00"
     },
     {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "date": "Sun, 06 Dec 2026 13:36:49 -0500",
-      "detail": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "feed_id": "https://www.securityweek.com/?p=51255",
+      "date": "Mon, 07 Dec 2026 12:49:10 +0000",
+      "detail": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T18:36:49+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-07T12:49:10+00:00"
     },
     {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "date": "Sun, 06 Dec 2026 12:23:14 -0500",
-      "detail": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "feed_id": "https://www.securityweek.com/?p=51253",
+      "date": "Mon, 07 Dec 2026 12:00:38 +0000",
+      "detail": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T17:23:14+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-07T12:00:38+00:00"
     },
     {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "date": "Sun, 06 Dec 2026 10:13:25 -0500",
-      "detail": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "feed_id": "https://www.securityweek.com/?p=51251",
+      "date": "Mon, 07 Dec 2026 11:03:36 +0000",
+      "detail": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T15:13:25+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-07T11:03:36+00:00"
     },
     {
-      "title": "Nycers.org By inc ransom",
-      "url": "https://www.ransomlook.io//group/inc%20ransom",
-      "feed_id": "c2957f2c25da8b96f89e8cb61ddf0b9ec5f5b35d4eca440f7baa55d439d55e11",
-      "date": "Mon, 07 Dec 2026 00:22:12 GMT",
-      "detail": "Nycers.org is the official website of the New York City Employees' Retirement System (NYCERS). It is a public pension fund, established in 1920, that manages retirement savings and benefit payments for more than 430,000 current and former New York City municipal employees (including transit workers, hospital staff, social workers, correctional officers, and others). We are in possession of over 40 GB of company data, including individuals' personal information\u2014full names, addresses, phone numbers, SSNs, etc. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "feed_id": "https://www.securityweek.com/?p=51249",
+      "date": "Mon, 07 Dec 2026 10:49:47 +0000",
+      "detail": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-07T10:49:47+00:00"
+    },
+    {
+      "title": "homeinstead.co.uk By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "ef843f3cdb4aebb9e9ed62396606dc68090a0f804bab57fe6a2ca3d3e6e78d5b",
+      "date": "Mon, 07 Dec 2026 13:16:55 GMT",
+      "detail": "Home Instead provides award-winning, personalized home care services aimed at helping older adults l... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-07T00:22:12+00:00"
+      "published": "2026-12-07T13:16:55+00:00"
     },
     {
-      "title": "Unknown - United States By vexy",
-      "url": "https://www.ransomlook.io//group/vexy",
-      "feed_id": "fbc7baae8cd5e56d74e2eb08a35a15801d696c47f5831f39552332f6f8c65b50",
-      "date": "Sun, 06 Dec 2026 22:23:03 GMT",
-      "detail": "Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "phmechanical.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "e643faa8e953bcf71387d102ec29624a8808e4428751fef6933ba3e4a6b545a7",
+      "date": "Mon, 07 Dec 2026 13:16:54 GMT",
+      "detail": "PH Mechanical specializes in the design, installation, and maintenance of HVAC and plumbing systems.... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-06T22:23:03+00:00"
+      "published": "2026-12-07T13:16:54+00:00"
     },
     {
-      "title": "Unknown - Spain By vexy",
-      "url": "https://www.ransomlook.io//group/vexy",
-      "feed_id": "91d951562ee05e2659e28e95678c8925bd30c464d41b4dc18c9653f6639dac46",
-      "date": "Sun, 06 Dec 2026 22:23:02 GMT",
-      "detail": "Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "cypress.com.tw By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "10c95bc74230b6ba79cf2f19622d74177507e4eb892e458516bebfaf20fba8e8",
+      "date": "Mon, 07 Dec 2026 13:16:53 GMT",
+      "detail": "Cypress Technology Co Ltd is a company that operates in the Telecommunication Equipment industry. It... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-06T22:23:02+00:00"
+      "published": "2026-12-07T13:16:53+00:00"
     },
     {
-      "title": "Unknown - Belgium By vexy",
-      "url": "https://www.ransomlook.io//group/vexy",
-      "feed_id": "5635fc3dc82418cb31b0c7efa8cc83f6a73a86446f57b2eea840a43afb4bc931",
-      "date": "Sun, 06 Dec 2026 22:23:01 GMT",
-      "detail": "Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #8 www.e****.ae By obsoft",
+      "url": "https://www.ransomlook.io//group/obsoft",
+      "feed_id": "1f0ce14365195f8378859d480264a6677fca40275dab6f17253aa01eecc9e95a",
+      "date": "Mon, 07 Dec 2026 11:16:11 GMT",
+      "detail": "Status: Pending | Size: 1.34TB | Country: United Arab Emirates | Updated: Dec 7, 2026 9:06 AM UTC | Deadline: 2026-12-10T09:00:00.000Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-06T22:23:01+00:00"
+      "published": "2026-12-07T11:16:11+00:00"
     },
     {
-      "title": "Nestle By emperador",
-      "url": "https://www.ransomlook.io//group/emperador",
-      "feed_id": "da24e1387d35205348e569d78344fc45269476a32799effe4c11a557fcc45068",
-      "date": "Sun, 06 Dec 2026 20:57:00 GMT",
-      "detail": "Nestl\u00e9 is a Swiss multinational food and drink corporation, the world's largest. Founded in 1866, it produces products like baby food, coffee (Nescaf\u00e9), chocolate, bottled water, and pet food, operating thousands of brands across nearly every country globally. We hold Nestl\u00e9's Azure AD, 987,909 employee records with 138,421 ID photos, full payment logs (24.4M messages), OSCAR financials (\u20ac281 billion in savings data, 354K benefit rows), customer PII, SAP job data, and NestPay secrets. 51GB, 360K files. Our demand is $80,000,000 in BTC/XMR. Instructions to follow by email. If you do not receive them, you can find our contact information below: Email: emperadorlol@proton.me Session: 05651c7323273b723588d47455471ee9e27feb5187a30f2933554a705aacb38358 Publication scheduled: 2026-12-26 20:57:18 UTC Size: 51GB Sectors: Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Interaction Recruitment By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "36395955f2ada13f5921f81034b557383c642fed5578b8992a0b8012dfbba454",
+      "date": "Mon, 07 Dec 2026 10:37:07 GMT",
+      "detail": "interactionrecruitment.co.uk Interaction Recruitment PLC (company number 02408326) is one of the UK's largest privately owned independent recruitment agencies, founded in 1986 and registered in Huntingdon, Cambridgeshire, with 25\u201330 offices and 9 specialist divisions covering commercial, industrial, construction, engineering, driving, IT, finance, hospitality, health and social care, and a new education division launched in 2025. It is controlled by Andrew Iain Gilchrist, a chartered accountant and former BDO corporate finance partner, through Hexagon Investment Holdings, which owns 11 group companies. The company became national in 2009 by acquiring 31 Kelly Services branches, and has continued a debt-free buy-and-build strategy, adding Hamilton Mayday and Lifeline Recruitment in January 2024, Verve People in June 2024 and Lobster Recruitment in October 2025. Turnover was \u00a349.6 million in 2025 (+9.9%) with 124 employees, but operating profit was negative for a second year at \u2212\u00a3396,000 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-06T20:57:00+00:00"
+      "published": "2026-12-07T10:37:07+00:00"
     },
     {
-      "title": "Redacted Redacted (Climax Inc)",
-      "url": "https://cti.fyi/groups/Climax Inc.html",
-      "feed_id": "0e3bce1e2147b9516190963f7853c91f",
-      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
-      "detail": "Threat Syndicate: Climax Inc Claimed Victim: Redacted Redacted Date Published: 2026-12-07 00:00:00 Date Discovered: 2026-12-05 15:07:29.745259 Post URL: http://climaxf4srk4qzr5g7smfodx6q5ocpiwmls5qujfl7g3j33us4cksdad.onion/p/b55cea36-6ad6-4a3c-ad8d-3329ccf269fc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-07T00:00:00+00:00"
-    },
-    {
-      "title": "Nestle (Emperador)",
-      "url": "https://cti.fyi/groups/Emperador.html",
-      "feed_id": "f7a5c28929a1f7217d77e07ea7d82cf0",
-      "date": "Sun, 06 Dec 2026 20:57:00 +0000",
-      "detail": "Threat Syndicate: Emperador Claimed Victim: Nestle Date Published: 2026-12-06 20:57:00 Date Discovered: 2026-12-06 21:07:18.604566 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/nestle Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-06T20:57:00+00:00"
-    },
-    {
-      "title": "Unknown - Belgium (Vexy Ransomware)",
-      "url": "https://cti.fyi/groups/Vexy Ransomware.html",
-      "feed_id": "f32ccc964f608a7885df21811871c6b8",
-      "date": "Sun, 06 Dec 2026 18:34:01 +0000",
-      "detail": "Threat Syndicate: Vexy Ransomware Claimed Victim: Unknown - Belgium Date Published: 2026-12-06 18:34:01 Date Discovered: 2026-12-06 21:07:34.779064 Post URL: http://vexytsr3chimdz6siwaqi2lvxxwfkxvffkpwyanr2llequ2hkm56jvqd.onion/#box_v72 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-06T18:34:01+00:00"
-    },
-    {
-      "title": "Estia Health Pty Ltd (2027 Dataleaks)",
+      "title": "valneva.com (2027 Dataleaks)",
       "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "38c4810483854973060923df92925a14",
-      "date": "Sun, 06 Dec 2026 18:07:58 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Estia Health Pty Ltd Date Discovered: 2026-12-06 18:07:58.748219 Post URL: https://2027-dataleaks.at/leak/estiaau Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "1851934b9ea24d0f1d5ef3f27205fae1",
+      "date": "Mon, 07 Dec 2026 11:08:53 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: valneva.com Date Discovered: 2026-12-07 11:08:53.620518 Post URL: https://2027-dataleaks.at/leak/valneva Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-06T18:07:58+00:00"
+      "published": "2026-12-07T11:08:53+00:00"
     },
     {
-      "title": "42br.com (2027 Dataleaks)",
+      "title": "Avery Healthcare (2027 Dataleaks)",
       "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "25d7ca8ef848b818fc264bdc11d3b401",
-      "date": "Sun, 06 Dec 2026 18:07:58 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: 42br.com Date Discovered: 2026-12-06 18:07:58.748219 Post URL: https://2027-dataleaks.at/leak/42br Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "6031bb0b13e1e473814c8b593c780cdf",
+      "date": "Mon, 07 Dec 2026 11:08:53 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Avery Healthcare Date Discovered: 2026-12-07 11:08:53.620518 Post URL: https://2027-dataleaks.at/leak/avery Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-06T18:07:58+00:00"
+      "published": "2026-12-07T11:08:53+00:00"
+    },
+    {
+      "title": "Company #8 www.e****.ae (OBSOFT)",
+      "url": "https://cti.fyi/groups/OBSOFT.html",
+      "feed_id": "70818ccfe3e78875ad6dba521c01b617",
+      "date": "Mon, 07 Dec 2026 09:06:00 +0000",
+      "detail": "Threat Syndicate: OBSOFT Claimed Victim: Company #8 <br/>www.e****.ae Date Published: 2026-12-07 09:06:00 Date Updated (Revisited): 2026-12-07 13:08:07 Date Discovered: 2026-12-07 09:08:00.255240 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/#company-8-www-e-ae Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-07T09:06:00+00:00"
+    },
+    {
+      "title": "private (Black X)",
+      "url": "https://cti.fyi/groups/Black X.html",
+      "feed_id": "0fec96243412cb0081efa81d3798e6ff",
+      "date": "Mon, 07 Dec 2026 06:04:27 +0000",
+      "detail": "Threat Syndicate: Black X Claimed Victim: private Date Discovered: 2026-12-07 06:04:27.414054 Post URL: http://blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion/target/6b1642e4c0b00facb2b2b857 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-07T06:04:27+00:00"
+    },
+    {
+      "title": "Champion Machinery (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "4b7d1c374cb12c4651b23be243a73c0b",
+      "date": "Mon, 07 Dec 2026 05:46:00 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Champion Machinery Date Published: 2026-12-07 05:46:00 Date Discovered: 2026-12-07 06:06:01.610747 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#champion-machinery Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-07T05:46:00+00:00"
     }
   ],
   "sources": [
@@ -197,8 +263,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -253,28 +319,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 5,
+      "recent": 9,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 7,
+      "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 32,
+      "recent": 49,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 17,
+      "recent": 30,
       "shown": 5,
       "undated": 0
     }
