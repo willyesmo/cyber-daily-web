@@ -1,7 +1,31 @@
-CYBER DAILY — 2026-12-06 18:01 UTC
+CYBER DAILY — 2026-12-07 00:25 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-15 entries selected. Feed excerpts, not full-article or AI analysis.
+16 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Wireshark 5.0.0 Released, (Sun, Dec 6th)
+SANS Internet Storm Center | Research / advisory | 2026-12-06T21:21:01+00:00
+A new major Wireshark version was released: version 5.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33578
+
+ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
+BleepingComputer | Research / advisory | 2026-12-06T21:27:55+00:00
+An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+
+Liberty Mutual investigates data breach after hackers email customers
+BleepingComputer | Research / advisory | 2026-12-06T21:01:30+00:00
+Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
+
+Principal Financial Group hit by cyberattack, takes systems offline
+BleepingComputer | Research / advisory | 2026-12-06T18:36:49+00:00
+Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/
 
 FBI urges automated defenses against AI-powered cyberattacks
 BleepingComputer | Research / advisory | 2026-12-06T17:23:14+00:00
@@ -15,88 +39,70 @@ Australian healthcare company Monash IVF Group said hackers breached its network
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
 
-Mixpanel discloses new security breach impacting customers
-BleepingComputer | Research / advisory | 2026-12-05T20:33:30+00:00
-Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]
+Nycers.org By inc ransom
+RansomLook | Ransomware claim / observation | 2026-12-07T00:22:12+00:00
+Nycers.org is the official website of the New York City Employees' Retirement System (NYCERS). It is a public pension fund, established in 1920, that manages retirement savings and benefit payments for more than 430,000 current and former New York City municipal employees (including transit workers, hospital staff, social workers, correctional officers, and others). We are in possession of over 40 GB of company data, including individuals' personal information—full names, addresses, phone numbers, SSNs, etc. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/
+https://www.ransomlook.io//group/inc%20ransom
 
-Anthropic, OpenAI confirm flaws in cryptography securing the internet
-BleepingComputer | Research / advisory | 2026-12-05T19:29:11+00:00
-Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]
+Unknown - United States By vexy
+RansomLook | Ransomware claim / observation | 2026-12-06T22:23:03+00:00
+Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+https://www.ransomlook.io//group/vexy
 
-British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead
-SecurityWeek | Research / advisory | 2026-12-05T18:48:22+00:00
-She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .
+Unknown - Spain By vexy
+RansomLook | Ransomware claim / observation | 2026-12-06T22:23:02+00:00
+Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/
+https://www.ransomlook.io//group/vexy
 
-Arnold Thomas & Becker By 2027 dataleaks
-RansomLook | Ransomware claim / observation | 2026-12-06T17:57:06+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Unknown - Belgium By vexy
+RansomLook | Ransomware claim / observation | 2026-12-06T22:23:01+00:00
+Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/2027%20dataleaks
+https://www.ransomlook.io//group/vexy
 
-Velocity Trade By 2027 dataleaks
-RansomLook | Ransomware claim / observation | 2026-12-06T17:56:46+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Nestle By emperador
+RansomLook | Ransomware claim / observation | 2026-12-06T20:57:00+00:00
+Nestlé is a Swiss multinational food and drink corporation, the world's largest. Founded in 1866, it produces products like baby food, coffee (Nescafé), chocolate, bottled water, and pet food, operating thousands of brands across nearly every country globally. We hold Nestlé's Azure AD, 987,909 employee records with 138,421 ID photos, full payment logs (24.4M messages), OSCAR financials (€281 billion in savings data, 354K benefit rows), customer PII, SAP job data, and NestPay secrets. 51GB, 360K files. Our demand is $80,000,000 in BTC/XMR. Instructions to follow by email. If you do not receive them, you can find our contact information below: Email: emperadorlol@proton.me Session: 05651c7323273b723588d47455471ee9e27feb5187a30f2933554a705aacb38358 Publication scheduled: 2026-12-26 20:57:18 UTC Size: 51GB Sectors: Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/2027%20dataleaks
+https://www.ransomlook.io//group/emperador
 
-Ackroyd Legal LLP By 2027 dataleaks
-RansomLook | Ransomware claim / observation | 2026-12-06T17:56:25+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Redacted Redacted (Climax Inc)
+CTI.fyi | Ransomware claim / observation | 2026-12-07T00:00:00+00:00
+Threat Syndicate: Climax Inc Claimed Victim: Redacted Redacted Date Published: 2026-12-07 00:00:00 Date Discovered: 2026-12-05 15:07:29.745259 Post URL: http://climaxf4srk4qzr5g7smfodx6q5ocpiwmls5qujfl7g3j33us4cksdad.onion/p/b55cea36-6ad6-4a3c-ad8d-3329ccf269fc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/2027%20dataleaks
+https://cti.fyi/groups/Climax Inc.html
 
-Ashtons Legal By 2027 dataleaks
-RansomLook | Ransomware claim / observation | 2026-12-06T17:56:04+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/2027%20dataleaks
-
-Connective.ca By 2027 dataleaks
-RansomLook | Ransomware claim / observation | 2026-12-06T17:55:46+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/2027%20dataleaks
-
-Kurume Intelligence System (Spirals)
-CTI.fyi | Ransomware claim / observation | 2026-12-06T15:05:19+00:00
-Threat Syndicate: Spirals Claimed Victim: Kurume Intelligence System Date Discovered: 2026-12-06 15:05:19.907843 Post URL: http://spiralstfe7rtbna7zlv6szdwmjvjszf2d64zkf6z5jykrwnw5jbgpyd.onion/#kurume-intelligence-system Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Spirals.html
-
-Company #7 me*****le*****co.*** (OBSOFT)
-CTI.fyi | Ransomware claim / observation | 2026-12-06T15:04:00+00:00
-Threat Syndicate: OBSOFT Claimed Victim: Company #7 me*****le*****co.*** Date Published: 2026-12-06 15:04:00 Date Discovered: 2026-12-06 16:07:41.779246 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/#company-7-me-le-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/OBSOFT.html
-
-Turkish Airlines Business Class Services (soul)
-CTI.fyi | Ransomware claim / observation | 2026-12-06T04:25:00+00:00
-Threat Syndicate: soul Claimed Victim: Turkish Airlines Business Class Services Date Published: 2026-12-06 04:25:00 Date Discovered: 2026-12-05 05:09:18.571688 Post URL: http://codice-ledger.io/#turkish-airlines-business-class-services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/soul.html
-
-Mount Sinai Health System (Redwire)
-CTI.fyi | Ransomware claim / observation | 2026-12-06T03:09:43+00:00
-Threat Syndicate: Redwire Claimed Victim: Mount Sinai Health System Date Discovered: 2026-12-06 03:09:43.728681 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#mount-sinai-health-system Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Redwire.html
-
-Estes Express Lines (Emperador)
-CTI.fyi | Ransomware claim / observation | 2026-12-06T00:47:00+00:00
-Threat Syndicate: Emperador Claimed Victim: Estes Express Lines Date Published: 2026-12-06 00:47:00 Date Discovered: 2026-12-06 01:07:18.729294 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/estes-express-lines Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Nestle (Emperador)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T20:57:00+00:00
+Threat Syndicate: Emperador Claimed Victim: Nestle Date Published: 2026-12-06 20:57:00 Date Discovered: 2026-12-06 21:07:18.604566 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/nestle Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
 https://cti.fyi/groups/Emperador.html
+
+Unknown - Belgium (Vexy Ransomware)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T18:34:01+00:00
+Threat Syndicate: Vexy Ransomware Claimed Victim: Unknown - Belgium Date Published: 2026-12-06 18:34:01 Date Discovered: 2026-12-06 21:07:34.779064 Post URL: http://vexytsr3chimdz6siwaqi2lvxxwfkxvffkpwyanr2llequ2hkm56jvqd.onion/#box_v72 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Vexy Ransomware.html
+
+Estia Health Pty Ltd (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T18:07:58+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: Estia Health Pty Ltd Date Discovered: 2026-12-06 18:07:58.748219 Post URL: https://2027-dataleaks.at/leak/estiaau Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
+
+42br.com (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-06T18:07:58+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: 42br.com Date Discovered: 2026-12-06 18:07:58.748219 Post URL: https://2027-dataleaks.at/leak/42br Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=0; shown=0; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
@@ -104,7 +110,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=4; shown=4; undated excluded=0
-SecurityWeek: OK; recent=1; shown=1; undated excluded=0
-RansomLook: OK; recent=29; shown=5; undated excluded=0
-CTI.fyi: OK; recent=13; shown=5; undated excluded=0
+BleepingComputer: OK; recent=5; shown=5; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=32; shown=5; undated excluded=0
+CTI.fyi: OK; recent=17; shown=5; undated excluded=0
