@@ -1,49 +1,79 @@
-CYBER DAILY — 2026-12-07 13:53 UTC
+CYBER DAILY — 2026-12-08 04:29 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-22 entries selected. Feed excerpts, not full-article or AI analysis.
+25 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
-ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)
-SANS Internet Storm Center | Research / advisory | 2026-12-07T02:15:11+00:00
+CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-07T00:00:00+00:00
+Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-145693
+Fabricante: Microsoft
+Producto: Exchange Server
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-10
+Uso conocido en ransomware: Unknown
+Notas de CISA: Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693
+
+ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)
+SANS Internet Storm Center | Research / advisory | 2026-12-08T02:00:03+00:00
 No feed summary supplied. Open the original source for details.
 CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33580
+https://isc.sans.edu/diary/rss/33586
 
-Wireshark 5.0.0 Released, (Sun, Dec 6th)
-SANS Internet Storm Center | Research / advisory | 2026-12-06T21:21:01+00:00
-A new major Wireshark version was released: version 5.
+Shoulders I Have Stood Upon, (Mon, Dec 7th)
+SANS Internet Storm Center | Research / advisory | 2026-12-07T21:49:52+00:00
+All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And every time I say it, one of the sets of shoulders I think about is Johannes.
 CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33578
+https://isc.sans.edu/diary/rss/33584
 
-TeamViewer urges customers to patch max severity RCE chain
-BleepingComputer | Research / advisory | 2026-12-07T12:21:42+00:00
-Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]
+One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)
+SANS Internet Storm Center | Research / advisory | 2026-12-07T20:05:35+00:00
+If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+https://isc.sans.edu/diary/rss/33582
 
-NRG Energy discloses data breach exposing customer information
-BleepingComputer | Research / advisory | 2026-12-07T11:18:27+00:00
-Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]
+Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
+Unit 42 | Research / advisory | 2026-12-07T23:00:42+00:00
+Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/
+https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/
 
-CISA warns of actively exploited Microsoft Azure vulnerability
-BleepingComputer | Research / advisory | 2026-12-07T09:34:17+00:00
-The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
-CVEs: CVE-2026-139934
-https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
-
-Microsoft warns of Exchange Server zero-day exploited in attacks
-BleepingComputer | Research / advisory | 2026-12-07T08:30:41+00:00
-On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
+AARP takes systems offline over AI-related security concerns
+BleepingComputer | Research / advisory | 2026-12-08T01:25:53+00:00
+AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/
 
-ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
-BleepingComputer | Research / advisory | 2026-12-06T21:27:55+00:00
-An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]
+Hackers flood GitHub with fake Windows apps to spread infostealers
+BleepingComputer | Research / advisory | 2026-12-07T22:32:02+00:00
+Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/
+
+Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach
+BleepingComputer | Research / advisory | 2026-12-07T22:15:18+00:00
+Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/
+
+LG Energy Solution cyberattack disrupts global production
+BleepingComputer | Research / advisory | 2026-12-07T20:30:40+00:00
+LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
+
+HashiCorp GitHub breach exposes keys used to publish software
+BleepingComputer | Research / advisory | 2026-12-07T18:25:28+00:00
+Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+
+Method Security Hits $1.4 Billion Valuation With $140 Million Series B
+SecurityWeek | Research / advisory | 2026-12-07T14:26:42+00:00
+The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/
 
 DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards
 SecurityWeek | Research / advisory | 2026-12-07T13:25:47+00:00
@@ -69,84 +99,78 @@ Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker
 CVEs: CVE-2026-139934
 https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
 
-Critical PingIDM Vulnerabilities Exploited in Attacks
-SecurityWeek | Research / advisory | 2026-12-07T10:49:47+00:00
-The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .
+ExxonMobil By whitearmor
+RansomLook | Ransomware claim / observation | 2026-12-08T03:20:15+00:00
+ExxonMobil is the largest Western oil supermajor, an American multinational spanning upstream exploration (Guyana, Permian), refining, chemicals, and low-carbon ventures, operating on six continents. Descended from Rockefeller's Standard Oil. Annual revenue: $332.2 billion (2025), net income $28.8 billion. We hold ExxonMobil's 3,024 contactable personnel and 27,290 identities including their Terminal Fast Pass directory, landowner records with addresses and GPS, 220,723 procurement records, supplier networks, executive rosters, and 164GB of corporate data. Our demand is $10,000,000 in BTC/XMR. Also, do these retards on X expect us to demand wire transfers?? Instructions to follow by email. If you do not receive them, our contact information can be found below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/
+https://www.ransomlook.io//group/whitearmor
 
-homeinstead.co.uk By lockbit5
-RansomLook | Ransomware claim / observation | 2026-12-07T13:16:55+00:00
-Home Instead provides award-winning, personalized home care services aimed at helping older adults l... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+SkyNet Italia By emperador
+RansomLook | Ransomware claim / observation | 2026-12-08T01:40:00+00:00
+The breach includes a significant volume of personal and operational data tied to shippers, recipients, and freight activity at Skynet Italia. The collection spans 25,000 records of sensitive personal, contact, and operational details covering customers, delivery recipients, and internal employees. The personal data covers full names of individuals and companies, home and business street addresses, postal codes, named contacts, personal email addresses, and phone numbers, linked to shippers, consignees, terminals, and Skynet Italia personnel — including staff entries using @skynetitalia.com (http://skynetitalia.com/) accounts. The operational side includes the full shipping ledger, sender and recipient identities for every parcel, cash-on-delivery and insured values, carrier waybill numbers, and delivery statuses spanning multiple years. An internet-facing database administration panel was also identified and remains reachable. We also possess a complete bulk export of their dispatch and shipment history, retrieved from an open endpoint requiring no authentication, offering further visibility into their daily logistics operations. What we want: $250,000 in bitcoin or monero. As soon as the timer hits zero the whole file will be released publicly. Publication scheduled: 2026-12-28 01:41:14 UTC Size: 4.9 MB Sectors: Transportation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/lockbit5
+https://www.ransomlook.io//group/emperador
 
-phmechanical.com By lockbit5
-RansomLook | Ransomware claim / observation | 2026-12-07T13:16:54+00:00
-PH Mechanical specializes in the design, installation, and maintenance of HVAC and plumbing systems.... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Meridian Bioscience By vortex
+RansomLook | Ransomware claim / observation | 2026-12-08T00:21:00+00:00
+Deadline: 2026-12-10 22:30:25 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/lockbit5
+https://www.ransomlook.io//group/vortex
 
-cypress.com.tw By lockbit5
-RansomLook | Ransomware claim / observation | 2026-12-07T13:16:53+00:00
-Cypress Technology Co Ltd is a company that operates in the Telecommunication Equipment industry. It... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Nestle - Partial By the cabal
+RansomLook | Ransomware claim / observation | 2026-12-08T00:20:59+00:00
+Not paid Size: 351.8 MB Date: 07·XII·2026 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/lockbit5
+https://www.ransomlook.io//group/the%20cabal
 
-Company #8 www.e****.ae By obsoft
-RansomLook | Ransomware claim / observation | 2026-12-07T11:16:11+00:00
-Status: Pending | Size: 1.34TB | Country: United Arab Emirates | Updated: Dec 7, 2026 9:06 AM UTC | Deadline: 2026-12-10T09:00:00.000Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+U****t By payoutsking
+RansomLook | Ransomware claim / observation | 2026-12-08T00:20:55+00:00
+ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/obsoft
+https://www.ransomlook.io//group/payoutsking
 
-Interaction Recruitment By the gentlemen
-RansomLook | Ransomware claim / observation | 2026-12-07T10:37:07+00:00
-interactionrecruitment.co.uk Interaction Recruitment PLC (company number 02408326) is one of the UK's largest privately owned independent recruitment agencies, founded in 1986 and registered in Huntingdon, Cambridgeshire, with 25–30 offices and 9 specialist divisions covering commercial, industrial, construction, engineering, driving, IT, finance, hospitality, health and social care, and a new education division launched in 2025. It is controlled by Andrew Iain Gilchrist, a chartered accountant and former BDO corporate finance partner, through Hexagon Investment Holdings, which owns 11 group companies. The company became national in 2009 by acquiring 31 Kelly Services branches, and has continued a debt-free buy-and-build strategy, adding Hamilton Mayday and Lifeline Recruitment in January 2024, Verve People in June 2024 and Lobster Recruitment in October 2025. Turnover was £49.6 million in 2025 (+9.9%) with 124 employees, but operating profit was negative for a second year at −£396,000 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Ningbo Gaofa (Aoqin)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T03:20:00+00:00
+Threat Syndicate: Aoqin Claimed Victim: Ningbo Gaofa Date Published: 2026-12-08 03:20:00 Date Discovered: 2026-12-01 04:06:19.663619 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af96ec7599675af2dbc5293 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/the%20gentlemen
+https://cti.fyi/groups/Aoqin.html
 
-valneva.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-07T11:08:53+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: valneva.com Date Discovered: 2026-12-07 11:08:53.620518 Post URL: https://2027-dataleaks.at/leak/valneva Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Mandom (Malaysia) Sdn. Bhd (Deadlock)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T03:05:36+00:00
+Threat Syndicate: Deadlock Claimed Victim: Mandom (Malaysia) Sdn. Bhd Date Discovered: 2026-12-08 03:05:36.567313 Post URL: http://deadblogdbdu5wprek7wa2o4ce7rnt6u6ntqeud3hzjjcveosgpsqqqd.onion/s3.php?d=d2FzYWJpOmRhdGFzaW5nYXBvcmV8YXAtc291dGhlYXN0LTF8RDJXVFMyNUVVWEpIVk9OTFE0Ukl8Z2JRcVhRMGowMHd2V2Z1QlNLcjVaSzgwNVltbGdlYmNHbWdPaFp0Rg%3D%3D Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/Deadlock.html
 
-Avery Healthcare (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-07T11:08:53+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: Avery Healthcare Date Discovered: 2026-12-07 11:08:53.620518 Post URL: https://2027-dataleaks.at/leak/avery Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+SkyNet Italia (Emperador)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T01:40:00+00:00
+Threat Syndicate: Emperador Claimed Victim: SkyNet Italia Date Published: 2026-12-08 01:40:00 Date Discovered: 2026-12-08 02:07:16.074501 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/skynet-italia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/Emperador.html
 
-Company #8 www.e****.ae (OBSOFT)
-CTI.fyi | Ransomware claim / observation | 2026-12-07T09:06:00+00:00
-Threat Syndicate: OBSOFT Claimed Victim: Company #8 <br/>www.e****.ae Date Published: 2026-12-07 09:06:00 Date Updated (Revisited): 2026-12-07 13:08:07 Date Discovered: 2026-12-07 09:08:00.255240 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/#company-8-www-e-ae Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+ExxonMobil (Whitearmor)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T01:24:39+00:00
+Threat Syndicate: Whitearmor Claimed Victim: ExxonMobil Date Published: 2026-12-08 01:24:39 Date Discovered: 2026-12-08 02:08:11.839082 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/exxonmobil Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/OBSOFT.html
+https://cti.fyi/groups/Whitearmor.html
 
-private (Black X)
-CTI.fyi | Ransomware claim / observation | 2026-12-07T06:04:27+00:00
-Threat Syndicate: Black X Claimed Victim: private Date Discovered: 2026-12-07 06:04:27.414054 Post URL: http://blackxppq2jvqyg4slyg3sbszv7ib2avaaycvhff5qipgdoepqi57xyd.onion/target/6b1642e4c0b00facb2b2b857 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Meridian Bioscience (Vortex)
+CTI.fyi | Ransomware claim / observation | 2026-12-07T23:07:57+00:00
+Threat Syndicate: Vortex Claimed Victim: Meridian Bioscience Date Discovered: 2026-12-07 23:07:57.378341 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/51 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Black X.html
-
-Champion Machinery (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-07T05:46:00+00:00
-Threat Syndicate: N0n Claimed Victim: Champion Machinery Date Published: 2026-12-07 05:46:00 Date Discovered: 2026-12-07 06:06:01.610747 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#champion-machinery Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://cti.fyi/groups/Vortex.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=0; shown=0; undated excluded=0
+CISA KEV: OK; recent=1; shown=1; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
+SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
-Unit 42: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=9; shown=5; undated excluded=0
-SecurityWeek: OK; recent=7; shown=5; undated excluded=0
-RansomLook: OK; recent=49; shown=5; undated excluded=0
-CTI.fyi: OK; recent=30; shown=5; undated excluded=0
+BleepingComputer: OK; recent=11; shown=5; undated excluded=0
+SecurityWeek: OK; recent=8; shown=5; undated excluded=0
+RansomLook: OK; recent=50; shown=5; undated excluded=0
+CTI.fyi: OK; recent=20; shown=5; undated excluded=0
