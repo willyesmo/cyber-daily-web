@@ -1,0 +1,182 @@
+CYBER DAILY — 2026-12-08 18:51 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+26 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-07T00:00:00+00:00
+Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-145693
+Fabricante: Microsoft
+Producto: Exchange Server
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-10
+Uso conocido en ransomware: Unknown
+Notas de CISA: Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693
+
+ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)
+SANS Internet Storm Center | Research / advisory | 2026-12-08T02:00:03+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33586
+
+Shoulders I Have Stood Upon, (Mon, Dec 7th)
+SANS Internet Storm Center | Research / advisory | 2026-12-07T21:49:52+00:00
+All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to be the shoulders other stand on. And every time I say it, one of the sets of shoulders I think about is Johannes.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33584
+
+One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)
+SANS Internet Storm Center | Research / advisory | 2026-12-07T20:05:35+00:00
+If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33582
+
+Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
+Unit 42 | Research / advisory | 2026-12-07T23:00:42+00:00
+Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/
+
+Kaspersky Security Bulletin 2026. Statistics
+Securelist | Research / advisory | 2026-12-08T07:05:39+00:00
+All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions voluntarily provided by Kaspersky users. Millions of Kaspersky users around the globe assist us in collecting information about malicious activity. The statistics in this report cover the period from November 2025 through October 2026. During the reporting period: The number of attacks involving malicious and unwanted software disguised as AI tools tripled compared to the same period last year Exploit detections increased by 15% globally Exploit detections surged in APAC: up 35% compared to the previous reporting period Backdoor detections grew 14% globally and increased in all regions 4% of Kaspersky users encountered web threats 5% of Kaspersky users encountered on-device threats, including those distributed via removable media, such as USB drives, CDs, etc., and those delivered in non-open form To find more useful statistics, as well as security recommendations for users and for business, view the full report .
+CVEs: Not stated in feed
+https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/
+
+Windows 11 KB5135566 & KB5131087 cumulative updates released
+BleepingComputer | Research / advisory | 2026-12-08T18:41:02+00:00
+Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/
+
+Nestlé investigates cyberattack claimed by two hacking groups
+BleepingComputer | Research / advisory | 2026-12-08T16:41:24+00:00
+Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/
+
+When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks
+BleepingComputer | Research / advisory | 2026-12-08T15:01:11+00:00
+Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/
+
+CISA orders feds to mitigate exploited Exchange flaw by Thursday
+BleepingComputer | Research / advisory | 2026-12-08T11:35:20+00:00
+The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/
+
+Australia Post discloses data breach affecting 5 million customers
+BleepingComputer | Research / advisory | 2026-12-08T09:57:06+00:00
+Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/
+
+Kora Security Emerges From Stealth Mode With $20 Million in Funding
+SecurityWeek | Research / advisory | 2026-12-08T16:29:40+00:00
+The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/
+
+Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity
+SecurityWeek | Research / advisory | 2026-12-08T16:00:00+00:00
+As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
+
+SAP Patches Critical Flaws on December 2026 Patch Day
+SecurityWeek | Research / advisory | 2026-12-08T15:02:56+00:00
+The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/
+
+HashiCorp Restricts Software Releases Following Cyberattack
+SecurityWeek | Research / advisory | 2026-12-08T13:29:32+00:00
+Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/
+
+South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack
+SecurityWeek | Research / advisory | 2026-12-08T12:00:00+00:00
+Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/
+
+stridestoronto.ca By brain cipher
+RansomLook | Ransomware claim / observation | 2026-12-08T18:20:07+00:00
+14.66GB of data leaked including 9,693 files: client records, internal strategy, financial reports, collective bargaining agreements. Financial records, client information, interna... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/brain%20cipher
+
+Nhôm An Lập Phát By aoqin leaks
+RansomLook | Ransomware claim / observation | 2026-12-08T18:20:05+00:00
+Country: Vietnam | Employees: 500 | Revenue: $19,500,000 | Data: 80 GB | Type: clientsData, banking, Contracts | Data publication: 2026-12-15 | Status: not_paid Nhôm An Lập Phát is a leading Vietnamese brand specializing in multi-functional aluminum solutions for residential and commercial applications. The company offers a range of aluminum profiles, including popular systems like DT55, 700, and 1000, known for their modern designs and versatility. Their products are widely used in high-end projects such as luxury apartments, hotels, and hospitals across Vietnam. An Lập Phát is committed to delivering high-quality, internationally certified solutions tailored to the needs of architects and builders. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/aoqin%20leaks
+
+alvandigroup.com By brain cipher
+RansomLook | Ransomware claim / observation | 2026-12-08T17:15:52+00:00
+26.8 GB of data leaked including 17,701 files: client depositions, medical records, financial documents, insurance claim data. Workers' comp clients' SSN, addresses, wages, injury ... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/brain%20cipher
+
+dubinlawoffice.com By brain cipher
+RansomLook | Ransomware claim / observation | 2026-12-08T17:15:51+00:00
+37,611 files of data leaked including complete payroll records for all employees 2020-2025, 482+ client files with financial demands ranging from $50K to $100K+, co-counsel fee spl... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/brain%20cipher
+
+bestlawyers.com By brain cipher
+RansomLook | Ransomware claim / observation | 2026-12-08T17:15:50+00:00
+52.9GB of data leaked including 30,547 files: pricing structures, employee data, client contacts, marketing strategies, and AI product plans. Financial records, client information,... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/brain%20cipher
+
+Freudenberg Medical (Vortex)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T18:07:28+00:00
+Threat Syndicate: Vortex Claimed Victim: Freudenberg Medical Date Discovered: 2026-12-08 18:07:28.806900 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/54 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Vortex.html
+
+Arcomurray (Vortex)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T18:07:28+00:00
+Threat Syndicate: Vortex Claimed Victim: Arcomurray Date Discovered: 2026-12-08 18:07:28.806900 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/53 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Vortex.html
+
+Nhôm An Lập Phát (Aoqin)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T17:09:08+00:00
+Threat Syndicate: Aoqin Claimed Victim: Nhôm An Lập Phát Date Discovered: 2026-12-08 17:09:08.617408 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af750cff5049d2bf0541689 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Aoqin.html
+
+Energo (aurora)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T14:04:27+00:00
+Threat Syndicate: aurora Claimed Victim: Energo Date Discovered: 2026-12-08 14:04:27.883266 Post URL: http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/energo-424e9e4f Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/aurora.html
+
+H.J. Langdon & Co Pty Ltd (aurora)
+CTI.fyi | Ransomware claim / observation | 2026-12-08T13:05:37+00:00
+Threat Syndicate: aurora Claimed Victim: H.J. Langdon & Co Pty Ltd Date Discovered: 2026-12-08 13:05:37.533322 Post URL: http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/langdon-ab70ad1e Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/aurora.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=1; shown=1; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
+Securelist: OK; recent=1; shown=1; undated excluded=0
+ESET WeLiveSecurity: FAILED: ParseError; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=11; shown=5; undated excluded=0
+SecurityWeek: OK; recent=10; shown=5; undated excluded=0
+RansomLook: OK; recent=42; shown=5; undated excluded=0
+CTI.fyi: OK; recent=27; shown=5; undated excluded=0
