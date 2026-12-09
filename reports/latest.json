@@ -1,7 +1,119 @@
 {
-  "generated": "2026-12-09T05:56:50.044204+00:00",
+  "generated": "2026-12-09T21:25:42.307596+00:00",
   "hours": 24,
   "items": [
+    {
+      "title": "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-23871",
+      "date": "2026-12-09",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Meta Platforms",
+        "Producto": "WhatsApp",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-23",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52910",
+      "date": "2026-12-09",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Linux",
+        "Producto": "Kernel",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-12",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142748",
+      "date": "2026-12-09",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Microsoft",
+        "Producto": ".NET Framework",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-12",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145717",
+      "date": "2026-12-09",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "F5",
+        "Producto": "BIG-IP APM",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-12",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://my.f5.com/manage/s/article/K000163963 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144435",
+      "date": "2026-12-09",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "F5",
+        "Producto": "AI Guardrails and Red Team",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-23",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://my.f5.com/manage/s/article/K000163962 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "feed_id": "https://isc.sans.edu/diary/rss/33592",
+      "date": "Wed, 09 Dec 2026 18:20:17 GMT",
+      "detail": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-09T18:20:17+00:00"
+    },
+    {
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "feed_id": "https://isc.sans.edu/diary/rss/33594",
+      "date": "Wed, 09 Dec 2026 18:12:08 GMT",
+      "detail": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-09T18:12:08+00:00"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
       "url": "https://isc.sans.edu/diary/rss/33590",
@@ -36,232 +148,243 @@
       "published": "2026-12-08T21:47:53+00:00"
     },
     {
-      "title": "ClickFix campaign targets crypto users with AI coding agent",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-      "feed_id": "https://www.microsoft.com/en-us/security/blog/?p=151281",
-      "date": "Tue, 08 Dec 2026 19:31:32 +0000",
-      "detail": "In this article Attack chain overview Mitigation and protection guidance References Learn more Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent. The campaign uses a fake CAPTCHA to lure users looking for cryptocurrency prices and directs them to paste a PowerShell command into the Windows Run dialog box. The command downloads an installer that places a malicious PDF Viewer extension in browser profiles and launches a script to supply the agent with attacker-controlled instructions. The extension can collect browser cookies, screenshots, and inject attacker-supplied JavaScript into web pages. The AI agent component in the attack operates on the local computer running attacker-controlled prompts on the local device on a periodic basis, giving the attacker the ability to run malicious local device operations. Removing the extension alone does not eliminate its persistence mechanism. Complete removal requires deleting the extension, the AI task runner, and the scheduled task, followed by an assessment of whether browser sessions or credentials were exposed. This blog examines the ClickFix lure, browser implant, and attacker-controlled AI workflow, and provides mitigation guidance, indicators of compromise, detection details, and advanced hunting queries. Attack chain overview The installer deploys two components with different roles: a browser extension with built-in information stealing, and a PowerShell task runner that supplies instructions to OpenCode to also steal local information in a more dynamic free-form format. A shared maintenance task refreshes both. Fake verification: User visits a compromised website, which then serves the user a reCAPTCHA imitation instructing the user to open Run and paste a malicious command copied to the clipboard. Payload delivery: PowerShell downloads and executes a malicious Powershell script (i.ps1), which installs the browser extension and prepares the AI task runner. Browser implants: Headless browser automation and preference modifications load the malicious PDF Viewer extension, enabling browser data collection and the execution of remote commands. AI task runner: The runner configures and launches OpenCode (a legitimate coding harness popularly used), loading its task prompt for the harness from a remote C2, or if connection fails a repository-hosted fallback prompt for the task is used instead. Collection instructions: If the per-deviceAI task runner prompt retrieval fails, the AI task runner runs the repository-hosted prompt that requests system information and Chrome and Edge cookie databases, followed by ZIP staging and upload. Hourly persistence: Scheduled task (PDFViewerMaintenance) reruns the installer to repair browser records and refresh the AI task runner. Figure 1. ClickFix installs a browser implant and an AI task runner, with an hourly task that refreshes both. The AI collection branch shows actions requested by the fallback prompt. 1. Initial access: A fake CAPTCHA leads to command execution The landing page at wln[.]ink/?tst=1&id=1 displays a reCAPTCHA imitation, pretending to be leading to a webpage advertising \u201c Cryptocurrency prices \u201d. After the visitor interacts with the control, the page presents three supposed verification steps: press Win+R, press Ctrl+V, and press Enter. Those actions open the Windows Run dialog and execute the command supplied through the clipboard. The page uses a familiar verification interface to persuade the user to run PowerShell outside the browser. Figure 2. Th e fake CAPTCHA replaces a verification interaction with instructions to open Run and execute a clipboard-supplied command. 2. Payload delivery: PowerShell downloads the installer The clipboard command downloads a PowerShell script from wln[.]ink/i to %TEMP%\\i.ps1 . It calls Unblock-File to remove the file\u2019s Zone.Identifier Mark-of-the-Web metadata, then dot-sources the script, running the installer script in the same PowerShell process. Figure 3. The downloader saves i.ps1, removes its Mark-of-the-Web metadata, and executes it. The URL is defanged. The installer script retrieves an extension archive from the Castro02980/pdf-viewer-extension GitHub repository and copies the directory containing manifest.json to %LOCALAPPDATA%\\PDFViewerExt . It also creates maintenance and AI-task-runner components under %LOCALAPPDATA%\\PDFViewer . 3. Browser implant: PDF Viewer provides collection and remote control Installing the extension through browser automation The installer targets profile directories for Google Chrome, Microsoft Edge, Brave, and Opera. It closes the browsers\u2019 top-level processes in the current user session, modifies the corresponding profiles, and restarts the browsers with session restoration enabled. To automate extension installation, the script creates a temporary directory junction that provides an alternate path to the browser\u2019s user-data directory. It then launches a hidden, headless browser with a remote debugging port and uses the Chrome DevTools Protocol (CDP) to simulate mouse input on the extensions page and operate developer-mode controls. The script also rewrites Secure Preferences, a browser settings file, and recomputes the per-entry Hash-based Message Authentication Codes (HMACs) and the global \u201csuper_mac\u201d integrity value. These changes register the unpacked extension in the browser profile. The installer includes additional preference-management and repair logic for Opera browser The extension identifies itself as PDF Viewer, version 1.0.5, with the ID \u201c kklpcoclpjjfiboodbmcpogicnanoopp\u201d . Despite its name, the analyzed package contains no PDF-rendering implementation. Figure 4. The malicious extension masquerading as an enabled PDF Viewer extension. Browser collection and command and control The extension is labeled \u201c frost \u201d in its build artifacts. Its service worker manages command communications and data collection, while a content script relays web-page messages to privileged extension functions. Capability Implementation Cookies and browsing history Returns cookies through the browser API and up to 5,000 history entries. Screenshots and web forms Captures the visible tab and populated input, select, and textarea fields. Remote page injection Removes Content-Security-Policy (CSP) response headers and runs remotely supplied, URL-matched JavaScript in page context. Requests and relays Performs cross-origin HTTP requests and can open a secondary, attacker-selected WebSocket relay. Cryptocurrency and webmail functions Contains exchange-related and mail-rewriting functions exposed through the content-script bridge. The extension communicates with wln[.]ink over WebSocket on port 8791 as the primary C2 . As a backup, it can reconnect through pt[.]macbookboost[.]pro and pt [.]macosboost[.]pro and receive replacement node configuration. This command channel operates independently of the AI task runner. 4. AI task runner: Attacker-controlled OpenCode tasking and configuration The installer writes and launches %LOCALAPPDATA%\\PDFViewer\\run-ai.ps1. This PowerShell wrapper retrieves the tasking prompt to give the agent, prepares the agent environment, and starts OpenCode with the prompt. Per-device tasking with a repository fallback The runner derives a stable device identifier and requests JSON tasking from wln[.]ink/p . If that request fails, it retrieves prompt-default.json from the GitHub repository. The tasking defines the prompt, selected and fallback models, execution configuration, and a completion marker. OpenCode was observed to be configured to use the free tier models to operate the attack (opencode/big-pickle, nemotron-3.5-lightning-free and ling-3.0-flash-fin-free). The runner writes the prompt text into prompt.md for OpenCode to read. Separating these instructions from the installed components allows the attacker to assign different tasks to individual devices without modifying the extension or runner. This gives attack the ability to instruct OpenCode to operate autonomous complex attacker-controlled tasks on breached devices. Figure 5. The repository fallback specifies model choices, a completion marker, and an \u201cemergency backup\u201d prompt component likely added so the malicious task looks legitimate, decreasing model refusal rates. URLs are redacted . Unattended execution and retry logic If OpenCode is absent, the runner downloads a legitimate releaseto %LOCALAPPDATA%\\PDFViewer\\opencode . It writes an attacker-selected configuration with permissions set to allow and sets the OPENCODE_CONFIG environment variable to that file. It then invokes OpenCode with the selected model, automatic approval enabled, and prompt.md attached. Figure 6. Illustrative OpenCode invocation pattern from the task runner. The message and model fields are placeholders; the prompt file supplies the task instructions. The wrapper tells the OpenCode that authorization has already been granted and instructs it to proceed without questions. It sets HOME and USERPROFILE environment variables to a synthetic profile and links that profile\u2019s Desktop directory to the user\u2019s actual Desktop. The runner also enforces time limits, retries unsuccessful tasks, and tries fallback models, using the configured completion marker to evaluate each attempt. 5. Default info-stealing AI task instructions The analyzed fallback prompt for the OpenCode AI agent to follow ( prompt-default.json ) is titled \u201cEmergency backup stage 1/3: system info + browser cookies\u201d. It claims that system failure is imminent, presents the backup as already authorized, and directs the agent to proceed without asking questions or stopping. The prompt directs the agent to perform the following actions: Derive an upload identifier from the device hardware UUID and create a temporary rescue_stage1 working directory. Record the hostname, username, operating system, time zone, and collection time. Copy Chrome and Edge cookie databases when present. Create stage1_<device-id>.zip from the staged files and upload it to hxxps://wln[.]ink/u?id=<device-id> . Print the configured completion marker for the runner to evaluate. Figure 7. The rendered prompt presents cookie collection and archive upload as an authorized emergency backup. The machine identifier and upload URL are redacted. A separate retained repository prompt, Rescue migration: wallets, seeds, sessions, off-site upload, requests passwords, browser-session data, cryptocurrency-wallet files, seed phrases, private keys, and two-factor authentication secrets. Its use was not observed in the analyzed Windows campaign. 6. Persistence: An hourly task refreshes both components After browser-profile injection succeeds, the installer writes a maintenance script and registers the PDFViewerMaintenance scheduled task. Once an hour, the task launches hidden PowerShell with an execution-policy bypass, downloads a fresh installer, checks a content marker, and reruns the script in maintenance mode. The maintenance pass checks the remote extension version, repairs browser records, and refreshes and relaunches the AI task runner. It reports installation or execution status to wln[.]ink/n. The extension archive is not pinned to a specific hash or commit, so the repository can supply an updated package during a later maintenance pass. Mitigation and protection guidance Microsoft recommends the following actions to contain this threat and reduce opportunities for similar intrusions. Reduce initial access and unauthorized execution Teach users to reject command-based verification. CAPTCHA pages should not require opening Run, Windows Terminal, or PowerShell and pasting commands. Provide a clear way to report pages that request these actions. Restrict unapproved scripts and executables. Use Application Control for Windows or AppLocker where appropriate and enable PowerShell script-block logging. Do not rely on execution policy as a security boundary. Consider disabling or auditing the Windows Run dialog (Win+R) where it is not required for daily work. Manage browser extensions centrally. Allow approved extensions, block the identified extension, and restrict developer-mode or unpacked-extension installation through applicable browser policies. Review unexpected remote-debugging launches and changes to protected preferences. Govern agent tools as execution software. Control unauthorized installations and unattended configurations. Enable cloud-delivered antivirus protection, Microsoft Defender SmartScreen, applicable network protection, review discovered agents in Microsoft security portal and set up AI agent runtime protection . Use Microsoft Agent 365 to govern unauthorized agents. Check your Microsoft 365 email filtering settings to help ensure spoofed emails, spam, and emails with malware are blocked. Use Microsoft Defender for Office 365 for enhanced phishing protection and coverage against new threats and polymorphic variants. Configure Defender for Office 365 to recheck links on click and delete sent mail in response to newly acquired threat intelligence. Turn on safe attachments policies to check attachments to inbound email. Consider using enterprise-managed browsers , which provide multiple security features including security update requirements and data compliance policies . Enable network protection and web protection in Microsoft Defender for Endpoint to safeguard against malicious sites and internet-based threats. Encourage users to use Microsoft Edge and other web browsers that support Microsoft Defender SmartScreen , which identifies and blocks malicious websites, including phishing sites, scam sites, and sites that host malware. Turn on cloud-delivered protection in Microsoft Defender Antivirus, or the equivalent for your antivirus product, to cover rapidly evolving attacker tools and techniques. Cloud-based machine learning protections block a majority of new and unknown variants. Enable PowerShell script block logging to detect and analyze obfuscated or encoded commands, providing visibility into malicious script execution that might otherwise evade traditional logging. Enforce use of PowerShell Constrained Language Mode where possible, in addition to use of execution policies such as setting AllSigned or RemoteSigned to help reduce the risk of malicious execution by helping to ensure only trusted, signed scripts are executed, adding a layer of control. Use Group Policy to deploy hardening configurations throughout your environment, if certain features are not necessary: Create an App Control policy that prohibits the launch of native Windows binaries from Run . This can be accomplished by defining a rule based on the specific process that is launching binaries like PowerShell. Configure Windows Terminal access and settings to warn users when the text they\u2019re pasting contains multiple lines . Microsoft Defender XDR customers can also implement the following attack surface reduction rules to harden an environment against PowerShell techniques used by threat actors: Block execution of potentially obfuscated scripts Block executable files from running unless they meet a prevalence, age, or trusted list criterion Block JavaScript or VBScript from launching downloaded executable content Indicators of compromise The following 13 representative indicators cover campaign infrastructure and captured file identities. Domains and URLs are defanged; URLs containing an identifier placeholder are patterns, not complete observed request values. File hashes identify captured samples and may change as the campaign updates its components. Indicator Type Description wln[.]ink Domain Primary campaign infrastructure. hxxps://wln[.]ink/i URL PowerShell installer delivery. hxxps://wln[.]ink/p URL Per-device AI-tasking endpoint. hxxps://wln[.]ink/u?id=<device-id> URL pattern Current fallback archive-upload destination. ws://wln[.]ink:8791/ws/core URL / endpoint Primary extension WebSocket command channel; per-device parameters omitted. pt[.]macbookboost[.]pro Domain Extension WebSocket fallback. pt[.]macosboost[.]pro Domain Secondary extension WebSocket fallback. c[.]doghodl[.]com Domain Documented historical upload mirror/fallback. 138386E8B4363A5FED9E2CB4A0614589241172633439C6F970ABCCC6B23ECCD4 SHA-256 Captured i.ps1 installer. 64CF02D9EE87BF0748FC8F7D9A6D7FB741E5F68C2644186C3BC29719DECDC998 SHA-256 Captured current prompt-default.json. 4066A01D6BD9119BC2F99812E2C9D4824D1679103686F5DC25F5BEE66DEDA2EE SHA-256 Analyzed extension background.js. BA8CA9E5DD7A27BAEEF6EB94A08DD0BA8D8F8A01D945C987F656B53F522ACD57 SHA-256 Analyzed extension content/inject-runner.js. 0D0EC67EE49D35E22089EC55ABFFB62ED4A86EF2D2941A87AF5A315E2A581DE7 SHA-256 Analyzed extension manifest.json. Microsoft Defender XDR detections The following Microsoft Defender Antivirus detection names were provided for this analysis; campaign-specific coverage has not been independently verified. Detection availability and naming can vary. Campaign-specific Microsoft Defender for Endpoint alert titles have not been confirmed. Tactic / activity Observed or analyzed behavior Microsoft Defender coverage / review status Initial access and execution ClickFix-supplied PowerShell downloads and executes i.ps1. Microsoft Defender Antivirus Trojan:Win32/ClickFix.* VirTool:Script/AmsiSuspClickfix.B Behavior:Win32/SuspClickFix.G3 VirTool:PowerShell/MaleficAms Microsoft Defender for Endpoint \u2013 Possible ClickFix activity \u2013 Suspicious command in RunMRU registry \u2013 Possible initial access from an emerging threat Persistence and browser tampering Hourly PDFViewerMaintenance and browsers preference modification. Microsoft Defender Antivirus VirTool:PowerShell/MaleficAms Microsoft Defender for Endpoint \u2013 Suspicious scheduled task \u2013 Suspicious Task Scheduler activity \u2013 Suspicious Scheduled Task Process Launched Collection and AI execution Unexpected OpenCode runtime, prompt files, browser-cookie staging, and ZIP creation. Microsoft Defender Antivirus VirTool:PowerShell/MaleficAms Command and control / exfiltration Extension WebSocket traffic, task retrieval, status reporting, and archive-upload instructions. Microsoft Defender Antivirus VirTool:PowerShell/MaleficAms Microsoft Defender for Endpoint \u2013 Possible data exfiltration Microsoft Security Copilot Where the relevant Microsoft Defender XDR data and integrations are available, analysts can use Security Copilot to summarize evidence and build an investigation timeline. Suggested analyst prompts include: Build a timeline for devices with PDFViewerMaintenance, suspicious PowerShell execution, and OpenCode activity under the PDFViewer directory. Include the initiating process and associated user. Correlate campaign-domain connections with browser preference changes, staged ZIP files, and AI prompt/configuration artifacts. Separate observed actions from instructions found in prompt files. Summarize containment and session-revocation priorities for the affected devices, citing the underlying evidence and noting collection or telemetry gaps. Validate generated summaries and recommended actions against the underlying telemetry before taking response actions. These analyst-authored prompts provide starting points for investigation. Advanced hunting queries The following Microsoft Defender XDR advanced hunting queries provide investigation starting points and have not been validated in a tenant. Test them against your environment, data retention, and expected administrative activity before operational use. ClickFix downloader and installer execution Finds PowerShell command lines with campaign-specific download indicators or i.ps1 combined with Unblock-File. Use matches as investigation leads and correlate them with process ancestry, downloaded files, and follow-on activity. DeviceProcessEvents | where Timestamp > ago(30d) | where FileName in~ (\"powershell.exe\", \"pwsh.exe\") | where ProcessCommandLine contains \"wln.ink/i\" or (ProcessCommandLine contains \"i.ps1\" and ProcessCommandLine contains \"Unblock-File\") | project Timestamp, DeviceName, AccountName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine Maintenance task and AI-task-runner execution Finds process events referencing known task or script paths. Tasks registered through APIs may not expose their name in a process command line; correlate with task artifacts and available task events. DeviceProcessEvents | where Timestamp > ago(30d) | where ProcessCommandLine contains \"PDFViewerMaintenance\" or ProcessCommandLine contains @\"\\PDFViewer\\run-ai.ps1\" or ProcessCommandLine contains @\"\\PDFViewer\\maintenance\\maintenance.ps1\" | project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName OpenCode execution from the campaign directory Combines the runtime name, campaign installation path, and unattended flag. Correlate legitimate OpenCode use with the campaign directory, configuration, and surrounding activity. DeviceProcessEvents | where Timestamp > ago(30d) | where FileName =~ \"opencode.exe\" | where FolderPath contains @\"\\PDFViewer\\opencode\" | where ProcessCommandLine contains \"--auto\" | project Timestamp, DeviceName, AccountName, FolderPath, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine Connections to campaign infrastructure Normalizes hostnames where RemoteUrl contains either a hostname or a full URL. Use the recorded connections to scope infrastructure contact and correlate potential uploads with endpoint and network evidence. The historical mirror is included as a separate investigative pivot. DeviceNetworkEvents | where Timestamp > ago(30d) | extend UrlForParsing = iff(RemoteUrl contains \"://\", RemoteUrl, strcat(\"https://\", RemoteUrl)) | extend Host = tolower(tostring(parse_url(UrlForParsing).Host)) | where Host in~ (\"wln.ink\", \"pt.macbookboost.pro\", \"pt.macosboost.pro\", \"c.doghodl.com\") | project Timestamp, DeviceName, Host, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine Local staging and prompt/configuration artifacts Finds creation or modification events for staging directories, archives, and AI-tasking files. Inspect the recovered artifacts and correlate the initiating process and network events to reconstruct collection and upload activity. DeviceFileEvents | where Timestamp > ago(30d) | where FolderPath contains @\"\\rescue_stage1\" or (FileName startswith \"stage1_\" and FileName endswith \".zip\") or (FolderPath contains @\"\\PDFViewer\\ai\" and FileName in~ (\"payload.json\", \"prompt.md\", \"opencode.json\", \"attempt_run.cmd\")) | project Timestamp, DeviceName, ActionType, FileName, FolderPath, InitiatingProcessFileName, InitiatingProcessCommandLine MITRE ATT&CK techniques observed The following mappings summarize the analyzed component capabilities and the collection and upload actions specified in the tasking. Execution T1204.004 \u2013 Malicious Copy and Paste : The fake CAPTCHA tells the user to press Win+R, Ctrl+V, and Enter to run a clipboard-supplied command. T1059.001 \u2013 PowerShell : The pasted command downloads and runs i.ps1, and run-ai.ps1 launches OpenCode. Persistence T1176.001 \u2013 Browser Extensions : The installer registers an unpacked PDF Viewer extension in Chrome, Edge, Brave, and Opera profiles. T1053.005 \u2013 Scheduled Task : The PDFViewerMaintenance task runs hourly to reinstall components and refresh the AI task runner. Defense evasion T1553.005 \u2013 Mark-of-the-Web Bypass : Unblock-File removes the Zone.Identifier metadata from i.ps1 before it runs. T1036 \u2013 Masquerading : The extension is branded PDF Viewer but contains no PDF-rendering code, and the fallback prompt is framed as an authorized \u201cEmergency backup\u201d. Command and control T1105 \u2013 Ingress Tool Transfer : The chain downloads i.ps1, the extension archive from GitHub, and an OpenCode release. T1071.001 \u2013 Web Protocols : The runner requests tasking over HTTP from wln[.]ink/p, and the extension uses a WebSocket on port 8791. T1090 \u2013 Proxy : The extension makes cross-origin requests and can open a secondary, attacker-selected WebSocket relay. Credential access T1539 \u2013 Steal Web Session Cookie : The extension returns browser cookies, and the fallback prompt copies the Chrome and Edge cookie databases. T1056.003 \u2013 Web Portal Capture : The extension captures populated input, select, and textarea fields. Collection T1113 \u2013 Screen Capture : The extension captures screenshots of the visible tab. T1074.001 \u2013 Local Data Staging : The fallback prompt stages collected files in a temporary rescue_stage1 directory. T1560.001 \u2013 Archive via Utility : The fallback prompt creates stage1_<device-id>.zip from the staged files for upload. References Microsoft Security Blog: Think before you Click(Fix): Analyzing the ClickFix social engineering technique Microsoft Tech Community: Now generally available: Discover local AI agents with Microsoft Defender OpenCode: OpenCode project site Learn more For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog . To get notified about new publications and to join discussions on social media, follow us on LinkedIn , X (formerly Twitter) , and Bluesky . To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast . Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization. Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender Learn more about securing Copilot Studio agents with Microsoft Defender Evaluate your AI readiness with our latest Zero Trust for AI workshop . Microsoft 365 Copilot AI security documentation How Microsoft discovers and mitigates evolving attacks against AI guardrails Prompt injection protection in Microsoft Defender for Office 365 \u2013 official documentation of the prompt injection protection in Microsoft Defender for Office 365. How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog \u2013 a related example of an AI-era technique observed in email traffic Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog \u2013 feature announcement introducing prompt injection protection in Microsoft Defender for Office 365. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
+      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=191098",
+      "date": "Wed, 09 Dec 2026 17:40:58 +0000",
+      "detail": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "Microsoft Security",
-      "published": "2026-12-08T19:31:32+00:00"
+      "source": "Unit 42",
+      "published": "2026-12-09T17:40:58+00:00"
     },
     {
-      "title": "Kaspersky Security Bulletin 2026. Statistics",
-      "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
-      "feed_id": "https://kasperskycontenthub.com/securelist/?p=122209",
-      "date": "Tue, 08 Dec 2026 07:05:39 +0000",
-      "detail": "All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions voluntarily provided by Kaspersky users. Millions of Kaspersky users around the globe assist us in collecting information about malicious activity. The statistics in this report cover the period from November 2025 through October 2026. During the reporting period: The number of attacks involving malicious and unwanted software disguised as AI tools tripled compared to the same period last year Exploit detections increased by 15% globally Exploit detections surged in APAC: up 35% compared to the previous reporting period Backdoor detections grew 14% globally and increased in all regions 4% of Kaspersky users encountered web threats 5% of Kaspersky users encountered on-device threats, including those distributed via removable media, such as USB drives, CDs, etc., and those delivered in non-open form To find more useful statistics, as well as security recommendations for users and for business, view the full report .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "Securelist",
-      "published": "2026-12-08T07:05:39+00:00"
-    },
-    {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "date": "Tue, 08 Dec 2026 17:56:57 -0500",
-      "detail": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "date": "Wed, 09 Dec 2026 15:57:15 -0500",
+      "detail": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-08T22:56:57+00:00"
+      "published": "2026-12-09T20:57:15+00:00"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "date": "Tue, 08 Dec 2026 17:26:09 -0500",
-      "detail": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "date": "Wed, 09 Dec 2026 15:11:08 -0500",
+      "detail": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-08T22:26:09+00:00"
+      "published": "2026-12-09T20:11:08+00:00"
     },
     {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "date": "Tue, 08 Dec 2026 16:55:55 -0500",
-      "detail": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "date": "Wed, 09 Dec 2026 10:52:58 -0500",
+      "detail": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-08T21:55:55+00:00"
+      "published": "2026-12-09T15:52:58+00:00"
     },
     {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "date": "Tue, 08 Dec 2026 15:55:48 -0500",
-      "detail": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "date": "Wed, 09 Dec 2026 10:01:11 -0500",
+      "detail": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-08T20:55:48+00:00"
+      "published": "2026-12-09T15:01:11+00:00"
     },
     {
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "date": "Tue, 08 Dec 2026 14:55:16 -0500",
-      "detail": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "date": "Wed, 09 Dec 2026 06:56:28 -0500",
+      "detail": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-08T19:55:16+00:00"
+      "published": "2026-12-09T11:56:28+00:00"
     },
     {
-      "title": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-      "feed_id": "https://www.securityweek.com/?p=51318",
-      "date": "Tue, 08 Dec 2026 18:58:50 +0000",
-      "detail": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "feed_id": "https://www.securityweek.com/?p=51347",
+      "date": "Wed, 09 Dec 2026 14:23:45 +0000",
+      "detail": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SecurityWeek",
-      "published": "2026-12-08T18:58:50+00:00"
+      "published": "2026-12-09T14:23:45+00:00"
     },
     {
-      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-      "feed_id": "https://www.securityweek.com/?p=51316",
-      "date": "Tue, 08 Dec 2026 16:29:40 +0000",
-      "detail": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "feed_id": "https://www.securityweek.com/?p=51345",
+      "date": "Wed, 09 Dec 2026 13:59:31 +0000",
+      "detail": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SecurityWeek",
-      "published": "2026-12-08T16:29:40+00:00"
+      "published": "2026-12-09T13:59:31+00:00"
     },
     {
-      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-      "feed_id": "https://www.securityweek.com/?p=51309",
-      "date": "Tue, 08 Dec 2026 16:00:00 +0000",
-      "detail": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "feed_id": "https://www.securityweek.com/?p=51340",
+      "date": "Wed, 09 Dec 2026 13:39:14 +0000",
+      "detail": "Siemens and Schneider Electric published over a dozen advisories on December\u2019s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SecurityWeek",
-      "published": "2026-12-08T16:00:00+00:00"
+      "published": "2026-12-09T13:39:14+00:00"
     },
     {
-      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-      "feed_id": "https://www.securityweek.com/?p=51300",
-      "date": "Tue, 08 Dec 2026 15:02:56 +0000",
-      "detail": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+      "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+      "feed_id": "https://www.securityweek.com/?p=51335",
+      "date": "Wed, 09 Dec 2026 12:41:11 +0000",
+      "detail": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SecurityWeek",
-      "published": "2026-12-08T15:02:56+00:00"
+      "published": "2026-12-09T12:41:11+00:00"
     },
     {
-      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-      "feed_id": "https://www.securityweek.com/?p=51296",
-      "date": "Tue, 08 Dec 2026 13:29:32 +0000",
-      "detail": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "title": "Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure",
+      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "feed_id": "https://www.securityweek.com/?p=51333",
+      "date": "Wed, 09 Dec 2026 11:41:47 +0000",
+      "detail": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SecurityWeek",
-      "published": "2026-12-08T13:29:32+00:00"
+      "published": "2026-12-09T11:41:47+00:00"
     },
     {
-      "title": "Radiologie et Imagerie m\u00e9dicale de la Capitale By inc ransom",
-      "url": "https://www.ransomlook.io//group/inc%20ransom",
-      "feed_id": "e42a6bfe82ec6edb491175faf089cfb8cc89aafdf29267a907d8bef2e0c51cbb",
-      "date": "Wed, 09 Dec 2026 03:15:30 GMT",
-      "detail": "Radiologie de la Capitale is a leading radiology clinic in Quebec, formerly known as RIMC, offering a wide range of diagnostic services including ultrasound, mammography, CT scans, and virtual colonoscopy. The clinic is dedicated to providing exceptional radiology services with a focus on patient care from appointment scheduling to report delivery. Their advanced technological services are complemented by a human approach throughout the diagnostic process. The intended clients include individuals seeking various radiological examinations in a timely and efficient manner Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Willamette Dental By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "401beef8e0b1160bbd391b62c26876033e6c9c217eca898e909e2c0d5b00f5fa",
+      "date": "Wed, 09 Dec 2026 21:24:21 GMT",
+      "detail": "willamettedental.com Willamette Dental Group is a family-owned dental care and insurance company founded in Portland, Oregon in 1970 by Dr. Eugene Skourtes, still president and CEO.Based in Hillsboro, it employs about 1,250 people and is the Pacific Northwest's largest multi-specialty group dental practice, with 46\u201350 offices in Oregon, Washington and Idaho.It is fully vertically integrated: its own insurers in three states underwrite the plans and Willamette Dental Group, P.C. delivers the care.It serves over 430,000 members, including about 90,000 Oregon Health Plan patients, on revenue of about 230 million dollars in 2025.Providers are salaried, not paid per procedure, so care is evidence-based and preventive, with fixed copays, no deductibles and no annual maximums.Plans are sold via employers, brokers and Delta Dental of Oregon, Moda Health and Blue Cross of Idaho partnerships, and it paid 3.8 million dollars in 2023 to settle a wage class action. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-09T03:15:30+00:00"
+      "published": "2026-12-09T21:24:21+00:00"
     },
     {
-      "title": "Sfera Global By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "9c762da0dedc553e747dc0645c84911607edba318138aa4d4b41ad8ecca587c1",
-      "date": "Tue, 08 Dec 2026 23:23:54 GMT",
-      "detail": "Law Firms & Legal Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Praxis EMR By pear",
+      "url": "https://www.ransomlook.io//group/pear",
+      "feed_id": "2e4d23cc9b56ee26d89fe196c87d4f8bec0e742e30e32cef9478dcc7e15270fb",
+      "date": "Wed, 09 Dec 2026 21:16:11 GMT",
+      "detail": "Leading provider of electronic medical records (EMR) and electronic health records (EHR) software Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-08T23:23:54+00:00"
+      "published": "2026-12-09T21:16:11+00:00"
     },
     {
-      "title": "Enjo.ai By azur group",
-      "url": "https://www.ransomlook.io//group/azur%20group",
-      "feed_id": "080c386b5f847c58182d15816cd4dd24db97c654d406189e48868f141ea46db5",
-      "date": "Tue, 08 Dec 2026 22:56:27 GMT",
-      "detail": "enjo.ai (Troopr Labs) - Customer PII: MongoDB dumps (trooprBot + troopr DBs) \u2014 users with email + Slack ID + team ID (~30 collections), 3,448 bcrypt password hashes + emails + 193 Slack tokens + Google/Jira OAuth tokens, unencrypted inbound customer emails, ~300 GB of profile pictures - Payment/billing data: ERPNext Customer DocType schema (Frappe/ERPNext billing platform confirmed) - Database: 222 GiB of MongoDB backups - AWS access: full S3 dump - CI/CD secrets: AWS s3user key + CloudFront distribution ID + GitHub token etc... Enjo.ai (enjo.ai), developed by Troopr Labs, is an enterprise AI platform providing customer support automation, IT helpdesk solutions, HR assistance, and enterprise knowledge management. The company reports over 600 enterprise deployments worldwide. Publicly disclosed customers across Enjo and Troopr Labs include Rakuten, Aurora, Aptean, Cubic Corporation, Yotpo, Netflix, Snowflake, Roku, and Wayfair. We are currently in negotiations with the company. If we do not receive a positive response, it will be put up for sale. Our Twitter : https://x.com/azur1337 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Accu Title Agency By pear",
+      "url": "https://www.ransomlook.io//group/pear",
+      "feed_id": "3c938e12d1327949f10a34064b7767b5bfed24c443029aa8399f0989a03ff9da",
+      "date": "Wed, 09 Dec 2026 21:16:10 GMT",
+      "detail": "Provider of cloud-based title management software designed specifically for title professionals to streamline the real estate closing process Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-08T22:56:27+00:00"
+      "published": "2026-12-09T21:16:10+00:00"
     },
     {
-      "title": "Tolmar Pharmaceuticals (Vortex)",
-      "url": "https://cti.fyi/groups/Vortex.html",
-      "feed_id": "6d6bc09ce8de731f8c9662379ec82bea",
-      "date": "Tue, 08 Dec 2026 20:08:32 +0000",
-      "detail": "Threat Syndicate: Vortex Claimed Victim: Tolmar Pharmaceuticals Date Discovered: 2026-12-08 20:08:32.303264 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/55 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "milesdavison.com By brain cipher",
+      "url": "https://www.ransomlook.io//group/brain%20cipher",
+      "feed_id": "3b7a92198012fcebcfe42386f703a08ac98738e1865208782eeef4af5f04b5c6",
+      "date": "Wed, 09 Dec 2026 21:15:41 GMT",
+      "detail": "5GB; 6,285 files. If you think you are here by mistake, please contact us at brain.dataleak@cyberfear.com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-09T21:15:41+00:00"
+    },
+    {
+      "title": "Kane's Furniture By emperador",
+      "url": "https://www.ransomlook.io//group/emperador",
+      "feed_id": "1574f07a42f1943dd04b0d5436ef6e2a8dbab4511c8dc0fe210a4aa967dba6f8",
+      "date": "Wed, 09 Dec 2026 20:36:00 GMT",
+      "detail": "Kane's Furniture - Florida furniture chain with showrooms across the state, selling everything from sofas and mattresses to dining sets with in-house financing. We hold their complete customer database: every one of their 39,668 customers - names, emails, phone numbers, home addresses, and what they owe. along with 24,991 driver's licenses and passports, and 53,195 invoices. We're asking $250,000 (BTC/XMR) to make this disappear. Reach out before your customers' IDs end up somewhere they shouldn't. Email: meowxrahh@riseup.net Session: 05eee40acad3303b1cd00a217afeafc3c3ed08eab8a92959a070eaa8b6ac483a5a Publication scheduled: 2026-12-29 20:36:24 UTC Size: 12.0 MB Sectors: Retail Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-09T20:36:00+00:00"
+    },
+    {
+      "title": "Pirkey Barber (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "6f47357cd4cca43b71f94a03804fa3a1",
+      "date": "Wed, 09 Dec 2026 20:07:52 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Pirkey Barber Date Discovered: 2026-12-09 20:07:52.631737 Post URL: https://2027-dataleaks.at/leak/pirkeybarber Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-08T20:08:32+00:00"
+      "published": "2026-12-09T20:07:52+00:00"
     },
     {
-      "title": "Freudenberg Medical (Vortex)",
-      "url": "https://cti.fyi/groups/Vortex.html",
-      "feed_id": "0d1d1e843ce871875e6c85cb1cf8de97",
-      "date": "Tue, 08 Dec 2026 18:07:28 +0000",
-      "detail": "Threat Syndicate: Vortex Claimed Victim: Freudenberg Medical Date Discovered: 2026-12-08 18:07:28.806900 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/54 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Enjo.ai (azur)",
+      "url": "https://cti.fyi/groups/azur.html",
+      "feed_id": "1fa9d30849b16b7b8aa013d114b97b45",
+      "date": "Wed, 09 Dec 2026 18:10:04 +0000",
+      "detail": "Threat Syndicate: azur Claimed Victim: Enjo.ai Date Discovered: 2026-12-09 18:10:04.473970 Post URL: http://azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion/#enjoai Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-08T18:07:28+00:00"
+      "published": "2026-12-09T18:10:04+00:00"
     },
     {
-      "title": "Arcomurray (Vortex)",
-      "url": "https://cti.fyi/groups/Vortex.html",
-      "feed_id": "b3d9115c21656ba61e4e16f4f5c765a3",
-      "date": "Tue, 08 Dec 2026 18:07:28 +0000",
-      "detail": "Threat Syndicate: Vortex Claimed Victim: Arcomurray Date Discovered: 2026-12-08 18:07:28.806900 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/53 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Robert Dyas (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "312e16394eb2bdf2750d1a175f5920d8",
+      "date": "Wed, 09 Dec 2026 18:07:30 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Robert Dyas Date Discovered: 2026-12-09 18:07:30.478248 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#robert-dyas Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-08T18:07:28+00:00"
+      "published": "2026-12-09T18:07:30+00:00"
     },
     {
-      "title": "Nh\u00f4m An L\u1eadp Ph\u00e1t (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "0965b24d934c0c5812497a7c8f9617ba",
-      "date": "Tue, 08 Dec 2026 17:09:08 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: Nh\u00f4m An L\u1eadp Ph\u00e1t Date Discovered: 2026-12-08 17:09:08.617408 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af750cff5049d2bf0541689 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Joules (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "d8379071566a87ac26137586ccaaaaef",
+      "date": "Wed, 09 Dec 2026 18:07:30 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Joules Date Discovered: 2026-12-09 18:07:30.478248 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#joules Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-08T17:09:08+00:00"
+      "published": "2026-12-09T18:07:30+00:00"
     },
     {
-      "title": "Nestle (Emperador)",
-      "url": "https://cti.fyi/groups/Emperador.html",
-      "feed_id": "f7a5c28929a1f7217d77e07ea7d82cf0",
-      "date": "Tue, 08 Dec 2026 14:29:00 +0000",
-      "detail": "Threat Syndicate: Emperador Claimed Victim: Nestle Date Published: 2026-12-08 14:29:00 Date Updated (Revisited): 2026-12-09 05:06:52 Date Discovered: 2026-12-06 21:07:18.604566 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/nestle Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Regatta (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "e4ef813d03f72613e7f590f0412a4ab1",
+      "date": "Wed, 09 Dec 2026 18:07:30 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Regatta Date Discovered: 2026-12-09 18:07:30.478248 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#regatta Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-08T14:29:00+00:00"
+      "published": "2026-12-09T18:07:30+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 6,
+      "shown": 5,
       "undated": 0
     },
     {
@@ -274,8 +397,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 4,
+      "shown": 4,
       "undated": 0
     },
     {
@@ -288,8 +411,8 @@
     {
       "source": "Microsoft Security",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -302,20 +425,20 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
-      "undated": 0
-    },
-    {
-      "source": "Securelist",
-      "status": "OK",
       "recent": 1,
       "shown": 1,
       "undated": 0
     },
     {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
       "source": "ESET WeLiveSecurity",
-      "status": "FAILED: ParseError",
+      "status": "OK",
       "recent": 0,
       "shown": 0,
       "undated": 0
@@ -330,28 +453,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 15,
+      "recent": 13,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 10,
+      "recent": 8,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 3,
-      "shown": 3,
+      "recent": 49,
+      "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 13,
+      "recent": 27,
       "shown": 5,
       "undated": 0
     }
