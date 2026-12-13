@@ -1,0 +1,260 @@
+{
+  "generated": "2026-12-13T09:10:49.992373+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "date": "Sat, 12 Dec 2026 12:50:56 -0500",
+      "detail": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-12T17:50:56+00:00"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "date": "Sat, 12 Dec 2026 10:16:54 -0500",
+      "detail": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-12T15:16:54+00:00"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "date": "Sat, 12 Dec 2026 09:10:19 -0500",
+      "detail": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-12T14:10:19+00:00"
+    },
+    {
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "feed_id": "https://www.securityweek.com/?p=51421",
+      "date": "Sat, 12 Dec 2026 10:06:50 +0000",
+      "detail": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-12T10:06:50+00:00"
+    },
+    {
+      "title": "Waste Cost Solutions By pear",
+      "url": "https://www.ransomlook.io//group/pear",
+      "feed_id": "cf074710ac0bbddaedaab65bcb7d9e28086213fef916c95860fff392301131a1",
+      "date": "Sun, 13 Dec 2026 08:15:06 GMT",
+      "detail": "Providing all inclusive, sustainable disposal solutions to some of the company's country's leading businesses and industries Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T08:15:06+00:00"
+    },
+    {
+      "title": "Southern Medical Corporation, Inc. By pear",
+      "url": "https://www.ransomlook.io//group/pear",
+      "feed_id": "7edfa83ad8fe00221c216e257e4bed83427d20d618bb8902989cab2a0d22cce0",
+      "date": "Sun, 13 Dec 2026 08:15:05 GMT",
+      "detail": "Complete mobile cardiovascular ultrasound Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T08:15:05+00:00"
+    },
+    {
+      "title": "Physician Billing Solutions, LLC By pear",
+      "url": "https://www.ransomlook.io//group/pear",
+      "feed_id": "5698bd3485772f324ba444569e03fee8c8f0417045f00ead31e597f38e9ff1bf",
+      "date": "Sun, 13 Dec 2026 08:15:04 GMT",
+      "detail": "Specializes in medical billing services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T08:15:04+00:00"
+    },
+    {
+      "title": "Mississippi Department of Transportation By pear",
+      "url": "https://www.ransomlook.io//group/pear",
+      "feed_id": "737967a4c8288209b38cb1bd73b0f86e72b505b790444850d4ef8246e0bc643c",
+      "date": "Sun, 13 Dec 2026 08:15:03 GMT",
+      "detail": "The Mississippi Department of Transportation is responsible for the planning, construction, and maintenance of the state's transportation infrastructure Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T08:15:03+00:00"
+    },
+    {
+      "title": "Everest Leak: 11 Companies, 5.6+ TB By everest",
+      "url": "https://www.ransomlook.io//group/everest",
+      "feed_id": "ea2f1a0a977c01385a7ff3e95c8660372b1b8ed9ab35f93e25513c0d23d62d02",
+      "date": "Sun, 13 Dec 2026 05:14:26 GMT",
+      "detail": "1 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T05:14:26+00:00"
+    },
+    {
+      "title": "Sun City Hilton Head Community Association (Shard)",
+      "url": "https://cti.fyi/groups/Shard.html",
+      "feed_id": "c02178e3cdba4ab8f31b93425f1911d0",
+      "date": "Sun, 13 Dec 2026 09:09:48 +0000",
+      "detail": "Threat Syndicate: Shard Claimed Victim: Sun City Hilton Head Community Association Date Discovered: 2026-12-13 09:09:48.271288 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/62f67bz8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T09:09:48+00:00"
+    },
+    {
+      "title": "yanfeng.com (Scarlettgroup)",
+      "url": "https://cti.fyi/groups/Scarlettgroup.html",
+      "feed_id": "57ea4c41b87bef53e2ce398d97f153bf",
+      "date": "Sun, 13 Dec 2026 07:18:00 +0000",
+      "detail": "Threat Syndicate: Scarlettgroup Claimed Victim: yanfeng.com Date Published: 2026-12-13 07:18:00 Date Discovered: 2026-12-13 08:08:05.735272 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#1a61d0344dc6b5f340 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T07:18:00+00:00"
+    },
+    {
+      "title": "sasol.com (Scarlettgroup)",
+      "url": "https://cti.fyi/groups/Scarlettgroup.html",
+      "feed_id": "e12917e56771b04c7d9bdaed43d5befa",
+      "date": "Sun, 13 Dec 2026 07:17:59 +0000",
+      "detail": "Threat Syndicate: Scarlettgroup Claimed Victim: sasol.com Date Published: 2026-12-13 07:17:59 Date Discovered: 2026-12-13 08:08:05.735272 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#a6449e0a3919ffd5b8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T07:17:59+00:00"
+    },
+    {
+      "title": "marchofdimes.org (Scarlettgroup)",
+      "url": "https://cti.fyi/groups/Scarlettgroup.html",
+      "feed_id": "d983b3d2df97657e0893740aeae48f83",
+      "date": "Sat, 12 Dec 2026 23:07:59 +0000",
+      "detail": "Threat Syndicate: Scarlettgroup Claimed Victim: marchofdimes.org Date Published: 2026-12-12 23:07:59 Date Discovered: 2026-12-12 23:08:06.986822 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#ae5b2c6f49a355097f Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-12T23:07:59+00:00"
+    },
+    {
+      "title": "Carvana Co. (Inception)",
+      "url": "https://cti.fyi/groups/Inception.html",
+      "feed_id": "fbea9efb16703ea0d59291600fee8be5",
+      "date": "Sat, 12 Dec 2026 23:07:34 +0000",
+      "detail": "Threat Syndicate: Inception Claimed Victim: Carvana Co. Date Discovered: 2026-12-12 23:07:34.154621 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#carvana-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-12T23:07:34+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 36,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 28,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}

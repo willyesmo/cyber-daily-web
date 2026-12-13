@@ -1,0 +1,104 @@
+CYBER DAILY — 2026-12-13 09:10 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+14 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+EVE Online data breach exposes players' real-world identities
+BleepingComputer | Research / advisory | 2026-12-12T17:50:56+00:00
+Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+
+AI-powered cyberattacks can be disrupted by Tetris, Breakout
+BleepingComputer | Research / advisory | 2026-12-12T15:16:54+00:00
+AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+
+Mobile Apps Are on the Front Line of Financial Cybercrime
+BleepingComputer | Research / advisory | 2026-12-12T14:10:19+00:00
+AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
+
+AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million
+SecurityWeek | Research / advisory | 2026-12-12T10:06:50+00:00
+The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/
+
+Waste Cost Solutions By pear
+RansomLook | Ransomware claim / observation | 2026-12-13T08:15:06+00:00
+Providing all inclusive, sustainable disposal solutions to some of the company's country's leading businesses and industries Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/pear
+
+Southern Medical Corporation, Inc. By pear
+RansomLook | Ransomware claim / observation | 2026-12-13T08:15:05+00:00
+Complete mobile cardiovascular ultrasound Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/pear
+
+Physician Billing Solutions, LLC By pear
+RansomLook | Ransomware claim / observation | 2026-12-13T08:15:04+00:00
+Specializes in medical billing services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/pear
+
+Mississippi Department of Transportation By pear
+RansomLook | Ransomware claim / observation | 2026-12-13T08:15:03+00:00
+The Mississippi Department of Transportation is responsible for the planning, construction, and maintenance of the state's transportation infrastructure Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/pear
+
+Everest Leak: 11 Companies, 5.6+ TB By everest
+RansomLook | Ransomware claim / observation | 2026-12-13T05:14:26+00:00
+1 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/everest
+
+Sun City Hilton Head Community Association (Shard)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T09:09:48+00:00
+Threat Syndicate: Shard Claimed Victim: Sun City Hilton Head Community Association Date Discovered: 2026-12-13 09:09:48.271288 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/62f67bz8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Shard.html
+
+yanfeng.com (Scarlettgroup)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T07:18:00+00:00
+Threat Syndicate: Scarlettgroup Claimed Victim: yanfeng.com Date Published: 2026-12-13 07:18:00 Date Discovered: 2026-12-13 08:08:05.735272 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#1a61d0344dc6b5f340 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Scarlettgroup.html
+
+sasol.com (Scarlettgroup)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T07:17:59+00:00
+Threat Syndicate: Scarlettgroup Claimed Victim: sasol.com Date Published: 2026-12-13 07:17:59 Date Discovered: 2026-12-13 08:08:05.735272 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#a6449e0a3919ffd5b8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Scarlettgroup.html
+
+marchofdimes.org (Scarlettgroup)
+CTI.fyi | Ransomware claim / observation | 2026-12-12T23:07:59+00:00
+Threat Syndicate: Scarlettgroup Claimed Victim: marchofdimes.org Date Published: 2026-12-12 23:07:59 Date Discovered: 2026-12-12 23:08:06.986822 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#ae5b2c6f49a355097f Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Scarlettgroup.html
+
+Carvana Co. (Inception)
+CTI.fyi | Ransomware claim / observation | 2026-12-12T23:07:34+00:00
+Threat Syndicate: Inception Claimed Victim: Carvana Co. Date Discovered: 2026-12-12 23:07:34.154621 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#carvana-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Inception.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=3; shown=3; undated excluded=0
+SecurityWeek: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=36; shown=5; undated excluded=0
+CTI.fyi: OK; recent=28; shown=5; undated excluded=0
