@@ -1,0 +1,92 @@
+CYBER DAILY — 2026-12-14 01:10 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+12 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+ArtexPot: Defensive Deception, (Sun, Dec 13th)
+SANS Internet Storm Center | Research / advisory | 2026-12-13T15:02:32+00:00
+ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33618
+
+Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
+BleepingComputer | Research / advisory | 2026-12-13T15:26:13+00:00
+Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
+
+Midea By whitearmor
+RansomLook | Ransomware claim / observation | 2026-12-14T00:15:12+00:00
+Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion. We hold ~2.25M records: Midea's full employee directory (1.1M accounts with real names, phone numbers, emails); customer order PII with consignee names, phones, home addresses; pet-platform user data; IoT device inventories; building-management records with GPS; and 2.9GB of media. We demand $3,000,000 in BTC/XMR. Instructions to follow by email. If you do not receive them, you can find our contact information below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/whitearmor
+
+VROM Automation By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:40+00:00
+Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Domingue Szabo & Associates By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:39+00:00
+Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Mofax By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:38+00:00
+Construction Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+GAO RFID By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:37+00:00
+Software Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Midea (Whitearmor)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T22:31:37+00:00
+Threat Syndicate: Whitearmor Claimed Victim: Midea Date Published: 2026-12-13 22:31:37 Date Discovered: 2026-12-13 23:06:04.478946 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/midea Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Whitearmor.html
+
+Interfaith Community Services (Shard)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T21:09:20+00:00
+Threat Syndicate: Shard Claimed Victim: Interfaith Community Services Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/0dk982sx Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Shard.html
+
+Texas Commission on Environmental Quality (Shard)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T21:09:20+00:00
+Threat Syndicate: Shard Claimed Victim: Texas Commission on Environmental Quality Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/q0iup9hg Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Shard.html
+
+MECA Therapies (incransom)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T19:10:00+00:00
+Threat Syndicate: incransom Claimed Victim: MECA Therapies Date Published: 2026-12-13 19:10:00 Date Discovered: 2026-12-14 01:04:42.804837 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=b307e55f-4133-4fc0-bc01-ab2d34a26d61 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/incransom.html
+
+BTEE SA (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T16:10:27+00:00
+Threat Syndicate: ven0m Claimed Victim: BTEE SA Date Discovered: 2026-12-13 16:10:27.874335 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#btee-sa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/ven0m.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=1; shown=1; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=27; shown=5; undated excluded=0
+CTI.fyi: OK; recent=10; shown=5; undated excluded=0

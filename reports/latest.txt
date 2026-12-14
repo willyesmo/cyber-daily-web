@@ -1,96 +1,84 @@
-CYBER DAILY — 2026-12-13 09:10 UTC
+CYBER DAILY — 2026-12-14 01:10 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-14 entries selected. Feed excerpts, not full-article or AI analysis.
+12 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
-EVE Online data breach exposes players' real-world identities
-BleepingComputer | Research / advisory | 2026-12-12T17:50:56+00:00
-Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
+ArtexPot: Defensive Deception, (Sun, Dec 13th)
+SANS Internet Storm Center | Research / advisory | 2026-12-13T15:02:32+00:00
+ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+https://isc.sans.edu/diary/rss/33618
 
-AI-powered cyberattacks can be disrupted by Tetris, Breakout
-BleepingComputer | Research / advisory | 2026-12-12T15:16:54+00:00
-AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
+Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
+BleepingComputer | Research / advisory | 2026-12-13T15:26:13+00:00
+Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
 
-Mobile Apps Are on the Front Line of Financial Cybercrime
-BleepingComputer | Research / advisory | 2026-12-12T14:10:19+00:00
-AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]
+Midea By whitearmor
+RansomLook | Ransomware claim / observation | 2026-12-14T00:15:12+00:00
+Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion. We hold ~2.25M records: Midea's full employee directory (1.1M accounts with real names, phone numbers, emails); customer order PII with consignee names, phones, home addresses; pet-platform user data; IoT device inventories; building-management records with GPS; and 2.9GB of media. We demand $3,000,000 in BTC/XMR. Instructions to follow by email. If you do not receive them, you can find our contact information below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
+https://www.ransomlook.io//group/whitearmor
 
-AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million
-SecurityWeek | Research / advisory | 2026-12-12T10:06:50+00:00
-The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .
+VROM Automation By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:40+00:00
+Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/
+https://www.ransomlook.io//group/qilin
 
-Waste Cost Solutions By pear
-RansomLook | Ransomware claim / observation | 2026-12-13T08:15:06+00:00
-Providing all inclusive, sustainable disposal solutions to some of the company's country's leading businesses and industries Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Domingue Szabo & Associates By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:39+00:00
+Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/pear
+https://www.ransomlook.io//group/qilin
 
-Southern Medical Corporation, Inc. By pear
-RansomLook | Ransomware claim / observation | 2026-12-13T08:15:05+00:00
-Complete mobile cardiovascular ultrasound Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Mofax By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:38+00:00
+Construction Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/pear
+https://www.ransomlook.io//group/qilin
 
-Physician Billing Solutions, LLC By pear
-RansomLook | Ransomware claim / observation | 2026-12-13T08:15:04+00:00
-Specializes in medical billing services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+GAO RFID By qilin
+RansomLook | Ransomware claim / observation | 2026-12-13T23:19:37+00:00
+Software Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/pear
+https://www.ransomlook.io//group/qilin
 
-Mississippi Department of Transportation By pear
-RansomLook | Ransomware claim / observation | 2026-12-13T08:15:03+00:00
-The Mississippi Department of Transportation is responsible for the planning, construction, and maintenance of the state's transportation infrastructure Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Midea (Whitearmor)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T22:31:37+00:00
+Threat Syndicate: Whitearmor Claimed Victim: Midea Date Published: 2026-12-13 22:31:37 Date Discovered: 2026-12-13 23:06:04.478946 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/midea Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/pear
+https://cti.fyi/groups/Whitearmor.html
 
-Everest Leak: 11 Companies, 5.6+ TB By everest
-RansomLook | Ransomware claim / observation | 2026-12-13T05:14:26+00:00
-1 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/everest
-
-Sun City Hilton Head Community Association (Shard)
-CTI.fyi | Ransomware claim / observation | 2026-12-13T09:09:48+00:00
-Threat Syndicate: Shard Claimed Victim: Sun City Hilton Head Community Association Date Discovered: 2026-12-13 09:09:48.271288 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/62f67bz8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Interfaith Community Services (Shard)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T21:09:20+00:00
+Threat Syndicate: Shard Claimed Victim: Interfaith Community Services Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/0dk982sx Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
 https://cti.fyi/groups/Shard.html
 
-yanfeng.com (Scarlettgroup)
-CTI.fyi | Ransomware claim / observation | 2026-12-13T07:18:00+00:00
-Threat Syndicate: Scarlettgroup Claimed Victim: yanfeng.com Date Published: 2026-12-13 07:18:00 Date Discovered: 2026-12-13 08:08:05.735272 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#1a61d0344dc6b5f340 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Texas Commission on Environmental Quality (Shard)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T21:09:20+00:00
+Threat Syndicate: Shard Claimed Victim: Texas Commission on Environmental Quality Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/q0iup9hg Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Scarlettgroup.html
+https://cti.fyi/groups/Shard.html
 
-sasol.com (Scarlettgroup)
-CTI.fyi | Ransomware claim / observation | 2026-12-13T07:17:59+00:00
-Threat Syndicate: Scarlettgroup Claimed Victim: sasol.com Date Published: 2026-12-13 07:17:59 Date Discovered: 2026-12-13 08:08:05.735272 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#a6449e0a3919ffd5b8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+MECA Therapies (incransom)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T19:10:00+00:00
+Threat Syndicate: incransom Claimed Victim: MECA Therapies Date Published: 2026-12-13 19:10:00 Date Discovered: 2026-12-14 01:04:42.804837 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=b307e55f-4133-4fc0-bc01-ab2d34a26d61 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Scarlettgroup.html
+https://cti.fyi/groups/incransom.html
 
-marchofdimes.org (Scarlettgroup)
-CTI.fyi | Ransomware claim / observation | 2026-12-12T23:07:59+00:00
-Threat Syndicate: Scarlettgroup Claimed Victim: marchofdimes.org Date Published: 2026-12-12 23:07:59 Date Discovered: 2026-12-12 23:08:06.986822 Post URL: http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/breaches#ae5b2c6f49a355097f Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+BTEE SA (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-13T16:10:27+00:00
+Threat Syndicate: ven0m Claimed Victim: BTEE SA Date Discovered: 2026-12-13 16:10:27.874335 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#btee-sa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Scarlettgroup.html
-
-Carvana Co. (Inception)
-CTI.fyi | Ransomware claim / observation | 2026-12-12T23:07:34+00:00
-Threat Syndicate: Inception Claimed Victim: Carvana Co. Date Discovered: 2026-12-12 23:07:34.154621 Post URL: http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion/#carvana-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Inception.html
+https://cti.fyi/groups/ven0m.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=0; shown=0; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
@@ -98,7 +86,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=3; shown=3; undated excluded=0
-SecurityWeek: OK; recent=1; shown=1; undated excluded=0
-RansomLook: OK; recent=36; shown=5; undated excluded=0
-CTI.fyi: OK; recent=28; shown=5; undated excluded=0
+BleepingComputer: OK; recent=1; shown=1; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=27; shown=5; undated excluded=0
+CTI.fyi: OK; recent=10; shown=5; undated excluded=0

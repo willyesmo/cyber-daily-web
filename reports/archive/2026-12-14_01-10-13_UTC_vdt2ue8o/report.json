@@ -1,0 +1,238 @@
+{
+  "generated": "2026-12-14T01:10:13.703762+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "feed_id": "https://isc.sans.edu/diary/rss/33618",
+      "date": "Sun, 13 Dec 2026 15:02:32 GMT",
+      "detail": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-13T15:02:32+00:00"
+    },
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "date": "Sun, 13 Dec 2026 10:26:13 -0500",
+      "detail": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-13T15:26:13+00:00"
+    },
+    {
+      "title": "Midea By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "3707e71f4b7ebff5290aa39db724da2b20bfe59df401a3da2f3215febed87da0",
+      "date": "Mon, 14 Dec 2026 00:15:12 GMT",
+      "detail": "Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion. We hold ~2.25M records: Midea's full employee directory (1.1M accounts with real names, phone numbers, emails); customer order PII with consignee names, phones, home addresses; pet-platform user data; IoT device inventories; building-management records with GPS; and 2.9GB of media. We demand $3,000,000 in BTC/XMR. Instructions to follow by email. If you do not receive them, you can find our contact information below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-14T00:15:12+00:00"
+    },
+    {
+      "title": "VROM Automation By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "51f186eb48af8c4ea06840c6e3172238647c0e8e252e66e06a7ec46d560e8717",
+      "date": "Sun, 13 Dec 2026 23:19:40 GMT",
+      "detail": "Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T23:19:40+00:00"
+    },
+    {
+      "title": "Domingue Szabo & Associates By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "984dd85034ddde0c9f8730a6c52713ed22924554a9bc87d3fae9176426bb7142",
+      "date": "Sun, 13 Dec 2026 23:19:39 GMT",
+      "detail": "Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T23:19:39+00:00"
+    },
+    {
+      "title": "Mofax By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "2846c0d504e772393d885c6b75c6b6d26611f072a886f115e3b08e4d4fd5405c",
+      "date": "Sun, 13 Dec 2026 23:19:38 GMT",
+      "detail": "Construction Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T23:19:38+00:00"
+    },
+    {
+      "title": "GAO RFID By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "64981455c2cd73a312eb84e8aa6847ad97db74ae51b02095bf37c22addd0d179",
+      "date": "Sun, 13 Dec 2026 23:19:37 GMT",
+      "detail": "Software Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-13T23:19:37+00:00"
+    },
+    {
+      "title": "Midea (Whitearmor)",
+      "url": "https://cti.fyi/groups/Whitearmor.html",
+      "feed_id": "0bb29838254a3ef8f37986a789d7bdc0",
+      "date": "Sun, 13 Dec 2026 22:31:37 +0000",
+      "detail": "Threat Syndicate: Whitearmor Claimed Victim: Midea Date Published: 2026-12-13 22:31:37 Date Discovered: 2026-12-13 23:06:04.478946 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/midea Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T22:31:37+00:00"
+    },
+    {
+      "title": "Interfaith Community Services (Shard)",
+      "url": "https://cti.fyi/groups/Shard.html",
+      "feed_id": "0b30da17b70c1e1f99dbb99ae4d068d2",
+      "date": "Sun, 13 Dec 2026 21:09:20 +0000",
+      "detail": "Threat Syndicate: Shard Claimed Victim: Interfaith Community Services Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/0dk982sx Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T21:09:20+00:00"
+    },
+    {
+      "title": "Texas Commission on Environmental Quality (Shard)",
+      "url": "https://cti.fyi/groups/Shard.html",
+      "feed_id": "480e92688a49a5acbed22fc5e3682fa9",
+      "date": "Sun, 13 Dec 2026 21:09:20 +0000",
+      "detail": "Threat Syndicate: Shard Claimed Victim: Texas Commission on Environmental Quality Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/q0iup9hg Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T21:09:20+00:00"
+    },
+    {
+      "title": "MECA Therapies (incransom)",
+      "url": "https://cti.fyi/groups/incransom.html",
+      "feed_id": "f96d34c638c600c89d73a32ef48f692b",
+      "date": "Sun, 13 Dec 2026 19:10:00 +0000",
+      "detail": "Threat Syndicate: incransom Claimed Victim: MECA Therapies Date Published: 2026-12-13 19:10:00 Date Discovered: 2026-12-14 01:04:42.804837 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=b307e55f-4133-4fc0-bc01-ab2d34a26d61 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T19:10:00+00:00"
+    },
+    {
+      "title": "BTEE SA (ven0m)",
+      "url": "https://cti.fyi/groups/ven0m.html",
+      "feed_id": "75acfae6070eca01bf414c8c308470f5",
+      "date": "Sun, 13 Dec 2026 16:10:27 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: BTEE SA Date Discovered: 2026-12-13 16:10:27.874335 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#btee-sa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-13T16:10:27+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 27,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 10,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
