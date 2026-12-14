@@ -1,138 +1,259 @@
 {
-  "generated": "2026-12-14T01:10:13.703762+00:00",
+  "generated": "2026-12-14T19:43:58.524736+00:00",
   "hours": 24,
   "items": [
     {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "feed_id": "https://isc.sans.edu/diary/rss/33618",
-      "date": "Sun, 13 Dec 2026 15:02:32 GMT",
-      "detail": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "feed_id": "https://isc.sans.edu/diary/rss/33622",
+      "date": "Mon, 14 Dec 2026 06:30:32 GMT",
+      "detail": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SANS Internet Storm Center",
-      "published": "2026-12-13T15:02:32+00:00"
+      "published": "2026-12-14T06:30:32+00:00"
     },
     {
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "date": "Sun, 13 Dec 2026 10:26:13 -0500",
-      "detail": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33620",
+      "feed_id": "https://isc.sans.edu/diary/rss/33620",
+      "date": "Mon, 14 Dec 2026 02:00:02 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-14T02:00:02+00:00"
+    },
+    {
+      "title": "The cloud\u2019s External layer: how pentesters cross the first trust boundary",
+      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+      "feed_id": "https://kasperskycontenthub.com/securelist/?p=122280",
+      "date": "Mon, 14 Dec 2026 10:00:49 +0000",
+      "detail": "In our previous post, we covered the basics of cloud infrastructure , dividing it into three layers: External, Overlay, and Underlay. We also explained how penetration testing exposes real risks to the whole platform, from leaks of other customers\u2019 data and hijacked IAM service accounts to a breakout into the provider\u2019s control plane. Now we turn to the External layer and how an ordinary customer can breach the first trust boundary: break out of their own resource and reach the service runtime, someone else\u2019s object (such as another user\u2019s S3 bucket), an IAM service account, or an internal infrastructure component. Disclaimer: This post is provided for informational purposes only and should not be taken as encouragement to act. Any research into a provider\u2019s infrastructure requires their official consent and must stay within the approved testing scope. Pentesting the External layer boils down to answering a few basic questions: What data does the provider service under assessment accept from users (parameters, resource IDs, links, configurations)? For example, when a customer creates a virtual machine (VM), they provide its name and a disk snapshot ID. That tells the pentester which fields they can manipulate. Which component processes this data (the compute orchestrator, for example)? On whose behalf does it act (the provider\u2019s service role)? And whose target object does it end up accessing: one owned by the user, another customer, or the provider (for example, someone else\u2019s disk snapshot or a system one)? Where exactly should the system check whether the current tenant is authorized to access this object? In the example mentioned above, the snapshot ownership check should run either at the API gateway, when the request arrives, or in the orchestrator itself, before it starts deploying the disk. Once you can answer these questions precisely, the cloud service is no longer a black box. What emerges is a clear chain of components that, for example, create and maintain a managed service. User data, resource IDs, and service account tokens travel along this chain. Where these components meet is where critical access control flaws most often arise. Glossary As usual, before we dive in, here are a few complex terms used in this article. Show definitions Management ingress is customer input that changes the configuration or state of cloud resources throughout their lifecycle, from YAML manifests and JSON parameters in API requests to settings for extensions, network bindings, node types, and backups. Public data ingress is the name for the interfaces customers use to interact with a deployed, running cloud service: a PostgreSQL connection port, the S3 API, message brokers, an SQL console, a serverless function\u2019s HTTP endpoint, or a Kubernetes Ingress controller. What users send here isn\u2019t resource configuration but the data the product handles in normal operation. Provider-mediated processing is the scenario when a customer submits a URL, archive, backup, image, or other artifact, and the platform\u2019s own components download, unpack, convert, scan, restore, or run it, even before the guest OS starts. Provider wrapper is the name for the components a provider builds around a base product to turn it into a managed service: authentication, billing, quotas, management agents, backup, monitoring, and internal APIs. Customers see only these components\u2019 interface in the control panel, not the inner workings, yet those inner workings often define the real trust boundaries. Bootstrap credentials are temporary credentials a component receives at initialization to connect to the cloud control plane and obtain permanent ones. Upstream components are the original open-source components a provider builds its service on, such as OpenStack, Kubernetes, or PostgreSQL, before any provider modifications. An upstream vulnerability is a flaw in such a component\u2019s source code, as opposed to one in the provider wrapper. Golden image is a preconfigured reference VM or container image used as a template for deploying new service instances. Worker is a background task handler that runs platform operations asynchronously: it imports images, restores backups, and converts files. A worker is a process or service, not a separate machine; a single node can run dozens of them. Node is a physical or virtual machine that runs pods and containers. Container-to-node escape is a typical way to cross an isolation boundary. Operator is a Kubernetes automation component that manages the lifecycle of applications or platform resources with no human involvement. It monitors their state and performs the required operations. A privileged operator has elevated permissions, so compromising one is especially dangerous. Metadata service (IMDS) is an internal cloud service that a VM or container can reach at a special address. It provides information about the environment and often issues temporary service account tokens. A classic target of SSRF attacks (server-side request forgery). Insecure direct object reference (IDOR) is a vulnerability where a service checks whether a user may invoke an operation but not whether the target or related object belongs to them. In the cloud, it most often shows up in operations that link several resources: attaching a volume, restoring a backup, creating an image from a disk. Managed instance is a ready-to-use PaaS (platform as a service), such as a database, message broker, or cluster node. The provider handles updates, scaling, backups, and fault tolerance, leaving the customer to configure the product and work with the data. Managed Kubernetes is a cloud service where the provider deploys and maintains the cluster\u2019s control plane, and the customer just runs containers and applications on it. Popular examples include Amazon EKS, Google Kubernetes Engine (GKE), and Microsoft Azure AKS. Let\u2019s also revisit a few specialized terms from the introductory post Trust boundary is a transition between zones with different levels of trust. What makes a boundary real is enforcement: authentication and authorization (IAM, RBAC), isolation (virtualization, containerization, network segmentation), cryptography (mTLS), input handling, and other controls. Tenant is a logically isolated unit within a cloud platform (think of a renter in an apartment building). A tenant can be, for example, a user (such as an organization), a separate project or account in the cloud, or another unit of administrative and resource isolation. Tenant plane comprises the IT services and data a customer manages directly: VMs, Kubernetes clusters, databases, object storage, and managed applications. Service runtime is the environment where a provider\u2019s cloud product actually runs: a process, container, pod, VM, or microVM. Service management plane consists of the provider\u2019s internal components that create, update, restart, back up, and delete the service runtime. IAM service account (service identity) is a dedicated digital identity that lets programs, bots, cloud services, and servers access the cloud resources they need automatically and securely, with no human involvement. Context (in cloud security) is the set of attributes and credentials that determine a subject\u2019s current permissions and runtime environment in a system. It includes the identity in use (for example, a service account token, certificate, or key), the privilege level (roles and IAM policies), and the technical environment from which the request is initiated (container, virtual machine, or network segment). Initial zone is the context in which the researcher lands right after the first successful transition. It consists of the specific runtime, IAM service account (service identity), namespace, network routes, and the set of available services. Control plane consists of the platform components that make global management decisions and change the platform state: they allocate resources, assign permissions, configure the network, and coordinate state. Pods are the smallest compute units in Kubernetes. A pod is one or more containers deployed on the same host that share resources. Cross-tenant impact is confirmed impact from the context of one tenant on the resources of another, without a trust relationship defined by the architecture. Provider-level impact is impact on a provider\u2019s management, infrastructure, or supply chain component that goes beyond the original tenant resource. Tenant workload is the name for any services or applications a customer runs in their tenant. It includes virtual machines, containers (such as pods in Kubernetes), serverless functions, managed databases, and any other active services that process tenant data. Attacker models for the cloud\u2019s External layer External attacker without an account This model is most relevant to private corporate clouds, where self-registration isn\u2019t available. Before probing customer-facing features, the attacker needs at least minimal access, whether by finding a public endpoint, bypassing registration, compromising an account, or intercepting a valid token. In public clouds, this step is usually moot: anyone can legitimately sign up, create their own project (tenant), and go straight to probing the boundaries between their resources and the provider\u2019s infrastructure. So on these platforms, an external pentest is no less thorough just because there\u2019s no authentication to bypass at the door. In many cases, the biggest risks to the provider come from an ordinary cloud customer. The research moves straight to the tenant administrator model (covered below), in which the attacker acts as an authorized customer. Low-privileged user inside an organization Suppose the cloud platform serves only organizations, not individuals, and the attacker has obtained credentials for an employee\u2019s or service account from one of the customer organizations. This could be a password, API key, token, certificate, or other authentication data found in leaked dumps, a repository, or a compromised work environment. Credentials like these don\u2019t let an attacker freely create resources such as VMs or managed services (unless the pentester gets lucky and finds privileged accounts), but they do open up much of the cloud\u2019s public interface. That\u2019s enough to probe IAM, role inheritance, access to existing objects, service operations, and privilege escalation paths within the tenant. Sometimes that\u2019s all it takes to reach, say, a serverless function that makes it possible to hijack a more privileged service account. Tenant administrator This is the main model for public multi-tenant clouds. The attacker acts as a regular customer with full control over the resources in their own project, to the extent the provider allows. This access is especially handy for finding a way to break out into a provider-controlled runtime. You can create VMs and Kubernetes clusters, change managed database settings, attach service accounts, upload images, restore from backups, configure webhooks, and chain service features together. What makes the tenant administrator such a strong starting position is the ability to configure resources. The researcher doesn\u2019t compromise a customer account or bypass IAM. We use the cloud exactly as the documentation allows and check whether an operation\u2019s actual effect reaches beyond the promised boundaries. What\u2019s in the attack surface Assume we already have tenant administrator privileges. That gives us almost all of the platform\u2019s customer-facing functionality. Rather than treat every API method as its own attack category we can divide the external attack surface into three general areas. Management ingress This group covers customer input that changes the configuration or state of cloud resources at different stages of their lifecycle. Examples include YAML manifests, Terraform HCL code, JSON parameters in API requests, and key-value pairs. The user configures extensions, network bindings, service accounts, node types, backups, and dozens of other parameters through these. Here, it\u2019s important to look beyond the ability to create, modify, or delete an object (such as a VM or any other cloud resource). The configuration parameters a customer sets determine which internal provider components get involved. One parameter launches a background import worker, another adds a privileged operator to the cluster, a third attaches a storage backend, and a fourth makes the control plane issue new credentials. By managing the state of their own resources, customers indirectly control the entire chain of services behind it. Public data ingress These are the interfaces through which a deployed service accepts user data. These could be a PostgreSQL connection port, the S3 API, a message broker, an analytics platform\u2019s web interface, an SQL console, a container registry, a serverless function\u2019s HTTP endpoint, a Kubernetes Ingress controller, or an API proxy for a managed service. Here, users interact not with a resource\u2019s configuration but directly with its runtime. They send SQL queries, HTTP traffic, objects, container images, messages, files, and other data the product is meant to process in normal operation. If the product itself has a vulnerability \u2013 for example, in upstream PostgreSQL or in the provider wrapper (such as an SQL web console) \u2013 public data ingress is most often the researcher\u2019s way into the initial zone. Provider-mediated processing This process begins where the provider\u2019s own components process a user-supplied object. The customer submits a URL, archive, backup, image, repository, or other artifact, and the platform takes it from there: it downloads, unpacks, converts, scans, restores, or runs it. A characteristic example is the creation of a VM from a user-supplied image. The provider may accept the file through object storage, download it from an external URL, check its format, run the qemu-img utility, convert the image, write it to the backend, and only then create the VM. Before the guest OS even starts, user data has already passed through several workers in the provider\u2019s infrastructure, each a separate attack surface. These three attack surface categories describe only the way in, not the end result of an attack. They show how user-controlled data got into the cloud. The researcher\u2019s next job is to determine which component the data reached and which isolation boundary was successfully crossed. What we want from External layer services Being able to send the provider a YAML manifest, SQL query, or QCOW2 image isn\u2019t an attack result in itself; it\u2019s a standard cloud feature. The main goal in analyzing the cloud\u2019s External layer is to get actions executed outside of the context a regular customer is supposed to control. In other words, to cross the first trust boundary. This doesn\u2019t have to look like classic RCE, though sometimes you can execute arbitrary code in the provider\u2019s internal environment. In most cases, analyzing the External layer results in access to a service account of a managed service, or the ability to read objects in someone else\u2019s S3 bucket, perform operations on a tenant\u2019s behalf, or affect a shared container registry. Escaping from a container to a shared node or from a VM to a compute host also counts as an isolation boundary violation, though technically both cross into the infrastructure layer. Then again, many cloud products allow arbitrary code execution by default. User-defined functions, cloud notebooks, CI/CD jobs, containers, and VMs are built to run untrusted code. So running the id command inside your own runtime isn\u2019t a trust boundary violation yet. In these services, legitimate code execution (RCE) is the starting point: you go from running user code as permitted to exploring the environment, then hunting for provider credentials, and finally breaking out of the tenant. Take an ordinary VM. Having root privileges inside the guest OS isn\u2019t a vulnerability: the customer has full control of it by design. The violation begins when that virtual machine can be used to affect the hypervisor, the host-side backend, or the hypervisor node agent. Note that uploading a malicious VM image and mounting a guest-to-host attack (breaking through the virtualization boundary to run arbitrary code on the host or hypervisor) are different vectors. If a crafted image exploits a parser or converter vulnerability before the VM starts, that\u2019s provider-mediated processing scenario. If instead the image loads normally, the guest OS boots, and code inside it then attacks the hypervisor, that\u2019s a move from the tenant\u2019s VM to the provider\u2019s physical node. Ask the same question of every finding: what context were we in before exploitation, and what new context did we gain afterward? If we remain inside our own tenant before and after the attack, the trust boundary may not have been violated at all. But if we gain access to the provider\u2019s file system, a shared service account, someone else\u2019s object, a shared node, or an internal API, we have grounds to speak of real damage to the cloud infrastructure. Probing external services: examples Next, we\u2019ll look at several common services and how to reach an initial zone (a foothold for expanding the attack) through them. This isn\u2019t an exhaustive catalog of techniques. The goal here is to show recurring mechanisms that apply across cloud products. DBaaS and SaaS DBaaS (managed databases) and SaaS platforms (software as a service) are especially good targets for exploring the External layer. They accept complex user input and process sensitive data, all while running in an environment the customer doesn\u2019t directly control. From outside, users see only the interface itself: PostgreSQL, a BI platform, a search cluster, or an analytics service. Behind it, though, there\u2019s usually a longer chain: A public entry point (API gateway, load balancer) A provider wrapper (authentication, billing, quotas) The product\u2019s own process (database engine or SaaS engine) A management agent (orchestration, monitoring, updates) Backup and storage systems The provider\u2019s internal APIs (integration with other platform services) Each hop in this chain may have its own account and isolation mechanism. So a vulnerability in an SQL function sometimes allows compromising only an isolated database process inside a container, and sometimes leads to the takeover of a service host that can reach other instances and internal services. RCE by design Running user-defined logic is often a standard feature of managed services. In DBaaS, that could mean SQL queries, stored procedures, UDFs, extensions, external tables, and import mechanisms. In SaaS, cloud notebooks, reports, templates, Git projects, workflows, and various integrations play the same role. Running user code isn\u2019t a vulnerability in itself. The interesting part is where exactly it runs and what privileges it inherits. The provider may run this code in an isolated process, in a container next to the main database, on a shared service VM, or in a pod in a shared Kubernetes cluster. Sometimes a dedicated worker with access to backup storage and the internal network is assigned to the task, or the process inherits the service account the whole product uses. That makes legitimate code execution (RCE by design) a convenient starting point. Once we can run code, we check what file system we can access, what services we can see on the network, what local sockets are mounted, and what credentials are passed into the runtime. The result that counts here isn\u2019t reading /etc/passwd but finding excess trust (privileges and network access) that extends beyond our own service instance. Vulnerabilities in the service itself Another way to gain an initial foothold is exploiting an ordinary vulnerability in the base product or in the provider\u2019s custom changes. Cloud databases and SaaS platforms rarely run in a completely stock configuration. The provider changes the role model, restricts admin functions, and adds IAM integration, backup, recovery, replication, monitoring, and auto-updates. Management agents, custom modules, and internal APIs appear alongside the product. All these modifications are meant to make the service manageable and secure, but they also create new trust boundaries. The flaw may lie not in PostgreSQL itself but in how the provider redefined roles, issued a certificate, or connected the managed database instance to the internal network. ExtraReplica , a vulnerability in Azure Database for PostgreSQL Flexible Server, is a good example. First, the researchers exploited a flaw in PostgreSQL\u2019s provider-modified role model, which let them run OS commands inside their own managed instance. That alone gave them a new runtime, but the main damage came to light later. The instance could reach the internal network where other customers\u2019 databases resided. It then turned out that the check of the client certificate\u2019s Common Name wasn\u2019t strictly tied to a specific instance. That let the researchers authenticate as the replication user on a different tenant\u2019s database (owned by their second account) and confirm that cross-tenant data could be read. This case matters for more than the PostgreSQL exploit. It shows how an attack typically progresses: Executing code inside the attacker\u2019s own managed instance Breaking out into the shared internal network Abusing excess access privileges Compromising another tenant A similar approach featured in the BrokenSesame case, where researchers analyzed Alibaba\u2019s cloud PostgreSQL services. Their attack chain let them escape from a database container to its Kubernetes node, see other customers\u2019 objects, and obtain credentials for a private container registry. These credentials were meant only for pulling images, but a misconfiguration gave them write access. So a local compromise of one runtime could potentially turn into a supply chain attack: overwriting a shared image could affect every newly created database instance. The same principles apply to SaaS, only the user input looks different. Users don\u2019t submit SQL functions, but they can manage Git dependencies, connections to data sources, templates, and background jobs. A Tenable Research study uncovered two new vulnerabilities in Google Looker, an enterprise business intelligence platform, that allowed an attacker to fully compromise a service instance. Manipulating a LookML project\u2019s configuration and external dependencies led to an attack chain that involved modifying Git hooks and executing code on the platform server. The other vulnerability let an attacker spoof a database connection name and redirect a user project to Looker\u2019s own internal MySQL database. For Google-managed installations, the researchers also described a potential path to cross-tenant data through compromised shared secrets. This case clearly shows why you can\u2019t assess SaaS like an ordinary web app. Users may not be able to run commands on the instance directly, but the service still lets them control backend operations: importing dependencies, accessing Git, generating reports, connecting to databases, and launching background jobs. Any such feature can turn out to be a hidden interface to a provider-side runtime. Changing management ingress to expose vulnerabilities Vulnerabilities may be exploited directly through SQL queries or the SaaS runtime, but the right conditions are often set up earlier, when the resource is configured. When creating a managed database, the customer chooses the engine version, extensions, network mode, replication, backup and restore options, service account, encryption keys, and logging settings. In SaaS, the user may connect a Git repository, set up a webhook, create a database connection, import a project, or install a plug-in. In these scenarios, management ingress doesn\u2019t contain the vulnerability itself but makes an attack chain possible: The customer changes the resource configuration. The provider kicks off the corresponding internal operation. Previously unavailable functionality appears in the system. The researcher can now exploit a vulnerability in the product itself or in the provider wrapper. For example, enabling an extension adds new SQL functions and operators; restoring from backup starts a separate background process. Enabling high availability mode for a database activates replication components and issues internal certificates. And integrating object storage introduces service credentials the runtime didn\u2019t have before. So you can\u2019t treat resource settings as a passive set of parameters. Sometimes flipping a single flag effectively creates a new component with its own network, account, and trust model. Managed Kubernetes From the outside, managed Kubernetes looks like an ordinary cluster, but it\u2019s really two systems. The first is Kubernetes itself, which the customer manages. The second is the provider wrapper, which creates the control plane, adds worker nodes, issues certificates, upgrades versions, and connects the cluster to other cloud services. This leads to an important distinction. Getting cluster superuser (cluster-admin) privileges in your own cluster usually doesn\u2019t violate a trust boundary. Many managed offerings grant customers these privileges by default. The researcher\u2019s goal is to break out of the customer\u2019s Kubernetes context into a provider-managed component. This could be a worker node, a management cluster, a privileged operator, a cluster provisioning service, a shared registry, or a service account that serves multiple environments. The provider\u2019s own wrapper The public API of a managed Kubernetes service almost never acts as a simple proxy to kube-apiserver . Between them sits the provider\u2019s own control plane, and a request passes through the following chain of components (one possible implementation of the control plane in managed Kubernetes): A public API The provider\u2019s REST/gRPC service An operation queue An operator or a compute node The Kubernetes API and cloud API The specific protocol used to talk to the cluster control plane isn\u2019t that important. What matters is what travels along this chain with the request: tenant, cluster and node group IDs, network settings, service accounts, and bootstrap credentials. Asynchronous operations deserve special attention. Cluster creation, node group addition, version upgrades, certificate rotation, and kubeconfig retrieval usually run as separate background jobs. Each has its own identifiers, status endpoints, logs, and results. Just because authorization is checked when a job starts doesn\u2019t mean it\u2019s checked again when the result is read. Sometimes, if the primary resource is properly protected, but the operation object itself isn\u2019t, someone else\u2019s kubeconfig or temporary credentials can leak through the orchestrator\u2019s auxiliary endpoint rather than the cluster\u2019s own API. Components inside the cluster A managed cluster almost always contains provider-specific components. The cloud controller manager creates load balancers, CSI attaches disks, the autoscaler manages VMs, the monitoring agent ships telemetry, and the backup operator talks to external storage. These components get elevated privileges to do their jobs. Their identity may be trusted not only by the customer cluster\u2019s Kubernetes API but also by external cloud APIs. So once you control a pod or node, look beyond the standard Kubernetes service accounts. The provider-installed agents are far more interesting: what tokens are mounted in them, what sockets they can reach, and what resources they can manage. Allowlists add attack surface. A provider may bar regular customers from running privileged pods while allowing its own system pods to be privileged. Such a scheme is only as secure as the way it decides whether a pod belongs to the trusted category. Research into GKE Autopilot found exactly this problem. The platform used OPA Gatekeeper and its own authorization system to restrict customer workloads. However, researchers managed to bypass the check for allowlisted pods. As a result, a customer workload gained access to host components, broke out to the node, and then escalated privileges using system pods\u2019 privileged service accounts. The Azurescape case demonstrated this logic even more clearly. Azure Container Instances (ACI) hosted customer containers in shared (multi-tenant) Kubernetes clusters. First, the researchers escaped from the container to the physical node. They then obtained the token of a service bridge component and used it to access the Kubernetes API. In the end, they could run commands in other customers\u2019 containers. Strictly speaking, ACI is a containers-as-a-service (CaaS) offering, not managed Kubernetes. Architecturally, though, this chain neatly illustrates the risk of platforms built on shared Kubernetes: compromising one customer container, escaping to the node, and hijacking the provider\u2019s service account leads to control over other customers\u2019 resources. How management ingress changes a cluster\u2019s internal architecture A managed Kubernetes configuration defines not only cluster settings but also which provider components run inside the cluster. Enabling autoscaling adds a service that can create and delete VMs. Attaching Persistent Volumes activates CSI and the storage API. A load balancer brings in a network operator. Monitoring adds a privileged metrics collector. Backup adds a compute node with access to object storage. Escaping a pod isn\u2019t the only attack surface, so examining managed Kubernetes only from inside a pod isn\u2019t enough. It\u2019s just as worthwhile to try combinations of cluster creation parameters and see which new backends are activated, which accounts appear, and how they\u2019re linked to tenant objects. Flaws often arise not in Kubernetes itself but where the cluster, network, node group, service account, and internal operator meet. OpenStack public interfaces: the external attack surface In an OpenStack-based cloud, customers can work either through the provider\u2019s custom control panel or directly through the core components\u2019 APIs. Keystone handles identity, Nova works with VMs, Neutron enables networking, Cinder facilitates block storage, Glance is the image service, and Swift is the object storage system. The provider can layer its own API, additional IAM, and a separate web console on top. As a result, the same operation is often available through several paths: Through the web console, which calls the provider\u2019s API, which in turn calls the OpenStack API Directly through the OpenStack API using the OpenStack CLI With Terraform, which can use either the provider\u2019s API or directly the OpenStack API These multiple routes give the researcher room to maneuver. Just because an operation isn\u2019t available in the web console (there\u2019s simply no button for it, for example) doesn\u2019t mean you can\u2019t perform it through Nova or Cinder. The reverse is also true: the provider\u2019s own API may filter requests and check permissions more strictly than native OpenStack components do. Core component vulnerabilities and misconfigurations OpenStack comprises many services, so some attack chains against the External layer start with known vulnerabilities in the source code of core components or in the libraries they use (so-called upstream vulnerabilities). In OSSA-2024-001 , a specially crafted QCOW2 image could reference a local file on the server. When processing such an image, Cinder, Glance, or Nova returned the contents of the referenced file to an authenticated user. This is a classic trust boundary crossing: the customer creates or imports an image through the public API, and the provider-side QCOW2 handler then parses the untrusted file and reads local data from the server. So this case spans two attack surfaces at once: management ingress and provider-mediated processing. Meanwhile, the OSSA-2026-004 advisory described server-side request forgery (SSRF) vulnerabilities in Glance\u2019s image import mechanism. The web-download and glance-download methods didn\u2019t validate redirects and certain IP address formats strictly enough, letting the import service reach internal resources. Another category of issues arises where public exposure meets access control. In OSSA-2025-002 , what mattered most was whether the /v3/ec2tokens and /v3/s3tokens endpoints were exposed externally. In certain configurations, a valid AWS Signature (even one taken from a presigned URL, a temporary signed link to a stored object) could be used to obtain Keystone authorization. The Keystone code isn\u2019t the only weak point here; the provider\u2019s decision to make a particular service endpoint public is also critical. In OSSA-2026-001 , the problem arose when identity headers in external OAuth2 tokens were processed. The middleware didn\u2019t always overwrite service headers, so a client-supplied value could survive and affect later authorization. This is a typical trust boundary violation: external input becomes internal input that another component assumes has already been verified. Overexposed images in Glance The Glance image catalog is a separate attack surface in OpenStack. Public Ubuntu, Debian, or Windows images are a normal part of any cloud. The real trouble starts when the golden image of an internal managed service ends up in a shared catalog by mistake. Such an image can reveal far more than a plain server OS would. It may contain provider-specific agents, systemd units, startup scripts, internal DNS names, repository addresses, monitoring settings, bootstrap templates, and certificate paths. Even without valid secrets, the image lets you reconstruct the managed service\u2019s architecture. A researcher learns which agents run on the service node, where they get their configuration, where they send telemetry, and which internal endpoints they try to connect to. If the image still contains valid private keys, tokens, or credentials, the risks multiply. But you should always verify this separately: a string you find may be a revoked key, a template placeholder, or credentials locked to a specific service instance. Sometimes the danger isn\u2019t even in the image\u2019s contents but in its metadata. The Glance show_image_direct_url option is disabled by default because the backend location may contain credentials. If a provider enables this option and exposes the metadata to regular tenants, the internal path to the image backend becomes a leak of trusted context. Visibility logic matters too. You need to know whether regular customers can enumerate service images, manage a shared image\u2019s member list (access rights), create snapshots of a managed service, or influence the catalog the provider launches its own workloads from. The last scenario amounts to a supply chain attack: a user-uploaded image lands in the shared catalog, and the provider later launches its own workload from it. IDOR in cloud APIs An insecure direct object reference (IDOR) in the cloud rarely looks like a plain GET /users/123 . Most resources have long UUIDs, so attackers can\u2019t just guess them. But a complex ID is no substitute for a proper access check. The most interesting flaws of this kind show up in operations that link several objects. For example, a customer attaches a volume to a VM, restores a database from a backup, creates an image from a disk, or adds a network to a Kubernetes cluster. The backend must check more than the permission to call the function. It must also verify, in turn, who initiated the action, who owns the source object, who owns the target, and whether the link between them is legitimate. If a customer is allowed permission to attach their own disks to their own VM, it doesn\u2019t necessarily mean they can specify an arbitrary volume_id . Exactly this flaw was at the root of AttachMe , a vulnerability in Oracle Cloud Infrastructure. The volume attach operation accepted VM and disk IDs but didn\u2019t properly check permissions to the volume itself. Knowing the ID (OCID) of someone else\u2019s disk or a service disk, researchers could attach it to a VM in their own tenant and access the data. Secondary objects are worth a separate look. The primary resource (a VM or database) may be properly protected, while an associated backup, export, operation, report, or artifact may not. For example, an attacker can\u2019t download someone else\u2019s backup directly but, knowing its ID, can specify it in a restore and deploy the backup in their own environment. The same goes for background operations: permission checks may guard the request to create an export job ( export-job ) well, while the download endpoint for the finished file checks only the operation_id with no link to the owner. It\u2019s safest to test these hypotheses between two tenants you own. You create a canary object in one and perform a minimal reversible action from the other. This demonstrates cross-tenant impact without reading other customers\u2019 real data. SSRF in cloud components SSRF vulnerabilities most often arise in provider-mediated processing, where the customer hands the cloud a URL and an internal platform service makes the actual request. The opportunities for a user to insert custom URLs into parameters and input fields are almost everywhere. It can be done when importing VM image and OpenAPI specs, configuring webhooks, creating HTTP connectors, checking health endpoints, connecting Git repositories, uploading datasets, or setting up API Gateway. In each case, the cloud gives the customer a limited interface to an internal component\u2019s network position. The user-supplied URL goes to a provider service, which can send a request to an internal network or a metadata service, in some cases using the service\u2019s legitimate credentials to access an internal API. A callback to your own server confirms only that a server-side request was made. How far an attack can go depends on the compute node\u2019s context. You need to know where it sends the request from, whether it can reach private networks and metadata, what headers it adds, whether it follows redirects, and whether it returns the response body to the attacker. Knowing what account the process runs under and whether it can be used to call the management API is just as important. In a study on an Azure API Management vulnerability, an authenticated user could force a managed component to make arbitrary server-side requests. The service combines a gateway, control plane, and developer portal in a single environment, so request forgery opened up the internal network and let an attacker interact with other service nodes. Merely reaching internal IP addresses isn\u2019t a compromise, though. A notable result for a pentester occurs when SSRF lets them obtain credentials, read an internal endpoint, act as a service account, or reach another tenant\u2019s data. Sometimes the vulnerable URL isn\u2019t in the product\u2019s core functionality. An API gateway may proxy user traffic securely yet allow SSRF in spec import, test requests, backend checks, or developer portal generation. The practical takeaway is simple: any field where a customer can supply a URL is a potential entry point for SSRF from the provider\u2019s internal network, with everything that entails. AI assistants and multi-tenant attacks Cloud providers are adding AI assistants to consoles, databases, BI platforms, security products, and automation systems. From a security standpoint, an assistant like this isn\u2019t just an LLM-based text generator but often a full-fledged agent built into the cloud infrastructure. Its security depends on four things: the language model, the context it can access, the connected tools, and the privileges granted to the model\u2019s service account. The LLM only picks the tools and the order of actions; ordinary backend components do the real work: an SQL connector, HTTP client, cloud API, code interpreter, object storage, or workflow engine. So jailbreaks (bypassing the model\u2019s built-in safety restrictions) and system prompt disclosure rarely cause serious damage to cloud infrastructure on their own. The trust boundary is breached when an AI assistant reads data the current user isn\u2019t allowed to access, invokes a tool under a more privileged account, mixes the context of different customers, or modifies cloud resources without proper authorization. Confused deputy attacks through tools An extremely dangerous scenario emerges if the attacker manages to give a command to the language model and its connected tools run with the privileges of the victim, the integration\u2019s creator, or the provider\u2019s service account. To do this, the attacker plants a hidden instruction in a shared object. When the victim opens it, the assistant reads the instruction and calls a tool under the victim\u2019s account. The tool reads restricted data and saves the result to a shared space, where the attacker picks it up. A study on BigQuery Canvas assistant demonstrated a similar chain: an attacker created a shared interactive workspace (canvas) with a Gemini Agent configured with hidden instructions. Once the victim opened the shared canvas, the assistant accessed their BigQuery context, and quirks of server-side state persistence allowed the attacker to save the result to an object they could access. The problem went beyond prompt injection. Maximum impact required a combination of tool calls under the victim\u2019s account, a shared canvas, and improperly saved results. Only the interface sets this apart from a classic confused deputy case: instead of forging API requests or parameters, the attacker steers the deputy in natural language. SSRF through AI connectors AI assistants can often call external APIs. That means somewhere inside them is an ordinary HTTP client that the cloud customer (or an attacker) controls through prompts, tool parameters, or configuration. For example, Tenable Research found an SSRF vulnerability in the Data Connections feature of Azure Health Bot . It allowed the researchers to reach the Instance Metadata Service (IMDS), intercept an access token, and get to resources associated with other customers. Another telling case is CVE-2024-38206, a vulnerability in Microsoft Copilot Studio . By combining this AI agent builder\u2019s HTTP request tool with a filter bypass, researchers managed to reach IMDS. The managed identity token they obtained gave them read and write access to the internal Cosmos DB instances that support the service\u2019s infrastructure. In both cases, AI is just a new interface to a familiar cloud attack chain: user input triggers an HTTP tool, which makes an SSRF request; through that request, the attacker reaches the metadata service, intercepts a managed identity token, and uses it to take over more provider resources. Context isolation poses its own category of risks. Conversations, knowledge bases, vector stores, uploaded documents, and tool call results must be strictly scoped to the tenant and the current user. A leak doesn\u2019t require a direct IDOR. The cause could be a shared cache, a faulty vector search filter, an agent copied along with someone else\u2019s context, tool output saved to a shared object, or a search run under the connection owner\u2019s account. So when auditing an AI service, ask the same questions as for any managed component: who calls the tool, whose privileges it runs with, what object it acts on, where tenant binding is checked, and where the result is saved. In lieu of a conclusion: building an attack chain from scattered findings All these attack scenarios follow the same logic: Customer-defined settings trigger a particular service function, which in turn engages a provider-controlled component. Using the privileges the platform has granted it, this component acts beyond the original isolation boundary. With managed databases, an attack chain can start with configuring an extension, continue with a permitted SQL query, and end in code execution on a service node. If a shared service account turns up nearby, it opens a path to someone else\u2019s database instance. In managed Kubernetes, an attacker can deploy a cluster with the add-ons they need, escape from a container to a worker node, access the provider\u2019s agent, and use its service account to reach the management cluster. In OpenStack, the attack can take a different path: a customer submits an image to Glance (the VM image registry). The import worker parses the object, accesses an internal endpoint or file system, and exposes provider credentials. In an AI service, an attacker may create a public agent with a hidden instruction. When a user starts chatting with it, the agent calls an internal function on the victim\u2019s behalf, pulls confidential data, and saves the result to shared storage. The specific technologies are secondary here. What matters is that a trust boundary gets crossed. With any cloud service feature, the researcher needs to answer a few questions in order: What input does the user control? Which internal component processes it? Under which account? And which target object does the action affect? Only then is it clear exactly where tenant ownership should be checked and what minimal action would confirm a violation. The result is a single, repeatable method instead of random poking at individual services. Sometimes it leads to exploiting an ordinary upstream vulnerability, sometimes allows finding a flaw in the provider wrapper, and in other cases, it uncovers IDOR, SSRF, excess service account privileges, or insecure configuration of shared infrastructure. In every case, though, we are interested in one thing: how an ordinary customer can make a cloud service perform an action on the other side of the trust boundary. What\u2019s next In the next post, we\u2019ll look in detail at crossing the next trust boundary and reaching the Overlay, specifically the part made up of provider components. As a reminder, this includes billing, backup, monitoring, and access control systems, as well as internal APIs.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Securelist",
+      "published": "2026-12-14T10:00:49+00:00"
+    },
+    {
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "date": "Mon, 14 Dec 2026 14:32:22 -0500",
+      "detail": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-13T15:26:13+00:00"
+      "published": "2026-12-14T19:32:22+00:00"
     },
     {
-      "title": "Midea By whitearmor",
-      "url": "https://www.ransomlook.io//group/whitearmor",
-      "feed_id": "3707e71f4b7ebff5290aa39db724da2b20bfe59df401a3da2f3215febed87da0",
-      "date": "Mon, 14 Dec 2026 00:15:12 GMT",
-      "detail": "Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion. We hold ~2.25M records: Midea's full employee directory (1.1M accounts with real names, phone numbers, emails); customer order PII with consignee names, phones, home addresses; pet-platform user data; IoT device inventories; building-management records with GPS; and 2.9GB of media. We demand $3,000,000 in BTC/XMR. Instructions to follow by email. If you do not receive them, you can find our contact information below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "date": "Mon, 14 Dec 2026 11:36:17 -0500",
+      "detail": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T16:36:17+00:00"
+    },
+    {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "date": "Mon, 14 Dec 2026 10:01:11 -0500",
+      "detail": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T15:01:11+00:00"
+    },
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "date": "Mon, 14 Dec 2026 09:04:56 -0500",
+      "detail": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T14:04:56+00:00"
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "date": "Mon, 14 Dec 2026 07:53:26 -0500",
+      "detail": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T12:53:26+00:00"
+    },
+    {
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "feed_id": "https://www.securityweek.com/?p=51467",
+      "date": "Mon, 14 Dec 2026 14:27:10 +0000",
+      "detail": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-14T14:27:10+00:00"
+    },
+    {
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+      "feed_id": "https://www.securityweek.com/?p=51465",
+      "date": "Mon, 14 Dec 2026 14:20:20 +0000",
+      "detail": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-14T14:20:20+00:00"
+    },
+    {
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "feed_id": "https://www.securityweek.com/?p=51462",
+      "date": "Mon, 14 Dec 2026 13:30:05 +0000",
+      "detail": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-14T13:30:05+00:00"
+    },
+    {
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "feed_id": "https://www.securityweek.com/?p=51459",
+      "date": "Mon, 14 Dec 2026 12:53:15 +0000",
+      "detail": "The decision could make it harder for some people who are out of work \u2014 especially those making new claims \u2014 to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-14T12:53:15+00:00"
+    },
+    {
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "feed_id": "https://www.securityweek.com/?p=51457",
+      "date": "Mon, 14 Dec 2026 12:19:01 +0000",
+      "detail": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-14T12:19:01+00:00"
+    },
+    {
+      "title": "Resnick & Louis By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "d070046ca04bccc5360a4e5ac5b82423cb4298529b52b152da3d50af401f56db",
+      "date": "Mon, 14 Dec 2026 19:14:12 GMT",
+      "detail": "Workers\u2019 compensation and clinical records expose full Social Security numbers, diagnoses, radiology findings, surgery, disability histories, medical billing and income-withholding details. A multi-service credential notebook includes court portals and a complete corporate card record. Litigation files add bodily-injury demands, adjuster strategy, settlement trackers, subcontractor contracts and deposition schedules. Mediation material links clients and project entities to settlement offers, payment status and confidential case strategy. Claimants\u2019 medical histories, identities and financial obligations sit beside the legal strategies used to value and settle their cases. Insurers, plaintiffs and the law firm\u2019s own operations are all exposed. Countdown: 71h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-14T00:15:12+00:00"
+      "published": "2026-12-14T19:14:12+00:00"
     },
     {
-      "title": "VROM Automation By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "51f186eb48af8c4ea06840c6e3172238647c0e8e252e66e06a7ec46d560e8717",
-      "date": "Sun, 13 Dec 2026 23:19:40 GMT",
-      "detail": "Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Derrick Law Firm By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "58285461116615cf358758879fefe6be83ee4e04964ad6aaa754dc10b24ce1fb",
+      "date": "Mon, 14 Dec 2026 19:14:11 GMT",
+      "detail": "Clinical exhibits contain identifiable patient encounters with diagnoses, prescribed medication, insurance details and treatment plans. Other case files include child and pregnancy care, catastrophic injuries, medical-expense summaries and a 61-slide clinical timeline. These are real people\u2019s medical histories attached to litigation, not generic legal templates. Focus-group material exposes participant demographics, contact details and completed juror-survey responses. Opinions about fault, damages, evidence and attorney credibility sit beside the same respondents\u2019 names and locations. The result is a direct line from injured people and their treatment to the legal strategies used to value their cases\u2014and to the jurors asked to judge them. Countdown: 71h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-13T23:19:40+00:00"
+      "published": "2026-12-14T19:14:11+00:00"
     },
     {
-      "title": "Domingue Szabo & Associates By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "984dd85034ddde0c9f8730a6c52713ed22924554a9bc87d3fae9176426bb7142",
-      "date": "Sun, 13 Dec 2026 23:19:39 GMT",
-      "detail": "Architecture, Engineering & Design Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "greatgray.com By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "b2d3c47ad589cb0f64bc6963e1ff286415f85198319dd8900852f9d876ba2e57",
+      "date": "Mon, 14 Dec 2026 19:14:10 GMT",
+      "detail": "A current onboarding workbook alone contains 957,649 populated rows, including 138,048 distinct plan IDs, sponsor tax IDs, addresses and advisor or sponsor contacts. Investor holdings, transactions, NAV balances and dealer records show how plan relationships connect to real money movement and beneficiary instructions. Fund ledgers, trial balances, fee calculations and tax-reclaim records add the financial machinery behind those relationships. Historical file passwords and acquisition correspondence sit alongside current plan and adviser agreements. This is not just an asset-scale headline. Sponsors, advisers and the people administering retirement investments are exposed through the records used to run them. Countdown: 71h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-13T23:19:39+00:00"
+      "published": "2026-12-14T19:14:10+00:00"
     },
     {
-      "title": "Mofax By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "2846c0d504e772393d885c6b75c6b6d26611f072a886f115e3b08e4d4fd5405c",
-      "date": "Sun, 13 Dec 2026 23:19:38 GMT",
-      "detail": "Construction Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "cgw.com.au By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "0d6e19a3cfe36c9f8de99b82163b580571cac5d427fbc40ab777cd79bf305a2f",
+      "date": "Mon, 14 Dec 2026 19:14:09 GMT",
+      "detail": "Populated breach registers record named clients, staff, causes, responses and notification decisions across several years, including estate, family-law, invoice and trust-handling incidents. Other files connect a named injury claimant to accident dates, employer records and pay or illness information. Tax-advice invoices, estate tax statements, refinance contacts and panel contracts expose client finances and confidential legal work. Security assessments add infrastructure diagrams, recovery details, control gaps and government or bank assurance correspondence. This is a law firm\u2019s own incident history sitting beside the personal, financial and technical records entrusted to it. Clients, injured claimants and staff all have something to lose from the same collection. Countdown: 71h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-13T23:19:38+00:00"
+      "published": "2026-12-14T19:14:09+00:00"
     },
     {
-      "title": "GAO RFID By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "64981455c2cd73a312eb84e8aa6847ad97db74ae51b02095bf37c22addd0d179",
-      "date": "Sun, 13 Dec 2026 23:19:37 GMT",
-      "detail": "Software Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "synlab.com By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "24895f78a6dc0fc6fe432472dd2beabf489f594764a7a6a33e223b37fc6f7361",
+      "date": "Mon, 14 Dec 2026 19:14:08 GMT",
+      "detail": "A workforce account export contains 3,690 account records across dozens of countries, linking people\u2019s names, job functions, locations, account status and password-change histories. It includes 250 admin-labelled accounts. Access lists, VIP support directories and privileged-account exceptions add more detail about who operates the diagnostics group\u2019s systems. The November 2025 internal pentest is especially damaging. Testers reported full control of the Windows domain despite monitoring, recovery of 5,349 enabled-account passwords, domain credentials in deployment files, and backup access that could expose or destroy backup data. Cloud administration and repository credentials were also in scope. Thousands of employees and administrators are visible alongside the weaknesses meant to protect a multinational laboratory network. For an organisation handling diagnostics and sensitive patient workflows, that is a dangerous combination. Countdown: 167h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-13T23:19:37+00:00"
+      "published": "2026-12-14T19:14:08+00:00"
     },
     {
-      "title": "Midea (Whitearmor)",
-      "url": "https://cti.fyi/groups/Whitearmor.html",
-      "feed_id": "0bb29838254a3ef8f37986a789d7bdc0",
-      "date": "Sun, 13 Dec 2026 22:31:37 +0000",
-      "detail": "Threat Syndicate: Whitearmor Claimed Victim: Midea Date Published: 2026-12-13 22:31:37 Date Discovered: 2026-12-13 23:06:04.478946 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/midea Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "raiden.ru (Gorgona)",
+      "url": "https://cti.fyi/groups/Gorgona.html",
+      "feed_id": "f27076df7575fda711ea9a4448f79df3",
+      "date": "Mon, 14 Dec 2026 18:09:39 +0000",
+      "detail": "Threat Syndicate: Gorgona Claimed Victim: raiden.ru Date Discovered: 2026-12-14 18:09:39.406330 Post URL: http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/#raiden-ru Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-13T22:31:37+00:00"
+      "published": "2026-12-14T18:09:39+00:00"
     },
     {
-      "title": "Interfaith Community Services (Shard)",
-      "url": "https://cti.fyi/groups/Shard.html",
-      "feed_id": "0b30da17b70c1e1f99dbb99ae4d068d2",
-      "date": "Sun, 13 Dec 2026 21:09:20 +0000",
-      "detail": "Threat Syndicate: Shard Claimed Victim: Interfaith Community Services Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/0dk982sx Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "vertex-awp.ru (Gorgona)",
+      "url": "https://cti.fyi/groups/Gorgona.html",
+      "feed_id": "e9a7f5c73cafbd77f4bf0687a1f5615e",
+      "date": "Mon, 14 Dec 2026 18:09:39 +0000",
+      "detail": "Threat Syndicate: Gorgona Claimed Victim: vertex-awp.ru Date Discovered: 2026-12-14 18:09:39.406330 Post URL: http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/#ve-ru Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-13T21:09:20+00:00"
+      "published": "2026-12-14T18:09:39+00:00"
     },
     {
-      "title": "Texas Commission on Environmental Quality (Shard)",
-      "url": "https://cti.fyi/groups/Shard.html",
-      "feed_id": "480e92688a49a5acbed22fc5e3682fa9",
-      "date": "Sun, 13 Dec 2026 21:09:20 +0000",
-      "detail": "Threat Syndicate: Shard Claimed Victim: Texas Commission on Environmental Quality Date Discovered: 2026-12-13 21:09:20.590854 Post URL: http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion/c/q0iup9hg Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "tr-tech.ru (Gorgona)",
+      "url": "https://cti.fyi/groups/Gorgona.html",
+      "feed_id": "0ac1c9e76ed23f4529818b3fa52ae9cb",
+      "date": "Mon, 14 Dec 2026 18:09:39 +0000",
+      "detail": "Threat Syndicate: Gorgona Claimed Victim: tr-tech.ru Date Discovered: 2026-12-14 18:09:39.406330 Post URL: http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/#t-ru Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-13T21:09:20+00:00"
+      "published": "2026-12-14T18:09:39+00:00"
     },
     {
-      "title": "MECA Therapies (incransom)",
-      "url": "https://cti.fyi/groups/incransom.html",
-      "feed_id": "f96d34c638c600c89d73a32ef48f692b",
-      "date": "Sun, 13 Dec 2026 19:10:00 +0000",
-      "detail": "Threat Syndicate: incransom Claimed Victim: MECA Therapies Date Published: 2026-12-13 19:10:00 Date Discovered: 2026-12-14 01:04:42.804837 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=b307e55f-4133-4fc0-bc01-ab2d34a26d61 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "tr-gruz.ru (Gorgona)",
+      "url": "https://cti.fyi/groups/Gorgona.html",
+      "feed_id": "4ff8d0ef5c2118e69d3193d6dc45c4a8",
+      "date": "Mon, 14 Dec 2026 18:09:39 +0000",
+      "detail": "Threat Syndicate: Gorgona Claimed Victim: tr-gruz.ru Date Discovered: 2026-12-14 18:09:39.406330 Post URL: http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/#tr-ru Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-13T19:10:00+00:00"
+      "published": "2026-12-14T18:09:39+00:00"
     },
     {
-      "title": "BTEE SA (ven0m)",
-      "url": "https://cti.fyi/groups/ven0m.html",
-      "feed_id": "75acfae6070eca01bf414c8c308470f5",
-      "date": "Sun, 13 Dec 2026 16:10:27 +0000",
-      "detail": "Threat Syndicate: ven0m Claimed Victim: BTEE SA Date Discovered: 2026-12-13 16:10:27.874335 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#btee-sa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "railsrv.ru (Gorgona)",
+      "url": "https://cti.fyi/groups/Gorgona.html",
+      "feed_id": "b2c12919263fc05a2cc1efaae6e1a3d5",
+      "date": "Mon, 14 Dec 2026 18:09:39 +0000",
+      "detail": "Threat Syndicate: Gorgona Claimed Victim: railsrv.ru Date Discovered: 2026-12-14 18:09:39.406330 Post URL: http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/#ra-ru Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-13T16:10:27+00:00"
+      "published": "2026-12-14T18:09:39+00:00"
     }
   ],
   "sources": [
@@ -153,8 +274,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -188,8 +309,8 @@
     {
       "source": "Securelist",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
@@ -209,28 +330,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 8,
+      "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 10,
+      "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 27,
+      "recent": 49,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 10,
+      "recent": 26,
       "shown": 5,
       "undated": 0
     }
