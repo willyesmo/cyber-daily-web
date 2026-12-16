@@ -1,0 +1,230 @@
+CYBER DAILY — 2026-12-16 19:31 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+30 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2022-32793
+Fabricante: Apple
+Producto: Multiple Products
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793
+
+CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2022-26771
+Fabricante: Apple
+Producto: Multiple Products
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771
+
+CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2024-3157
+Fabricante: Google
+Producto: Chromium
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-30
+Uso conocido en ransomware: Unknown
+Notas de CISA: This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157
+
+CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-120017
+Fabricante: SAP
+Producto: NetWeaver AS ABAP and ABAP Platform
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017
+
+CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable. Catalog addition date is not the attack date.
+CVEs: CVE-2025-29927
+Fabricante: Vercel
+Producto: Next.js
+Acción requerida: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927
+
+Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)
+SANS Internet Storm Center | Research / advisory | 2026-12-16T15:38:20+00:00
+I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33632
+
+ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)
+SANS Internet Storm Center | Research / advisory | 2026-12-16T04:25:11+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33630
+
+Who Can Pull the Plug on December 24?, (Wed, Dec 16th)
+SANS Internet Storm Center | Research / advisory | 2026-12-16T00:11:40+00:00
+It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33628
+
+Bridging PR and cyber research with Blake Thompson Heuer
+Cisco Talos | Research / advisory | 2026-12-16T11:00:00+00:00
+What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age. Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe. Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche. Blake Thompson Heuer: It's pretty niche and I came to the public relations business by way of journalism. I started my career actually as an intern way out in the Jerusalem bureau for the Associated Press before making my way to Washington D.C. and starting to cover cybersecurity. Back then it was all about the cloud migration. This is circa 2013, 2014. A lot of critical infrastructure companies were just starting to wrap their heads around what cyber would even mean for them. There was a really cool opportunity to forge ahead with what became a career for me and latch on to this really nascent and interesting beat. I know a lot of Talos folks would say that cybersecurity was around before then, but I feel like that was a pretty pivotal moment with the Sony Pictures hack and some of these big events that really catapulted it into the public conversation. So, I wrote about it for a while at Politico and covered that niche critical infrastructure slice of the pie. How are electric utilities protecting themselves against hackers? How are oil and gas companies doing so? What are the threats to these lesser-known industrial control systems that probably shouldn't be facing the internet at all, let's face it, but still come under threat? From there, I made my way to a company called Synac, which was on the penetration testing side, having a bunch of different security researchers around the world vet systems. I learned a lot about the red team inside of the house there before joining Cisco about a year ago on the security PR team. It's been a pretty natural transition, honestly. I was familiar with some Cisco folks from my time as a journalist, which has been interesting seeing the other side of the coin here. It's been an exciting time at Cisco and working so closely with Talos, the tip of the spear with these latest and greatest AI threats. It's a really exciting time. There's never a dull moment. AC: I'm curious what your favorite part of representing Talos is and what you find to be the most challenging part of your day-to-day. BTH: Talos has built up over many, many years a sterling reputation in the cybersecurity industry. As we all know, and certainly security practitioners know this well, trust is very hard to win in this business and it's all too easy to lose. All it takes is a massive breach or a problem with anything that I see in my day-to-day, monitoring the news. It's a scary world out there. There's a lot going on. I think Cisco Talos has done an incredible job of keeping a stewardship of customers and keeping the bad guys in check, building that up over many years. As far as the most challenging part, it can be difficult sometimes to translate the importance of technical research for certain audiences. Obviously, the practitioners are going to get it. They are going to take in all the technical data and use it to better defend their networks, apply whatever Snort rules they need to run. All of that is great, but how am I going to convey what a Snort rule is to somebody who doesn't collect Snorties and doesn't have the context? Want to see more? Watch the full interview , and don’t forget to subscribe to our YouTube channel for future episodes of Humans of Talos.
+CVEs: Not stated in feed
+https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+
+Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution
+Securelist | Research / advisory | 2026-12-16T08:00:30+00:00
+The pickle serialization format is popular with Python developers for good reason. First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward. It can also serialize virtually any object in a Python application: from simple numbers and strings to complex custom classes, abstract syntax trees, and graphs. That versatility makes pickle useful for quickly saving intermediate results, caching data, and sharing state across processes and machines. Under the hood, pickle uses a stack machine. It writes a sequence of instructions, or operations, to a file. During deserialization, those instructions are executed to reconstruct the original objects in memory. Each instruction specifies an action, such as creating an object, setting a reference, or calling a method. This lets pickle rebuild even Python’s most exotic dynamic constructs without an explicit data schema. But that flexibility and power come with a serious security risk. The instructions in a pickle file can include calls to arbitrary code, which makes loading the file a potential attack vector. An attacker who can plant a malicious pickle file can make the program run an arbitrary Python script and gain access to the file system, the network, or other sensitive resources. That’s why the official Python documentation strongly advises using pickle only in fully trusted environments. In this article, we look at several malicious pickle files we found in the wild. Reverse shells in AI models On Hugging Face, which hosts both large enterprise solutions and models built by individual users, you can find models that look legitimate, but when one is loaded into memory, the pickle module runs a malicious script. The script connects to the attacker’s remote server and turns the victim’s computer into part of a botnet or a tool for harvesting sensitive data and spying. One example is an infected model we found (MD5: 24299F5060A6236FF88AB2057F37CCAE, archive name: star23-baller13.tar.gz ). A brief investigation led us to the model’s author, star23 , on Hugging Face. The model is tiny: it has fewer than 10,000 parameters, most likely filled with random data to mimic a legitimate structure. Like most PyTorch models, it comes as an archive – in this case, a gzip-compressed TAR file. When we unpacked it, one file stood out: data.pkl . Model structure Python’s built-in pickletools module shows what happens when data.pkl is deserialized: the malicious string is pushed onto the stack first and immediately executed by builtins.exec . Instructions containing the malicious script in data.pkl After extracting and decoding the malicious string, we found that the script connects to 136.243.156.120[:]53252 and passes any commands it receives from that address to a shell, which runs them on the victim’s device. Malicious script found in data.pkl In Unix-like systems, the script opens a socket connection and then uses os.dup2 to redirect all commands from the server directly to the sh shell it starts by calling pty.spawn . In Windows, the script does much the same using the subprocess library and two helper functions, s2p and p2s , which pipe data into the powershell.exe process it launches. A review of the author’s other uploads showed they were similarly infected. Our products detect all of these samples, including the one analyzed above, as Trojan.Python.Agent.gen . Shellcode in PyInstaller files PyInstaller is a practical, widely used tool that turns a standard Python script into a standalone executable. It lets the developer bundle everything the application needs into a single package: not just the source code but also the Python interpreter, all dependencies, and third-party libraries. Companies typically use this tool to package their Python applications for distribution in a more familiar format. As with pickle , though, attackers can use PyInstaller to build malicious executables, where the same method works just as well. A packaged script may hide malicious code, including code in pickle format, that runs automatically at launch and infects the victim’s device. For example, a useful utility or game from an unverified source may turn out to be infected, like the sample (MD5: 78AED7B0705EE345F927D96F0E2C6F81) which we’ll examine next. Unpacking reveals the file cs.pyc , which contains the malicious payload. Sample structure after unpacking The file contains Python bytecode that loads a Base64-encoded pickle object. Decoding and loading a pickle object in bytecode The pickle object itself is decoded with base64.b64decode and loaded with pickle.loads . Once we decode the original pickle string from Base64, we can analyze its instructions with the pickletools module mentioned earlier. Instructions in the loaded pickle object We can see the builtins.exec function and a string containing the malicious payload pushed onto the stack. Decoding the string reveals a script that loads shellcode into the current process’s memory and creates a thread to execute it. The shellcode itself is Base64 -encoded. Final loader script The shellcode downloads the payload from http[:]//125.34.198.147/XYFf and executes it. In addition to samples that store the shellcode directly in the script itself, we found versions that download it from external servers (for example, MD5: AE1B5A9A2AB8EE6CDD4C6F24F1F4105F). Code from the sample that downloads shellcode from external servers The script downloads AES -encrypted, Base64 -encoded shellcode from http[:]//114.116.227.194:10000/1.txt and injects it into the current process’s memory. Pickle-based droppers This group contains pickle files designed primarily to inject and run a malicious payload in process memory, and ultimately infect the system. The payload may be written to disk in advance in encrypted form. In that case, the loader decrypts it at startup and places it in memory. Alternatively, the loader connects to a remote server, retrieves the code, unpacks it, and runs it. Both methods let attackers slip malicious code past traditional file integrity checks. First group: shell scripts in pickle files Samples in this group use os.system to run a shell script that downloads and executes the next stage. These scripts target Linux and don’t pose a threat to Windows systems. One example is a pickle file (MD5: ED16139DACE781005041578AE0D760EF) that can download a shell script in two ways. Pickle file bytecode The script first tries to download the next stage with curl; if that fails, it tries again with Python. The file is downloaded from http[:]//5.78.73.122:81/private/bins.sh, saved as /tmp/.9qi7xr , and executed immediately. Ultimately, the victim’s computer ends up running a crypto miner from the PoeLLM family. Second group: downloading a Python-based second stage This group covers pickle files that use the exec and eval functions to run malicious Python payloads. The sample with MD5 hash F874AA1036DFE0CF6D9968E11943B012 downloads a malicious Python payload from https[:]//eozlys11waso3oz.m.pipedream.net and runs it with eval . Sample bytecode Human-readable version of the payload download code Another sample, with MD5 hash 07B9E2B8BE3BD690683EF0647C3B2034, runs Python code downloaded from https[:]//tog.re/shuuush . Bytecode for this sample The sample with MD5 hash 024165B73797E5231A8802BB3CB96175 downloads an executable (.exe) file from http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai and launches it with subprocess.Popen . Code for this sample Finally, the sample with MD5 hash 46D511A60A1877E1A26684338CF6A3D1 runs Python code downloaded from https[:]//pastebin.com/raw/sVvZph7V. This one is a proof of concept created to demonstrate the execution of potentially malicious code. The payload itself is not malicious. Malicious pickle file statistics for January through November 2026 Month Number of detections triggered on user devices Number of unique malicious pickle files January 198 29 February 1361 154 March 322 50 April 249 66 May 301 36 June 319 81 July 1059 513 August 1747 599 September 469 133 October 536 128 November 1026 288 Our products detect every sample discussed in this article, including those in the statistics, as Trojan.Python.Agent.gen . Conclusion Major language model providers are gradually moving away from pickle in favor of safer formats such as JSON and safetensors. Yet our research shows that pickle is still very much part of attackers’ toolkit for building complex code execution chains. That’s why you need to carefully inspect every pickle file you download from a third-party source. The latest versions of Kaspersky home and business products, such as Kaspersky Premium and Kaspersky Endpoint Security , effectively detect threats in both standalone pickle files and programs packaged with PyInstaller. Indicators of compromise Reverse shells in AI models 24299F5060A6236FF88AB2057F37CCAE 136.243.156.120[:]53252 991B5A9910DD0897672F677135A9EE6E 136.243.156.104[:]24829 129D8504B6C2DCACC2D58AD24183F28E 136.243.156.104[:]27303 F984E24930ED6FB4F94BE93C60C84A48 128.204.218.63[:]61844 D9D8F097970610F8C1CB654F2FA2CDA4 91.185.189.19[:]61844 3F6A7475CCE2DC7D19BC393F4EB86207 192.248.1.167[:]4242 F27B50DE271E886B0AB2EB426144BE4D 192.248.1.167[:]80 EA5927F1D03A5E9CF1F4D140E9987FA1 192.248.1.167[:]4242 Shellcode in PyInstaller files Stored in the executable script 78AED7B0705EE345F927D96F0E2C6F81 http[:]//125.34.198.147/XYFf 1D5A933BD2E5C0FFBAA1BBA5A8085F3A http[:]//10.96.137.135/NVXa A4BE55834E30D708806F414431C8D2A6 http[:]//192.168.230.158/XZt7 CDC3D3710199EAC37EC8711A0B22498D http[:]//192.168.10.141/QrFT Downloaded from external servers AE1B5A9A2AB8EE6CDD4C6F24F1F4105F http[:]//114.116.227.194:10000/1.txt ACB196B12DA39568E5260B54AA98440E http[:]//114.116.227.194:10000/1.txt AFAA2A54406B645E140A72CC6EDE8FD2 http[:]//47.105.186.146:8080/shell.txt 7A430925EC0A659F10951AB1AFD77267 http[:]//20.239.69.211:8001/test.html 44B8D4C1EC0C96876EB2C88A0E2B746F http[:]//47.112.242.70/code.txt 2B5748D1EE64A2AE2197E6E512EBA7AA http[:]//42.193.97.228/shellcode.txt 8F7F73004A1B6831AC40A18DD8394A7D http[:]//8.140.31.4/a.html 10C50C794103CACDF73E9197DCD21CB3 http[:]//49.234.67.167/d41d8cd98f00b204e9800998ecf8427e.html F11E538C403C773B86B774E06542F846 http[:]//10.26.140.216:80/2.txt 49F1336D3E739947E825DF8DB0031376 http[:]//10.10.10.137:8000/shellcode.bin C498087E04E8D188F659E3AFD4A3B94E http[:]//192.168.206.150/payload.txt Shell scripts in pickle files ED16139DACE781005041578AE0D760EF http[:]//5.78.73.122:81/private/bins.sh 0577DC67598587CB042F3F2E3F4B611D http[:]//43.156.213.200:8899/u6rs/mr3045/cb?m=MARK&calc=42×101 00D3E394A6772D1CE995CF144B253773 http[:]//217.76.63.67:81/private/manager 68F8BF43CF72CDB0EF78EC6B21607B9F http[:]//217.76.63.67:81/private/manager D0171AD9A0A2C3DA0EAA361BE90A53C4 http[:]//217.76.63.67:81/private/manager D227F21791EED8E6C65D206C61897F01 http[:]//217.76.63.67:81/private/manager 23304394A31721B54DB7265C5C53E75F http[:]//155.94.155.111:81/private/manager C2B8A998030188C68CBD3DA27D83BDE4 http[:]//155.94.155.111:81/private/manager Downloading a Python-based second stage F874AA1036DFE0CF6D9968E11943B012 https[:]//eozlys11waso3oz.m.pipedream.net 07B9E2B8BE3BD690683EF0647C3B2034 https[:]//tog.re/shuuush 024165B73797E5231A8802BB3CB96175 http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai 46D511A60A1877E1A26684338CF6A3D1 https[:]//pastebin.com/raw/sVvZph7V
+CVEs: Not stated in feed
+https://securelist.com/python-pickle-exploitation/122317/
+
+Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks
+BleepingComputer | Research / advisory | 2026-12-16T19:04:36+00:00
+Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
+
+24-year-old Oracle24Shell database flaw lets remote hackers run commands
+BleepingComputer | Research / advisory | 2026-12-16T18:15:05+00:00
+A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/
+
+RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives
+BleepingComputer | Research / advisory | 2026-12-16T16:46:07+00:00
+A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/
+
+CISA warns of critical VMware vCenter Server flaw exploited in attacks
+BleepingComputer | Research / advisory | 2026-12-16T15:28:51+00:00
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/
+
+The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure
+BleepingComputer | Research / advisory | 2026-12-16T15:00:10+00:00
+As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/
+
+Recently Patched FortiWeb Vulnerability Comes Under Attack
+SecurityWeek | Research / advisory | 2026-12-16T14:22:28+00:00
+Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .
+CVEs: CVE-2026-142383
+https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
+
+Oracle Patches 797 Vulnerabilities With December 2026 CSPU
+SecurityWeek | Research / advisory | 2026-12-16T13:05:45+00:00
+Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
+
+$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion
+SecurityWeek | Research / advisory | 2026-12-16T13:00:23+00:00
+The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
+
+Trend Micro Hacked via NemesIIS Vulnerability
+SecurityWeek | Research / advisory | 2026-12-16T12:30:20+00:00
+Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+
+Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents
+SecurityWeek | Research / advisory | 2026-12-16T11:31:30+00:00
+Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
+
+Atlantis Management Group By qilin
+RansomLook | Ransomware claim / observation | 2026-12-16T19:15:30+00:00
+Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Company #404 By n0n
+RansomLook | Ransomware claim / observation | 2026-12-16T19:15:27+00:00
+equipment financing · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/n0n
+
+Company #403 By n0n
+RansomLook | Ransomware claim / observation | 2026-12-16T19:15:26+00:00
+department store retail · Canada Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/n0n
+
+Company #402 By n0n
+RansomLook | Ransomware claim / observation | 2026-12-16T19:15:25+00:00
+cloud data platform software · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/n0n
+
+Company #401 By n0n
+RansomLook | Ransomware claim / observation | 2026-12-16T19:15:24+00:00
+advertising and media agency (Starcom) · France Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/n0n
+
+IRCCS Ospedale San Raffaele (anubis)
+CTI.fyi | Ransomware claim / observation | 2026-12-16T19:05:49+00:00
+Threat Syndicate: anubis Claimed Victim: IRCCS Ospedale San Raffaele Date Discovered: 2026-12-16 19:05:49.895962 Post URL: http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/YYuiwxdYcT+uiFgMQDvSWlPx11MG4aUJSPyV1qWSH+yg4fjvoyRMl6auyTFI5USlinSedA901QunheYMremI0QnJtUFJI Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/anubis.html
+
+Ardian (Whitearmor)
+CTI.fyi | Ransomware claim / observation | 2026-12-16T18:27:36+00:00
+Threat Syndicate: Whitearmor Claimed Victim: Ardian Date Published: 2026-12-16 18:27:36 Date Discovered: 2026-12-16 19:09:37.127687 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/ardian Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Whitearmor.html
+
+intersolutions.com (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-16T18:09:04+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: intersolutions.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/intersolutions Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
+
+inspyrsolutions.com (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-16T18:09:04+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: inspyrsolutions.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/inspyrsolutions Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
+
+infinityrehab.com (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-16T18:09:04+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: infinityrehab.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/infinityrehab Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=23; shown=5; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
+Cisco Talos: OK; recent=1; shown=1; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=1; shown=1; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=12; shown=5; undated excluded=0
+SecurityWeek: OK; recent=9; shown=5; undated excluded=0
+RansomLook: OK; recent=45; shown=5; undated excluded=0
+CTI.fyi: OK; recent=41; shown=5; undated excluded=0
