@@ -1,7 +1,65 @@
 {
-  "generated": "2026-12-15T15:30:29.505945+00:00",
+  "generated": "2026-12-16T08:43:34.422204+00:00",
   "hours": 24,
   "items": [
+    {
+      "title": "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119",
+      "date": "2026-12-15",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "ONLYOFFICE",
+        "Producto": "Workspace",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-18",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903",
+      "date": "2026-12-15",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Broadcom",
+        "Producto": "VMware vCenter Server",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-18",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33630",
+      "feed_id": "https://isc.sans.edu/diary/rss/33630",
+      "date": "Wed, 16 Dec 2026 04:25:11 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-16T04:25:11+00:00"
+    },
+    {
+      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "feed_id": "https://isc.sans.edu/diary/rss/33628",
+      "date": "Wed, 16 Dec 2026 00:11:40 GMT",
+      "detail": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-16T00:11:40+00:00"
+    },
     {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "url": "https://isc.sans.edu/diary/rss/33626",
@@ -14,26 +72,15 @@
       "published": "2026-12-15T13:33:19+00:00"
     },
     {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "feed_id": "https://isc.sans.edu/diary/rss/33624",
-      "date": "Tue, 15 Dec 2026 02:00:03 GMT",
-      "detail": "",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-15T02:00:03+00:00"
-    },
-    {
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "feed_id": "https://www.microsoft.com/en-us/security/blog/?p=151401",
-      "date": "Mon, 14 Dec 2026 18:45:07 +0000",
-      "detail": "In this article Attack chain overview Use of an agentic offensive framework Technical analysis Mitigation, protection, and response recommendations Indicators of Compromise (IOCs) In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect , involved the updater for SerDia, the official engine-diagnostic software of German industrial engine manufacturer DEUTZ AG. Microsoft\u2019s investigation into the campaign found that threat actors leveraged an agentic offensive framework (AOF), potentially an ARTEX derivative . Using the framework, threat actors breached the hosting service for the company\u2019s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices. We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step. This campaign marks a notable progression in agentic attacks, with threat actors using an AOF to turn the breach of a single software update channel into large-scale credential theft using iteratively authored and executed scripts. Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed. These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures. Organizations should identify affected endpoints, contain malicious execution, and assess which credentials and sessions may have been exposed. Removing the payload alone does not invalidate stolen authentication material. Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation. In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit\u2019s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs). We also provide guidance on patterns and technical artifacts that could indicate use of an AOF. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. Attack chain overview Starting December 2, 2026 19:00 UTC, we observed the official updater for DEUTZ (C:\\Program Files (x86)\\Sontheim\\DeutzUpdateTool\\DeutzUpdateTool.exe) begin to install the first beacons on devices running the software, with widespread distribution starting on December 3, 2026 01:00 UTC. In total, the attack impacted over a thousand devices across hundreds of enterprises. The official installer for the application has been seen originating from hxxxps://serdia.deutz[.]com/fileadmin/contents/serdia/Setup_DeutzUpdateTool_1.0.11.11.exe, but the official deutz[.]com has no indication of being impacted by the attack. The installed DeutzUpdateTool.exe would periodically pull updates from a different domain, hxxps://deutz-diagnose[.]de/Update-Server/Deutz/scripts/GetContentListWildcard.php, which was breached by the attackers to host malicious content and collect the exfiltrated stolen credentials. Figure 1. DEUTZ supply chain attack. Initial access through a compromised update channel; persistence through Startup folder placement; execution through script hosts and native helper DLLs; credential discovery and key recovery; local staging of collected files; and a configured HTTPS upload to a collector on the vendor\u2019s update infrastructure. Figure 2. Attack execution flow. The updater writes the payloads, Explorer launches the Startup scripts at the next sign-in, and the script hosts spawn native helpers, credential discovery commands, and the PowerShell key-recovery helper. Use of an agentic offensive framework Microsoft\u2019s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack. We note that ARTEX is a formerly open-source framework that has been used by multiple unrelated actors across campaigns, so its use does not by itself link the operation to any one campaign or threat actor. Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources. The following observations support this assessment: Numeric identifier that resembles an Intent ID. AOFs, including ARTEX, split an operation into separate sub-goals, called intents, and give each one an incrementing number. These Intent IDs often appear in the files, accounts, and paths the agent creates. In this campaign, the number 9911 appears in the staging folder (C:\\ProgramData\\zz9911probe\\), the script names (zz9911v10.vbs, zz9911_beacon.vbs), and the collector path (/zz9911b/c.php). The relatively high intent number aligns with previously observed ARTEX attacks. The Intent ID increments over time. Later in the operation, Microsoft observed passive DNS activity tied to campaign infrastructure that used the same naming pattern, with the number incremented to 9977 (hxxps://deutz-diagnose[.]de/zz9977b/c.php). This fits the pattern of agentic attack framework \u201cintent counters,\u201d which keep climbing as the operator works through new tasks. However, this incrementing has not been directly confirmed by our own data as of the time of writing. Task intent is written into file and folder names. Microsoft observed the appearance of descriptors such as \u201cprobe\u201d and \u201cbeacon\u201d in file and folder names, and the work was organized into per-task folders. Descriptive names like these are typical of agentic attacks, where the agent labels artifacts with the job it was asked to perform. This is a common leakage in agentic attacks. Versioned script payloads. The collection script appeared under multiple numbered file names, from zz9911v8.vbs through zz9911v14.vbs, and the version number is also stamped into the script\u2019s output (for example, t=v10 and done10.txt). Numbered, repeatedly revised payloads are consistent with the generate-test-revise cycles typical of agentic tooling. Microsoft analysis shows the collection script being revised and redelivered seven times in under two hours. Each revision was pushed through the planted updater backdoor and executed again on the victim devices, so the operator could change collection logic and re-run it at scale without any new intrusion step. The pace increased over time: the last three versions arrived within about 9 minutes of one another. Script First observed delivery on December 3, 2026 (hh:mm:ss UTC) Time since previous version zz9911v8.vbs 01:34:06 \u2014 zz9911v9.vbs 01:47:26 13m 20s zz9911v10.vbs 02:14:10 26m 44s zz9911v11.vbs 02:26:25 12m 15s zz9911v12.vbs 03:00:23 33m 58s zz9911v13.vbs 03:08:29 8m 06s zz9911v14.vbs 03:17:23 8m 54s Naming convention matches other ARTEX attacks. ARTEX has been linked with high confidence to multiple attacks in recent weeks that use the zz##### naming pattern. In other ARTEX-confirmed breaches, operators have used intent-leaking names such as \u201czz11965_cfg\u201d, \u201czz11965_perm\u201d, \u201czz11965_probe\u201d, \u201czz11694probe\u201d. It is unclear if the \u201czz\u201d is being added by the human operator or by the modified code in an unidentified fork of ARTEX. Based on the above task intent naming, rapid revision loop, and zz### attribution in multiple ARTEX-driven attacks, we assess that this supply-chain attack was conducted using an AOF, potentially ARTEX-derived, though we have lower confidence in attributing the activity to a specific framework. Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity. Technical analysis Initial access: Payloads written by a trusted updater On December 2, 2026, DeutzUpdateTool.exe, the updater for SerDia engine-diagnostic software, wrote malicious scripts, a launcher, a shortcut, and DLLs to customer devices. Its endpoint used as part of the update process is hxxps://deutz-diagnose[.]de/Update-Server/Deutz/scripts/GetContentListWildcard.php. Our research was unable to confirm if this specific update script was compromised, but given the attacker was directly placing malicious control php scripts on this same website and using php hosted on the website as the exfiltration stage of the target, this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads. Persistence and execution through the Startup folder The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\. At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe. The launcher starts the sibling zz9911.ps1 in hidden, noninteractive PowerShell with ExecutionPolicy Bypass. Scripts v10 and v11 also launched a DLL helper: \u201crundll32.exe\u201d \u201cC:\\ProgramData\\zz9911probe\\zzd64.dll\u201d, Run The updater also placed zz9911gpo.vbs in C:\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\\. Beaconing, downloaders, and script variants Early zz9911_beacon.vbs variants send host identifiers to /zz9911b/b.php on deutz-diagnose[.]de or download PowerShell from /zz9911b/p.ps1 and /zz9911b/g.php. The downloaders save successful responses to %TEMP%\\zz9911.ps1 and execute. The main December 3 zz9911_beacon.vbs variant collects files locally and saves reconnaissance output to sys.txt. Rather than downloading PowerShell code, it searches local folders for an existing zz9911.ps1 and copies it into staging. It then launches the script at the location where it was found, not the staged copy. Seven numbered scripts, zz9911v8.vbs through zz9911v14.vbs, appeared within 1 hour and 43 minutes on December 3, with older versions continuing to arrive alongside newer ones. Their targets ranged from browser and cloud credentials to diagnostic-software and virtual private network (VPN) configuration. Credential and application-data collection The scripts gather account and network information, then target these credentials and related files: Browsers: Saved logins, session cookies, and encryption-key material. Windows: Credential Manager and Data Protection API (DPAPI) files, service-account credential stores, and registry hives. SSH: Private keys and configuration. Cloud and developer tools: Amazon Web Services (AWS) and Git credentials, vault tokens, and Kubernetes, Docker, and node package manager (npm) configuration. Remote access: PuTTY, WinSCP, FileZilla, mRemoteNG, Virtual Network Computing (VNC), Remote Desktop Protocol (RDP), AnyDesk, and TeamViewer settings. VPNs: GlobalProtect, AnyConnect, FortiClient, OpenVPN, and Windows Remote Access Service (RAS) configuration. Email: Thunderbird login and key files, and Outlook settings. Other potential secrets: PowerShell history and unattended-installation files. The scripts also target SerDia and Sontheim configuration and license files, including the updater\u2019s global.config.xmc and local.config.xmc. PowerShell and DLL helpers attempt browser-key recovery through Windows DPAPI. PowerShell runs in the signed-in user\u2019s context and writes results to keys.txt; the DLLs write recovered keys to bk_<USERNAME>.txt for v11 to upload. Figure 3. Collection targets in the VBScript and PowerShell components, grouped by category. The targets represent capabilities identified in the scripts, not a confirmed inventory of stolen data. Staging and upload Collected files and reports are staged under C:\\ProgramData\\zz9911probe\\, usually in host- and user-specific subdirectories. Another environment-variable error in the beacon leaves literal directory names such as zz_$COMPUTERNAME_$USERNAME. The scripts POST both command output and file contents to hxxps://deutz-diagnose[.]de/zz9911b/c.php. V10-v14 use two request formats: Text uploads: Command output is split into plain-text chunks. Requests append ?h=<host>_<tag>_p<part>&t=v10, with the text chunk in the body. File uploads: File contents are Base64-encoded and split into parts. Requests append ?h=<host>_B64_<label>_p<part>&t=f10, with the body F|<label>|<total-base64-character-count>|<chunk>. Chunk sizes vary by version. Figure 4. Attack upload routines. The primary script is configured to split reconnaissance text and base64-encoded file contents into fragments of up to 100,000 characters and submit them through HTTPS POST requests. Mitigation, protection, and response recommendations Response should address the software distribution path, affected endpoints, and any authentication material that was accessible on those endpoints. Contain affected devices and the delivery route . Isolate devices with confirmed malicious execution using Microsoft Defender for Endpoint or an equivalent containment control. Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in. Preserve the updater, payloads, process timeline, and relevant network records before remediation. Remove persistence from every launch location . Review the all-users Startup folder, C:\\ProgramData\\zz9911probe\\ , and C:\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\\ . Validate shortcut targets and Group Policy script registrations. Do not delete legitimate Startup content solely because it shares a directory. Reinstalling or updating the diagnostic software does not remove these components. Determine exposure before closing the incident. Identify accounts that used each affected device and the browser, remote-access, cloud, and developer secrets that were locally accessible. Review proxy logs for POST requests to the collector path; do not rely on domain contacts or done10.txt as evidence of data loss. Rotate and revoke from a clean administrative device . Prioritize privileged credentials, browser-stored passwords, cloud access keys, Git credentials, SSH keys, and remote-access secrets. Revoke potentially exposed sessions and refresh tokens. Restore trust and investigate follow-on use. Rebuild confirmed compromised endpoints or restore them from a verified clean source. Review sign-ins, cloud API activity, source-control access, and remote-access use after the exposure window. Restore the updater only from a validated release. Microsoft recommends the following settings to reduce the impact of this and similar threats: Turn on cloud-delivered protection and automatic sample submission in Microsoft Defender Antivirus to rapidly identify new and emerging threats. Turn on tamper protection to prevent attackers from disabling security services. Run endpoint detection and response (EDR) in block mode so that Microsoft Defender for Endpoint can block malicious artifacts even when another antivirus product is the primary solution. Turn on network protection to help prevent connections to malicious domains and URLs. Enable attack surface reduction rules, including Block JavaScript or VBScript from launching downloaded executable content and Block execution of potentially obfuscated scripts. Test the rules in audit mode against legitimate diagnostic workflows before you enforce them. Use App Control for Business or AppLocker to restrict script and binary execution from user-writable locations such as C:\\ProgramData and Startup folders. App Control script enforcement applies to Windows Script Host and PowerShell, so unsigned VBScript is blocked and PowerShell runs in Constrained Language Mode. Monitor updater child processes and writes to autorun locations on diagnostic and other specialized-software workstations. Avoid storing passwords in browsers on shared or specialized workstations and use phishing-resistant multifactor authentication to limit the value of stolen credentials. Scale protection against AI-powered attacks with agentic security Perception coordinates specialized security agents to help defenders keep pace with AI-powered attacks. Using ready-to-use playbooks directly in Microsoft Defender, security teams can assess exposure to ARTEX, investigate exploitation, and prioritize actions that reduce risk. Accelerate investigation and response. Run the Triage alert and Investigate attack playbooks to validate alerts related to ARTEX, uncover the full scope of compromise, and identify recommended response actions. Start an investigation in Perception or directly from the incident page in Microsoft Defender. Turn threat intelligence into protection. Run the Protect against a threat playbook using the ARTEX Activity Profile to assess exposure in your environment, propose detections, and prioritize what to fix first. Start the playbook in Perception or directly from the threat analytics report in Microsoft Defender. See how it works in Defending against ARTEX with Microsoft Perception . Prioritize remediation where it matters most. Run the Plan for posture remediation playbook to generate a prioritized remediation plan across clouds, devices, and AI, addressing the highest-risk posture gaps, including exposures targeted by threats like ARTEX. Uncover potential paths to compromise. Run the Identify attack paths and Assess identity risks playbooks to understand how attackers could move through your Azure environment after gaining initial access and where identity exposure creates lateral movement risk. For step-by-step guidance on running playbooks and integrating agentic security into everyday security operations, explore Work with playbooks in Perception and the Perception Operations Guide . Microsoft Defender XDR detections Microsoft Defender XDR customers can refer to the following list of applicable detections. Microsoft Defender XDR coordinates detection, prevention, investigation, and response across endpoints, identities, email, and apps. Tactic Observed activity Microsoft Defender coverage Initial access The updater and later campaign stages delivered VBScript, PowerShell, executable, and native components. Windows Script Host later ran payloads from the all-users Startup folder. Microsoft Defender Antivirus \u2013 Trojan:Script/Wacatac.H!ml \u2013 Trojan:Script/Wacatac.C!ml \u2013 Trojan:VBS/CredStealer!MTB \u2013 Trojan:VBS/CredStealer.SM!MTB \u2013 Trojan:PowerShell/CredStealer.SS!MTB \u2013 Trojan:Win64/CredStealer.BA!MTB Microsoft Defender for Endpoint \u2013 An active \u2018Wacatac\u2019 malware was blocked \u2013 An active \u2018Wacatac\u2019 malware process was detected while executing and terminated \u2013 Possible initial access from an emerging threat Persistence Scripts and a shortcut were added to the all-users Startup folder, and a script later launched at sign-in. Microsoft Defender Antivirus \u2013 Trojan:VBS/CredStealer!MTB \u2013 Trojan:PowerShell/CredStealer.SS!MTB \u2013 Trojan:Script/Wacatac.C!ml \u2013 Trojan:Script/Wacatac.H!ml Microsoft Defender for Endpoint \u2013 An uncommon file was created and added to startup folder (Medium) Execution explorer.exe launched a Startup VBScript through wscript.exe , which invoked campaign components and credential-discovery commands. Microsoft Defender Antivirus \u2013 Trojan:VBS/CredStealer!MTB \u2013 Trojan:PowerShell/CredStealer.SS!MTB \u2013 Trojan:Script/Wacatac.C!ml \u2013 Trojan:Script/Wacatac.H!ml Microsoft Defender for Endpoint \u2013 Suspected script execution related to SocGholish/FakeUpdates malware Execution wscript.exe launched hidden PowerShell with execution-policy bypass to run the staged credential-recovery helper. Microsoft Defender Antivirus \u2013 Trojan:PowerShell/CredStealer.SS!MTB Microsoft Defender for Endpoint \u2013 Suspicious process executed PowerShell command (Medium) Credential access The PowerShell helper performed DPAPI operations while the script chain enumerated browser and Windows credential-related data. Microsoft Defender for Endpoint \u2013 Suspicious DPAPI Activity (High) Command and control HTTPS POST of text and base64 file fragments Microsoft Defender for Endpoint \u2013 Command and Control behavior was blocked \u2013 Network Protection blocked a potential C2 connection Multiple tactics Defender XDR correlated process, file, registry, and network evidence across the active intrusion. Microsoft Defender XDR \u2013 Potential human-operated malicious activity (High) \u2013 Compromised device (attack disruption) (High) \u2013 Compromised account conducting hands-on-keyboard attack (High) Threat intelligence reports Microsoft Defender XDR customers can use the following Threat analytics report to get the latest information on the SerDia updater supply chain attack, the credential-stealing malware it delivered, and the agentic offensive framework activity described in this blog. The report provides analyst findings, impacted assets, detection and protection status, and recommended actions to help you investigate and respond to this activity in your environment. Microsoft Defender XDR Threat analytics Activity Profile: Agentic offensive framework used in supply chain attack to deliver credential-stealing malware to hundreds of organizations. Advanced hunting queries Microsoft Defender XDR customers can run the following queries to find related activity in their environments. Adjust the lookback period to available retention. Results require investigation: the updater is a legitimate application, and Startup scripts exist in many environments. Attack payloads Find payload delivery by hash or campaign path. A match indicates a file event, not execution. let PayloadHashes = dynamic([ \"b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb\", // zzd32.dll \"0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470\", // zzd64.dll \"07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505\", // zz9911_beacon.vbs \"030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51\", // zz9911v9.vbs \"b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd\", // zz9911v8.vbs \"2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606\", // zz9911v10.vbs \"fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf\", // zz9911v11.vbs \"7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905\", // zz9911v13.vbs \"9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b\", // zz9911v12.vbs \"c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389\", // zz9911v14.vbs \"9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38\", // zz9911.ps1 \"65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715\", // zz9911.exe \"228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47\", // zz9911.lnk \"ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b\", // zz9911v9.vbs \"682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea\", // zz9911gpo.vbs \"32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3\", // zz9911.ps1 \"847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf\", // zz9911gpo.vbs \"83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436\", // zz9911_beacon.vbs \"1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478\" // zz9911_beacon.vbs ]); DeviceFileEvents | where Timestamp > ago(30d) | where SHA256 in (PayloadHashes) or FolderPath contains @\"\\ProgramData\\zz9911probe\" or (InitiatingProcessFileName =~ \"DeutzUpdateTool.exe\" and FolderPath contains @\"\\Start Menu\\Programs\\Startup\") | project Timestamp, DeviceName, ActionType, FileName, FolderPath, SHA256, InitiatingProcessFileName, InitiatingProcessCommandLine Startup script execution and native helper handoff DeviceProcessEvents | where Timestamp > ago(30d) | where (FileName in~ (\"wscript.exe\", \"cscript.exe\") and ProcessCommandLine contains @\"\\Start Menu\\Programs\\Startup\" and ProcessCommandLine has \"zz9911\") or (FileName =~ \"rundll32.exe\" and ProcessCommandLine has_any (\"zzd32.dll\", \"zzd64.dll\")) or (FileName =~ \"powershell.exe\" and InitiatingProcessFileName in~ (\"wscript.exe\", \"cscript.exe\") and ProcessCommandLine has \"-WindowStyle Hidden\" and ProcessCommandLine has \"zz9911\") | project Timestamp, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine Credential discovery launched from script hosts Surface credential and remote-access discovery commands whose process lineage leads back to Windows Script Host. DeviceProcessEvents | where Timestamp > ago(30d) | where InitiatingProcessFileName in~ (\"wscript.exe\", \"cscript.exe\") or InitiatingProcessParentFileName in~ (\"wscript.exe\", \"cscript.exe\") | where (FileName =~ \"reg.exe\" and ProcessCommandLine has_any (\"SimonTatham\", \"PuTTY\", \"WinSCP\")) or (FileName =~ \"cmdkey.exe\" and ProcessCommandLine has \"/list\") or (FileName =~ \"findstr.exe\" and ProcessCommandLine has_any (\"Login Data\", \"Cookies\", \"Web Data\")) | summarize Commands = make_set(ProcessCommandLine, 20), FirstSeen = min(Timestamp) by DeviceName, InitiatingProcessFileName Connections to the collector The collector domain also serves legitimate software, so prioritize script-host and rundll32 initiators. Full URL paths may not be available in endpoint network telemetry; use proxy logs where possible. DeviceNetworkEvents | where Timestamp > ago(30d) | where RemoteUrl has \"deutz-diagnose.de\" | extend CollectorPath = RemoteUrl contains \"/zz9911b/c.php\" | extend ScriptInitiated = InitiatingProcessFileName in~ (\"wscript.exe\", \"cscript.exe\", \"rundll32.exe\", \"powershell.exe\") | project Timestamp, DeviceName, RemoteUrl, RemoteIP, RemotePort, CollectorPath, ScriptInitiated, InitiatingProcessFileName, InitiatingProcessCommandLine | order by ScriptInitiated desc, Timestamp asc Read-only local triage The following PowerShell lists files in the campaign staging and Startup locations and computes their hashes without executing any discovered content. Missing files can reflect cleanup or quarantine and do not prove that a device was unaffected. $paths = @( \"C:\\ProgramData\\zz9911probe\", \"C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\", \"C:\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\" ) foreach ($path in $paths) { if (Test-Path -LiteralPath $path) { Get-ChildItem -LiteralPath $path -File -Recurse -Force | Get-FileHash -Algorithm SHA256 } } MITRE ATT&CK techniques observed Initial Access T1195.002 Compromise Software Supply Chain | Malicious payloads delivered through the diagnostic software updater Execution T1059.005 Visual Basic | Windows Script Host runs the campaign VBScript files T1059.001 PowerShell | Beacon launches a hidden PowerShell helper T1059.003 Windows Command Shell | cmd.exe used for discovery and registry queries Persistence T1547.001 Registry Run Keys / Startup Folder | Scripts and a shortcut written to the all-users Startup folder and launched at sign-in Defense Evasion T1218.011 System Binary Proxy Execution: Rundll32 | Scripts invoke campaign DLLs through rundll32 Credential Access T1555.003 Credentials from Password Stores: Credentials from Web Browsers | Browser credential databases collected; DPAPI key recovery attempted T1555.004 Credentials from Password Stores: Windows Credential Manager | Stored credentials enumerated; credential-store files targeted T1552.001 Unsecured Credentials: Credentials In Files | AWS, Git, netrc, and remote-access configuration files targeted T1552.004 Unsecured Credentials: Private Keys | SSH private keys and selected key files targeted Discovery T1082 System Information Discovery | whoami, ipconfig, and installed-program enumeration T1016 System Network Configuration Discovery | whoami, ipconfig, and installed-program enumeration Collection T1005 Data from Local System | Files copied and staged locally Exfiltration T1048.002 Exfiltration Over Alternative Protocol: Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | Configured HTTPS POST of text and base64-encoded files to a collector Indicators of Compromise (IOCs) File indicators File name SHA-256 Description zzd32.dll b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb x86 browser-key recovery DLL zzd64.dll 0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470 x64 browser-key recovery DLL zz9911_beacon.vbs 07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505 Local collector and existing-PS1 launcher zz9911v9.vbs 030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51 v9 reconnaissance and file uploader zz9911v8.vbs b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd v8 text collector and uploader zz9911v10.vbs 2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606 v10 credential-file collector and uploader zz9911v11.vbs fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf v11 credential and diagnostic-config collector zz9911v13.vbs 7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905 v13 browser and DPAPI-file collector zz9911v12.vbs 9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b v12 developer/cloud and remote-access collector zz9911v14.vbs c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389 v14 VPN and network-config collector zz9911.ps1 9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38 Local PowerShell DPAPI collector zz9911.exe 65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715 Startup launcher for sibling zz9911.ps1 zz9911.lnk 228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47 Startup shortcut targeting zz9911.exe zz9911v9.vbs ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b Earlier v9 VBScript variant zz9911gpo.vbs 682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea GPO-path hive and credential-store collector zz9911.ps1 32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3 Earlier PowerShell payload variant zz9911gpo.vbs 847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf VBScript placed in the Group Policy Startup scripts directory zz9911_beacon.vbs 83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436 Downloader requesting /zz9911b/g.php zz9911_beacon.vbs 1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478 Earlier zz9911_beacon.vbs variant Network indicators Indicator Description hxxps://deutz-diagnose[.]de/zz9911b/c.php Configured text/file collector; also receives download-error reports. hxxps://deutz-diagnose[.]de/zz9911b/b.php Host-identity and downloader-status reporting. hxxps://deutz-diagnose[.]de/zz9911b/p.ps1 PowerShell download location referenced by an early variant. hxxps://deutz-diagnose[.]de/zz9911b/g.php PowerShell download location referenced by another variant. deutz-diagnose[.]de Also hosts the legitimate update service; domain-only matches need context. 85.209.49[.]57 Historical serving IP; hosting context, not a standalone malicious indicator. Host artifacts Artifact Description C:\\ProgramData\\zz9911probe\\ Campaign staging and component directory C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\zz9911* Payloads in the all-users Startup folder (the folder itself is legitimate) C:\\Windows\\SysWOW64\\GroupPolicy\\Machine\\Scripts\\Startup\\ Observed payload placement; check contents and policy registration zz_$COMPUTERNAME_$USERNAME Literal staging directory name caused by a beacon coding defect keys.txt, done10.txt, bk_<user>.txt, zzd_ran.txt Output and marker files referenced in code; presence does not prove successful collection Learn more For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog . To get notified about new publications and to join discussions on social media, follow us on LinkedIn , X (formerly Twitter) , and Bluesky . To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast . Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization. Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender Learn more about securing Copilot Studio agents with Microsoft Defender Evaluate your AI readiness with our latest Zero Trust for AI workshop . Microsoft 365 Copilot AI security documentation How Microsoft discovers and mitigates evolving attacks against AI guardrails Prompt injection protection in Microsoft Defender for Office 365 \u2013 official documentation of the prompt injection protection in Microsoft Defender for Office 365. How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog \u2013 a related example of an AI-era technique observed in email traffic Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog \u2013 feature announcement introducing prompt injection protection in Microsoft Defender for Office 365. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "feed_id": "https://www.microsoft.com/en-us/security/blog/?p=151395",
+      "date": "Tue, 15 Dec 2026 19:15:00 +0000",
+      "detail": "AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path. Understanding the risks agents can introduce to an organization is an important step to preventing security threats. That is the challenge KuppingerCole Analysts examines in its new report, KuppingerCole Analysts Leadership Compass AI-SPM 2026 . Read the KuppingerCole AI-SPM report Within this market, KuppingerCole Analysts names Microsoft a Leader across all four of its Leadership categories: Overall, Product, Innovation, and Market. In the report, the author Mike Small writes: Microsoft earns Overall Leadership through broad AI-SPM functionality combined with distinctive use of its security, identity, data, endpoint, development, and cloud intelligence to discover AI environments and correlate AI-specific risks across technology domains. We believe this reflects where the category is heading: AI posture management that understands AI in the full context of the enterprise it runs in. Why AI security posture management (AI-SPM) is being redefined Early AI security focused on a narrow question: which models and AI services are running, and are they configured correctly? That question still matters, but it no longer describes the risk. When an agent can act on behalf of a user, the real exposure sits in the connections between the agent, the identities it uses, the data it can reach, and the tools it can call. Modern environments introduce complexity across: Models, AI applications, copilots, and agents built on multiple clouds and platforms. Human and non-human identities, including agents acting on behalf of users. Sensitive data in knowledge sources, prompts, responses, and retrieval-augmented generation (RAG) pipelines. Tools, APIs, connectors, and Model Context Protocol (MCP) servers that extend what agents can do. Shadow AI adopted outside of approved processes, from software as a service (SaaS) apps to desktop tools. Organizations now need platforms that can: Discover AI assets and map how they relate to identities, data, and infrastructure. Assess permissions and access paths for agents as carefully as for people. Identify where sensitive data is exposed to AI systems and through AI responses. Use runtime evidence to separate exploitable risk from theoretical findings. Track AI risk against emerging regulations and frameworks.[ What distinguishes leading platforms KuppingerCole Analysts evaluated vendors across a set of AI-specific capability areas, including: AI asset discovery and inventory, including shadow AI. AI identity and access security. AI data security and privacy. AI model security. AI application, agent, and integration security. AI runtime risk assessment. AI governance and compliance. AI security risk assessment and prioritization. Taken together, these themes point to one outcome for customers: the ability to find the AI risks that matter most and act on them with the context needed to reduce exposure. How Microsoft helps organizations manage real AI risk 1. See the full AI estate in context You cannot secure what you cannot see. Microsoft helps organizations discover models, AI applications, agents, MCP servers, and related components. This visibility is not limited to Azure: AI workloads running in Amazon Bedrock and Google Vertex AI are covered as well. Discovery also takes in AI used through SaaS applications and AI apps installed on endpoint devices. To uncover shadow AI, security teams can draw on signals from across cloud, SaaS, network, source code, endpoint, and identity. For example, a security team can see an agent built in Microsoft Foundry alongside the identities and data sources it depends on. What this means: Security teams get a connected view of their AI estate across environments, instead of a list of disconnected assets. Get started with Cloud Security in Microsoft Defender 2. Secure agents and the data they can reach Agents need an identity, clear ownership, and access that fits the task. Microsoft Entra Agent ID and Microsoft Agent 365 give each agent an accountable owner and make its access and lifecycle visible. Organizations can also limit an agent\u2019s permissions separately from those of the person it acts for. Microsoft Purview helps uncover sensitive data that AI systems can reach, whether it sits in RAG knowledge sources or shows up in prompts and responses, so teams can find oversharing before it becomes a disclosure. For example, a team can see that an agent connected to a broadly shared file library can reach payroll data, and narrow that access. What this means: Organizations can give agents the access they need to deliver value, while helping reduce exposure of sensitive data. 3. Prioritize and govern the risks that matter Not every finding deserves the same urgency. Microsoft links AI findings with surrounding context such as identity privileges, access to sensitive data, vulnerabilities, internet exposure, runtime alerts, threat intelligence, and attack paths. Context from Microsoft Defender then helps teams focus first on the risks that can actually be exploited. Agent risk can also inform access controls, so permissions can be restricted as risk changes. To keep up with regulatory and industry frameworks, Microsoft Purview Compliance Manager includes built-in assessments for the EU AI Act, NIST AI Risk Management Framework, ISO/IEC 42001, and ISO/IEC 23894. For example, a publicly exposed inference endpoint with access to sensitive data can be flagged ahead of lower-impact findings, with evidence ready for compliance review. What this means: Security and compliance teams can focus remediation where it reduces the most risk and show progress to leadership and regulators. What this signals for security leaders As agents take on real work inside the business, the criteria for evaluating AI security are changing. Security leaders should now ask: Can we discover AI agents and models across every cloud and SaaS environment we use, including shadow AI? Do we understand which identities our agents use, and can we limit their permissions independently of the people they act for? Can we see which sensitive data our AI systems can reach, and where it may be exposed through prompts and responses? Do our AI findings connect to the identity, data, and threat context our security operations team already uses? Can we show progress against frameworks such as the EU AI Act and NIST AI RMF? Strengthen AI security posture management with Microsoft AI security posture management is no longer just about counting agents. It is about understanding what AI can reach and do across the enterprise and acting on the risks that matter. We believe Microsoft\u2019s recognition as an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 reflects our approach: bringing AI security together with identity, data, cloud, and security operations context. Explore the KuppingerCole Leadership Compass for AI-SPM Explore AI security resources Read the KuppingerCole Analysts Leadership Compass AI-SPM 2026 to see how leading vendors are evaluated and how the category is shifting toward governing AI agents. Explore how Microsoft Security helps secure and govern AI . To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn ( Microsoft Security ) and X ( @MSFTSecurity ) for the latest news and updates on cybersecurity. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "Microsoft Security",
-      "published": "2026-12-14T18:45:07+00:00"
+      "published": "2026-12-15T19:15:00+00:00"
     },
     {
       "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
@@ -47,15 +94,15 @@
       "published": "2026-12-15T15:00:08+00:00"
     },
     {
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "feed_id": "https://unit42.paloaltonetworks.com/?p=191348",
-      "date": "Mon, 14 Dec 2026 23:00:26 +0000",
-      "detail": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "url": "https://securelist.com/python-pickle-exploitation/122317/",
+      "feed_id": "https://kasperskycontenthub.com/securelist/?p=122317",
+      "date": "Wed, 16 Dec 2026 08:00:30 +0000",
+      "detail": "The pickle serialization format is popular with Python developers for good reason. First, pickle is part of Python\u2019s standard library, so developers don\u2019t need to add third-party dependencies, and integrating it into any project is straightforward. It can also serialize virtually any object in a Python application: from simple numbers and strings to complex custom classes, abstract syntax trees, and graphs. That versatility makes pickle useful for quickly saving intermediate results, caching data, and sharing state across processes and machines. Under the hood, pickle uses a stack machine. It writes a sequence of instructions, or operations, to a file. During deserialization, those instructions are executed to reconstruct the original objects in memory. Each instruction specifies an action, such as creating an object, setting a reference, or calling a method. This lets pickle rebuild even Python\u2019s most exotic dynamic constructs without an explicit data schema. But that flexibility and power come with a serious security risk. The instructions in a pickle file can include calls to arbitrary code, which makes loading the file a potential attack vector. An attacker who can plant a malicious pickle file can make the program run an arbitrary Python script and gain access to the file system, the network, or other sensitive resources. That\u2019s why the official Python documentation strongly advises using pickle only in fully trusted environments. In this article, we look at several malicious pickle files we found in the wild. Reverse shells in AI models On Hugging Face, which hosts both large enterprise solutions and models built by individual users, you can find models that look legitimate, but when one is loaded into memory, the pickle module runs a malicious script. The script connects to the attacker\u2019s remote server and turns the victim\u2019s computer into part of a botnet or a tool for harvesting sensitive data and spying. One example is an infected model we found (MD5: 24299F5060A6236FF88AB2057F37CCAE, archive name: star23-baller13.tar.gz ). A brief investigation led us to the model\u2019s author, star23 , on Hugging Face. The model is tiny: it has fewer than 10,000 parameters, most likely filled with random data to mimic a legitimate structure. Like most PyTorch models, it comes as an archive \u2013 in this case, a gzip-compressed TAR file. When we unpacked it, one file stood out: data.pkl . Model structure Python\u2019s built-in pickletools module shows what happens when data.pkl is deserialized: the malicious string is pushed onto the stack first and immediately executed by builtins.exec . Instructions containing the malicious script in data.pkl After extracting and decoding the malicious string, we found that the script connects to 136.243.156.120[:]53252 and passes any commands it receives from that address to a shell, which runs them on the victim\u2019s device. Malicious script found in data.pkl In Unix-like systems, the script opens a socket connection and then uses os.dup2 to redirect all commands from the server directly to the sh shell it starts by calling pty.spawn . In Windows, the script does much the same using the subprocess library and two helper functions, s2p and p2s , which pipe data into the powershell.exe process it launches. A review of the author\u2019s other uploads showed they were similarly infected. Our products detect all of these samples, including the one analyzed above, as Trojan.Python.Agent.gen . Shellcode in PyInstaller files PyInstaller is a practical, widely used tool that turns a standard Python script into a standalone executable. It lets the developer bundle everything the application needs into a single package: not just the source code but also the Python interpreter, all dependencies, and third-party libraries. Companies typically use this tool to package their Python applications for distribution in a more familiar format. As with pickle , though, attackers can use PyInstaller to build malicious executables, where the same method works just as well. A packaged script may hide malicious code, including code in pickle format, that runs automatically at launch and infects the victim\u2019s device. For example, a useful utility or game from an unverified source may turn out to be infected, like the sample (MD5: 78AED7B0705EE345F927D96F0E2C6F81) which we\u2019ll examine next. Unpacking reveals the file cs.pyc , which contains the malicious payload. Sample structure after unpacking The file contains Python bytecode that loads a Base64-encoded pickle object. Decoding and loading a pickle object in bytecode The pickle object itself is decoded with base64.b64decode and loaded with pickle.loads . Once we decode the original pickle string from Base64, we can analyze its instructions with the pickletools module mentioned earlier. Instructions in the loaded pickle object We can see the builtins.exec function and a string containing the malicious payload pushed onto the stack. Decoding the string reveals a script that loads shellcode into the current process\u2019s memory and creates a thread to execute it. The shellcode itself is Base64 -encoded. Final loader script The shellcode downloads the payload from http[:]//125.34.198.147/XYFf and executes it. In addition to samples that store the shellcode directly in the script itself, we found versions that download it from external servers (for example, MD5: AE1B5A9A2AB8EE6CDD4C6F24F1F4105F). Code from the sample that downloads shellcode from external servers The script downloads AES -encrypted, Base64 -encoded shellcode from http[:]//114.116.227.194:10000/1.txt and injects it into the current process\u2019s memory. Pickle-based droppers This group contains pickle files designed primarily to inject and run a malicious payload in process memory, and ultimately infect the system. The payload may be written to disk in advance in encrypted form. In that case, the loader decrypts it at startup and places it in memory. Alternatively, the loader connects to a remote server, retrieves the code, unpacks it, and runs it. Both methods let attackers slip malicious code past traditional file integrity checks. First group: shell scripts in pickle files Samples in this group use os.system to run a shell script that downloads and executes the next stage. These scripts target Linux and don\u2019t pose a threat to Windows systems. One example is a pickle file (MD5: ED16139DACE781005041578AE0D760EF) that can download a shell script in two ways. Pickle file bytecode The script first tries to download the next stage with curl; if that fails, it tries again with Python. The file is downloaded from http[:]//5.78.73.122:81/private/bins.sh, saved as /tmp/.9qi7xr , and executed immediately. Ultimately, the victim\u2019s computer ends up running a crypto miner from the PoeLLM family. Second group: downloading a Python-based second stage This group covers pickle files that use the exec and eval functions to run malicious Python payloads. The sample with MD5 hash F874AA1036DFE0CF6D9968E11943B012 downloads a malicious Python payload from https[:]//eozlys11waso3oz.m.pipedream.net and runs it with eval . Sample bytecode Human-readable version of the payload download code Another sample, with MD5 hash 07B9E2B8BE3BD690683EF0647C3B2034, runs Python code downloaded from https[:]//tog.re/shuuush . Bytecode for this sample The sample with MD5 hash 024165B73797E5231A8802BB3CB96175 downloads an executable (.exe) file from http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai and launches it with subprocess.Popen . Code for this sample Finally, the sample with MD5 hash 46D511A60A1877E1A26684338CF6A3D1 runs Python code downloaded from https[:]//pastebin.com/raw/sVvZph7V. This one is a proof of concept created to demonstrate the execution of potentially malicious code. The payload itself is not malicious. Malicious pickle file statistics for January through November 2026 Month Number of detections triggered on user devices Number of unique malicious pickle files January 198 29 February 1361 154 March 322 50 April 249 66 May 301 36 June 319 81 July 1059 513 August 1747 599 September 469 133 October 536 128 November 1026 288 Our products detect every sample discussed in this article, including those in the statistics, as Trojan.Python.Agent.gen . Conclusion Major language model providers are gradually moving away from pickle in favor of safer formats such as JSON and safetensors. Yet our research shows that pickle is still very much part of attackers\u2019 toolkit for building complex code execution chains. That\u2019s why you need to carefully inspect every pickle file you download from a third-party source. The latest versions of Kaspersky home and business products, such as Kaspersky Premium and Kaspersky Endpoint Security , effectively detect threats in both standalone pickle files and programs packaged with PyInstaller. Indicators of compromise Reverse shells in AI models 24299F5060A6236FF88AB2057F37CCAE 136.243.156.120[:]53252 991B5A9910DD0897672F677135A9EE6E 136.243.156.104[:]24829 129D8504B6C2DCACC2D58AD24183F28E 136.243.156.104[:]27303 F984E24930ED6FB4F94BE93C60C84A48 128.204.218.63[:]61844 D9D8F097970610F8C1CB654F2FA2CDA4 91.185.189.19[:]61844 3F6A7475CCE2DC7D19BC393F4EB86207 192.248.1.167[:]4242 F27B50DE271E886B0AB2EB426144BE4D 192.248.1.167[:]80 EA5927F1D03A5E9CF1F4D140E9987FA1 192.248.1.167[:]4242 Shellcode in PyInstaller files Stored in the executable script 78AED7B0705EE345F927D96F0E2C6F81 http[:]//125.34.198.147/XYFf 1D5A933BD2E5C0FFBAA1BBA5A8085F3A http[:]//10.96.137.135/NVXa A4BE55834E30D708806F414431C8D2A6 http[:]//192.168.230.158/XZt7 CDC3D3710199EAC37EC8711A0B22498D http[:]//192.168.10.141/QrFT Downloaded from external servers AE1B5A9A2AB8EE6CDD4C6F24F1F4105 F http[:]//114.116.227.194:10000/1.txt ACB196B12DA39568E5260B54AA98440E http[:]//114.116.227.194:10000/1.txt AFAA2A54406B645E140A72CC6EDE8FD2 http[:]//47.105.186.146:8080/shell.txt 7A430925EC0A659F10951AB1AFD77267 http[:]//20.239.69.211:8001/test.html 44B8D4C1EC0C96876EB2C88A0E2B746F http[:]//47.112.242.70/code.txt 2B5748D1EE64A2AE2197E6E512EBA7AA http[:]//42.193.97.228/shellcode.txt 8F7F73004A1B6831AC40A18DD8394A7D http[:]//8.140.31.4/a.html 10C50C794103CACDF73E9197DCD21CB3 http[:]//49.234.67.167/d41d8cd98f00b204e9800998ecf8427e.html F11E538C403C773B86B774E06542F846 http[:]//10.26.140.216:80/2.txt 49F1336D3E739947E825DF8DB0031376 http[:]//10.10.10.137:8000/shellcode.bin C498087E04E8D188F659E3AFD4A3B94E http[:]//192.168.206.150/payload.txt Shell scripts in pickle files ED16139DACE781005041578AE0D760EF http[:]//5.78.73.122:81/private/bins.sh 0577DC67598587CB042F3F2E3F4B611D http[:]//43.156.213.200:8899/u6rs/mr3045/cb?m=MARK&calc=42\u00d7101 0 0D3E394A6772D1CE995CF144B253773 http[:]//217.76.63.67:81/private/manager 68F8BF43CF72CDB0EF78EC6B21607B9F http[:]//217.76.63.67:81/private/manager D0171AD9A0A2C3DA0EAA361BE90A53C4 http[:]//217.76.63.67:81/private/manager D227F21791EED8E6C65D206C61897F01 http[:]//217.76.63.67:81/private/manager 23304394A31721B54DB7265C5C53E75F http[:]//155.94.155.111:81/private/manager C2B8A998030188C68CBD3DA27D83BDE4 http[:]//155.94.155.111:81/private/manager Downloading a Python-based second stage F874AA1036DFE0CF6D9968E11943B012 https[:]//eozlys11waso3oz.m.pipedream.net 07B9E2B8BE3BD690683EF0647C3B2034 https[:]//tog.re/shuuush 024165B73797E5231A8802BB3CB96175 http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai 46D511A60A1877E1A26684338CF6A3D1 https[:]//pastebin.com/raw/sVvZph7V",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "Unit 42",
-      "published": "2026-12-14T23:00:26+00:00"
+      "source": "Securelist",
+      "published": "2026-12-16T08:00:30+00:00"
     },
     {
       "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
@@ -69,59 +116,92 @@
       "published": "2026-12-15T08:48:06+00:00"
     },
     {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "date": "Tue, 15 Dec 2026 10:01:11 -0500",
-      "detail": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "date": "Wed, 16 Dec 2026 03:29:14 -0500",
+      "detail": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-15T15:01:11+00:00"
+      "published": "2026-12-16T08:29:14+00:00"
     },
     {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "date": "Tue, 15 Dec 2026 06:14:19 -0500",
-      "detail": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "date": "Wed, 16 Dec 2026 02:19:18 -0500",
+      "detail": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-15T11:14:19+00:00"
+      "published": "2026-12-16T07:19:18+00:00"
     },
     {
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "date": "Tue, 15 Dec 2026 04:54:27 -0500",
-      "detail": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "date": "Tue, 15 Dec 2026 15:53:52 -0500",
+      "detail": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-15T09:54:27+00:00"
+      "published": "2026-12-15T20:53:52+00:00"
     },
     {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "date": "Tue, 15 Dec 2026 03:55:30 -0500",
-      "detail": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "date": "Tue, 15 Dec 2026 15:00:03 -0500",
+      "detail": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-15T08:55:30+00:00"
+      "published": "2026-12-15T20:00:03+00:00"
     },
     {
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "date": "Tue, 15 Dec 2026 03:47:51 -0500",
-      "detail": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "date": "Tue, 15 Dec 2026 11:18:25 -0500",
+      "detail": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-15T08:47:51+00:00"
+      "published": "2026-12-15T16:18:25+00:00"
+    },
+    {
+      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+      "feed_id": "https://www.securityweek.com/?p=51515",
+      "date": "Wed, 16 Dec 2026 08:18:44 +0000",
+      "detail": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-16T08:18:44+00:00"
+    },
+    {
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "feed_id": "https://www.securityweek.com/?p=51509",
+      "date": "Tue, 15 Dec 2026 17:26:33 +0000",
+      "detail": "Doppel\u2019s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-15T17:26:33+00:00"
+    },
+    {
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "feed_id": "https://www.securityweek.com/?p=51507",
+      "date": "Tue, 15 Dec 2026 16:32:56 +0000",
+      "detail": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-15T16:32:56+00:00"
     },
     {
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
@@ -146,155 +226,122 @@
       "published": "2026-12-15T13:19:29+00:00"
     },
     {
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "feed_id": "https://www.securityweek.com/?p=51499",
-      "date": "Tue, 15 Dec 2026 12:54:33 +0000",
-      "detail": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-15T12:54:33+00:00"
-    },
-    {
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-      "feed_id": "https://www.securityweek.com/?p=51497",
-      "date": "Tue, 15 Dec 2026 12:28:46 +0000",
-      "detail": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-15T12:28:46+00:00"
-    },
-    {
-      "title": "Webinar Today: Testing and Verifying AI Agents",
-      "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-      "feed_id": "https://www.securityweek.com/?p=51482",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "detail": "From Policy to Proof: Inside Legora\u2019s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "ABB interieurs By rhysida",
+      "title": "Aereo Leste By rhysida",
       "url": "https://www.ransomlook.io//group/rhysida",
-      "feed_id": "fe8e701ed404f3928e435677322f2c92e0f78940f723e264a2dc2ce0640117ca",
-      "date": "Tue, 15 Dec 2026 15:15:56 GMT",
-      "detail": "ABB interieurs More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "7714d5106eb8b79800bdefc3db3516a7ac3376ff4a7cfd2f6b3b0b088610db5f",
+      "date": "Wed, 16 Dec 2026 08:15:37 GMT",
+      "detail": "Aereo Leste 1,172,362 files, 639.49 GB- 48 employee files: ID card, CPF, driving licence, work card, PIS, address, phone, bank account, family data, relatives' death certificates.- Medical records: occupational health exams (ASO) with lab results (glucose, cholesterol), NR-06/NR-22 training certificates.- Payslips, time sheets, PPE issue sheets, income-tax dependant forms.- Contracts with Vale, Suzano, VLI, Hydro, Della Volpe, Tramontina.- Customer database of 32,668 records with CPF, birth date, mother's name, phone, e-mail and 21 web portal passwords.- 7 bank accounts with balances, ROADCARD/PAMCARD fuel cards.- Management's personal files: 44,676 photos and videos (71.9 GB), personal medical archives, personal credit card statements.- Digital certificate password 'associacao' in a plain text file.- 2,732 unindexed scans in DOCUMENTOS DIGITALIZADOS. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-15T15:15:56+00:00"
+      "published": "2026-12-16T08:15:37+00:00"
     },
     {
-      "title": "PSK Holding Group Co., Ltd By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "4174bd07afb7d554a2fb07ee86eee053a8642f5d9660d46591da1734c6dac4b8",
-      "date": "Tue, 15 Dec 2026 15:15:53 GMT",
-      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "cc***l.com By everstake",
+      "url": "https://www.ransomlook.io//group/everstake",
+      "feed_id": "ff7b012854d5bf48b1da55b929c190edb4fbd0fdc51759eecc832b4208f25ae4",
+      "date": "Wed, 16 Dec 2026 08:15:12 GMT",
+      "detail": "Category: Finance | Size: 349.04 GB | Release: 2026-12-25T12:12:00+00:00 | Status: Scheduled Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-15T15:15:53+00:00"
+      "published": "2026-12-16T08:15:12+00:00"
     },
     {
-      "title": "State of Alberta [UPDATE] By azur group",
-      "url": "https://www.ransomlook.io//group/azur%20group",
-      "feed_id": "78b811b0206d50cf56c449cffe46115605e95f4fd857c1c5d149d727dc21f8a3",
-      "date": "Tue, 15 Dec 2026 14:15:15 GMT",
-      "detail": "Status: leaked Size: 523GB State of Alberta Our Twitter : https://x.com/azur1337 LEAKED - Wildfire data (FIRE_PROD): fires, incidents, operations, weather - HR & Finance (PII): employees, earnings, invoices - Azure Storage: 26 accounts, 415 GB - Aviation: aircraft, contracts, vendors - Databases: Oracle + SQL Server - Source: GitHub backup + scripts - Total: 523 GB The Government of Alberta (alberta.ca) is the provincial government of Alberta, Canada, responsible for public administration, healthcare, education, infrastructure, natural resource management, wildfire management, and emergency services. Alberta has a population of approximately 5.1 million residents as of July 2026, making it Canada's fourth most populous province. Its capital is Edmonton, and its largest city is Calgary. The province is a major economic hub, with key industries including oil and gas, agriculture, forestry, technology, and manufacturing. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "C.R. Laurence Co., Inc. By vortex",
+      "url": "https://www.ransomlook.io//group/vortex",
+      "feed_id": "d5fd458ec5a617541794c1d826e9b6d014acf8a0401ae7f20584b20daeae6428",
+      "date": "Wed, 16 Dec 2026 07:14:42 GMT",
+      "detail": "Deadline: 2026-12-19 05:54:50 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-15T14:15:15+00:00"
+      "published": "2026-12-16T07:14:42+00:00"
     },
     {
-      "title": "Mineracao Santa Edwiges Extracao E Britamento Ltda By bavacai",
-      "url": "https://www.ransomlook.io//group/bavacai",
-      "feed_id": "7bc94fbc9c672082151474107cfd2843a81a3b7b2b2757af666d5bfe6054c7b3",
-      "date": "Tue, 15 Dec 2026 12:15:23 GMT",
-      "detail": "Data is being prepared for publication. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "BIONIQ HEALTH By tempest",
+      "url": "https://www.ransomlook.io//group/tempest",
+      "feed_id": "bd59066fb248e2cc18ca7452703d2ce925e7bf06c53d4c776bca156f9baf1de2",
+      "date": "Wed, 16 Dec 2026 05:12:34 GMT",
+      "detail": "Twenty-nine AWS S3 buckets exfiltrated from their CDN estate. The payload: four Shopify customer exports staged as test fixtures on a public bucket \u2014 names, emails, 46,677 cleartext phone numbers, street addresses for 25,469 households, spend history across 39,970 orders, and per-customer marketing consent registers. Also recovered: production partner-API credentials compiled into browser-shipped JavaScript, verified live against partner systems at time of writing. The negotiation deadline passed without contact. The file is pending leak; samples and download link will be populated when it goes public. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-15T12:15:23+00:00"
+      "published": "2026-12-16T05:12:34+00:00"
     },
     {
-      "title": "Fives Group By takahashi",
-      "url": "https://www.ransomlook.io//group/takahashi",
-      "feed_id": "e160594be04ba2655e183167412c404aec078fa2e86a816e34fcc0fcc68e3985",
-      "date": "Tue, 15 Dec 2026 11:15:38 GMT",
-      "detail": "9,660 project documents \u00b7 2.9 GB \u00b7 7,592 marked confidential \u00b7 1,893 POs and quotes \u00b7 EUR 15.78M itemized \u00b7 sample public Full publication: 2027-01-04T08:35:07Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "LUNDBECK (H. LUNDBECK A/S) By tempest",
+      "url": "https://www.ransomlook.io//group/tempest",
+      "feed_id": "81dd068ee684cc0d71f53ea2165b5f6d52c5212277635d84e4c130249ae2dd5e",
+      "date": "Wed, 16 Dec 2026 05:12:00 GMT",
+      "detail": "Azure Storage export from a Danish CNS-pharma house: 647 files including 620 SQL Server BACPAC backups that collapse to 23 unique logical databases behind drug-brand sites (Cipralex, Ebixa, Brintellix, Selincro) and lundbeck.com. Inside: ASP.NET membership data with 18 plaintext signup passwords, 71 password-hash rows for Lundbeck/NNIT/Vertic/Jayway identities, 31 Azure site-restricted tokens, and 182 forms-auth cookies; ELMAH error logs exposing internal hostnames; 962 publication records and 127 sponsorship/grant rows. Plus four virtual disk images \u2014 one an internet-facing Git server holding a deleted repo named vortioxitine.git \u2014 and 15 TeamCity deployment packages. No patient, trial, or card data. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-15T11:15:38+00:00"
+      "published": "2026-12-16T05:12:00+00:00"
     },
     {
-      "title": "ABB interieurs (rhysida)",
+      "title": "rt******ie.ru (Gorgona)",
+      "url": "https://cti.fyi/groups/Gorgona.html",
+      "feed_id": "175e4d8134df29508e3b1e9efca2beeb",
+      "date": "Wed, 16 Dec 2026 08:10:27 +0000",
+      "detail": "Threat Syndicate: Gorgona Claimed Victim: rt******ie.ru Date Discovered: 2026-12-16 08:10:27.330903 Post URL: http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion/#rt-ie-ru Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-16T08:10:27+00:00"
+    },
+    {
+      "title": "ccHidden namel.com (everstake)",
+      "url": "https://cti.fyi/groups/everstake.html",
+      "feed_id": "5432fc16999a046e0fd3a7229d4af1d9",
+      "date": "Wed, 16 Dec 2026 07:09:11 +0000",
+      "detail": "Threat Syndicate: everstake Claimed Victim: ccHidden namel.com Date Discovered: 2026-12-16 07:09:11.059396 Post URL: http://everstakewfma6sxdpshoq4ebtnqamsxnajrtzu2cflai77kfup5kzyd.onion/about/announcement/72e2ad84-8d92-4c6a-aa1b-17e41bae30c7 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-16T07:09:11+00:00"
+    },
+    {
+      "title": "Aereo Leste (rhysida)",
       "url": "https://cti.fyi/groups/rhysida.html",
-      "feed_id": "9066392046f099e9c9669197178cf6ea",
-      "date": "Tue, 15 Dec 2026 14:05:44 +0000",
-      "detail": "Threat Syndicate: rhysida Claimed Victim: ABB interieurs Date Discovered: 2026-12-15 14:05:44.049824 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#abb-interieurs Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "0af26cc5a5f25b3b7cff7afef22082ca",
+      "date": "Wed, 16 Dec 2026 07:05:25 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: Aereo Leste Date Discovered: 2026-12-16 07:05:25.438637 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#aereo-leste Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-15T14:05:44+00:00"
+      "published": "2026-12-16T07:05:25+00:00"
     },
     {
-      "title": "Philippine grocery business (soul)",
-      "url": "https://cti.fyi/groups/soul.html",
-      "feed_id": "bd182158d7c86aa35c46f10456ca5944",
-      "date": "Tue, 15 Dec 2026 14:05:00 +0000",
-      "detail": "Threat Syndicate: soul Claimed Victim: Philippine grocery business Date Published: 2026-12-15 14:05:00 Date Discovered: 2026-12-13 14:08:27.028182 Post URL: http://codice-ledger.io/#philippine-grocery-business Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "C.R. Laurence Co., Inc. (Vortex)",
+      "url": "https://cti.fyi/groups/Vortex.html",
+      "feed_id": "ccb0b8b0c5e10cbc48e26e5b2232f0f1",
+      "date": "Wed, 16 Dec 2026 06:08:13 +0000",
+      "detail": "Threat Syndicate: Vortex Claimed Victim: C.R. Laurence Co., Inc. Date Discovered: 2026-12-16 06:08:13.948931 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/60 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-15T14:05:00+00:00"
+      "published": "2026-12-16T06:08:13+00:00"
     },
     {
-      "title": "State of Alberta [UPDATE] (azur)",
-      "url": "https://cti.fyi/groups/azur.html",
-      "feed_id": "33f8b345077b3e843b8e3e7930995be4",
-      "date": "Tue, 15 Dec 2026 13:10:39 +0000",
-      "detail": "Threat Syndicate: azur Claimed Victim: State of Alberta [UPDATE] Date Discovered: 2026-12-15 13:10:39.219441 Post URL: http://azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion/#state-of-alberta-update Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Wi____ L__ F___ (Sub-Rosa)",
+      "url": "https://cti.fyi/groups/Sub-Rosa.html",
+      "feed_id": "f1e9c02f5c76a980f4331e8d98a754c3",
+      "date": "Wed, 16 Dec 2026 04:08:52 +0000",
+      "detail": "Threat Syndicate: Sub-Rosa Claimed Victim: Wi____ L__ F___ Date Discovered: 2026-12-16 04:08:52.704634 Post URL: http://rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion/#wi____-l__-f___ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-15T13:10:39+00:00"
-    },
-    {
-      "title": "Emaar Properties P.J.S.C. www.emaar.ae (OBSOFT)",
-      "url": "https://cti.fyi/groups/OBSOFT.html",
-      "feed_id": "d1c09af1e6cfc947f92c81ba4fe242d3",
-      "date": "Tue, 15 Dec 2026 09:00:00 +0000",
-      "detail": "Threat Syndicate: OBSOFT Claimed Victim: Emaar Properties P.J.S.C. www.emaar.ae Date Published: 2026-12-15 09:00:00 Date Updated (Revisited): 2026-12-15 10:08:04 Date Discovered: 2026-12-10 09:07:52.426040 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/njwhoeqjvklzqtfqbnkhkdxytmkmju Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
-      "title": "Farah & Farah (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "b8b789fef4eeb4a08c615f95ec9da7ac",
-      "date": "Tue, 15 Dec 2026 07:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Farah & Farah Date Published: 2026-12-15 07:00:00 Date Updated (Revisited): 2026-12-15 09:09:07 Date Discovered: 2026-12-10 18:09:20.840600 Post URL: https://2027-dataleaks.at/leak/farah Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-15T07:00:00+00:00"
+      "published": "2026-12-16T04:08:52+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -307,8 +354,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 3,
+      "shown": 3,
       "undated": 0
     },
     {
@@ -335,15 +382,15 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
       "source": "Securelist",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -363,28 +410,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 10,
+      "recent": 11,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 8,
+      "recent": 10,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 29,
+      "recent": 49,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 13,
+      "recent": 22,
       "shown": 5,
       "undated": 0
     }
