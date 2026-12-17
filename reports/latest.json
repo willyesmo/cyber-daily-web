@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T17:58:14.752504+00:00",
+  "generated": "2026-12-17T22:17:59.088166+00:00",
   "hours": 24,
   "items": [
     {
@@ -34,6 +34,24 @@
         "Fecha l\u00edmite indicada por CISA": "2026-12-20",
         "Uso conocido en ransomware": "Unknown",
         "Notas de CISA": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146",
+      "date": "2026-12-17",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Ping Identity",
+        "Producto": "PingAM",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-20",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
       },
       "source": "CISA KEV",
       "published": "2026-12-17T00:00:00+00:00"
@@ -75,24 +93,6 @@
       "published": "2026-12-16T00:00:00+00:00"
     },
     {
-      "title": "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157",
-      "date": "2026-12-16",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Google",
-        "Producto": "Chromium",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-30",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-16T00:00:00+00:00"
-    },
-    {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
       "url": "https://isc.sans.edu/diary/rss/33596",
       "feed_id": "https://isc.sans.edu/diary/rss/33596",
@@ -115,6 +115,17 @@
       "published": "2026-12-17T02:55:12+00:00"
     },
     {
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "feed_id": "6b22e889e2616f0001e49f84",
+      "date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "detail": "Whooooweeeee! What a heck of a past 60 days. NemesIIS , am I right? Or was it PHP2Shell ? Terminal2Shell ? IIS2Bleed ? I can\u2019t keep them straight anymore, even the joke websites, and odds are most you can\u2019t either. This is our new normal. The Known Exploited Vulnerability (KEV) database, published by CISA, tracks CVEs that have been weaponized and are doing damage. As of writing this, CISA's KEV catalog has reached 1,826 entries, and 342 of them were added in 2026. That's up roughly 40% (!!!) from 2025's 245 and it\u2019s the biggest year since the catalog's 2022 launch backfill. And the year isn\u2019t even over yet. My bet is we hit 360. The tempo and severity of our new world has forced me to conclude that there are two classes of consumers as it comes to patching and change management in IT: The Quick and the Dead. The game has changed, and businesses that don\u2019t want to see themselves on a ransomware cartel site are going to be forced to adapt or see agentic offensive framework (AOF)-assisted spray-and-pray attacks ruin them. Business-critical systems that can\u2019t go offline without cogent recovery and failover are real issues, and no one wants to eat the risk if a patch fails or causes instability. I get it. Consider the alternative: Your 30 day critical patching window is now short by about 29 days, 23 hours. In many ways this was always the case. We knew that patches are reversed, and the vulnerability is discovered and weaponized super fast. What\u2019s changed is the speed and scale, and that\u2019s all thanks to AI and the advent and adoption of AOFs. The amount of damage you can do at scale and in parallel is the new frontier for adversaries. Sucks, doesn\u2019t it? If you want to hold your finger up in the air and test the winds of change, go look at the current market for retainers in incident response. They are booked up in a way never seen before across every shop and vendor. Many are not accepting new customers ! The absolute volume here is stupendous and unprecedented, and I hate to say it, but this is our new normal. Speaking of new normal \u2014 let\u2019s take a moment to give a shout out to our DFIR responders out there. Look after your mental health and look after each other. This is peak burnout territory, so make sure you\u2019re working with your teams and leadership to rotate your work exposure and dosage. The superlative human Matt Linton , who runs DFIR for Mandiant/Google, published an outstanding survey measuring burnout. Matt is a volunteer firefighter, incident responder, and a very experienced IR professional. He understands trauma, burnout, and the high cost of this work to people. Read the blog post. We, as an industry, are running really hot for burnout, and he has the data to prove it. When this crisis is over, and it eventually must be, there will others hurt by this. Not just the victims, but the helpers. We must look after each other. It\u2019s the only way we all make it. This is our last newsletter of 2026, so we\u2019ll see you in the new year, friends! The one big thing Talos' latest podcast episode highlights the rapid escalation of agentic offensive frameworks (AOFs) like ARTEX and CyberStrikeAI. In recent Talos Incident Response engagements, guests Yuri Kramarz and Craig Jackson have seen these tools operate around the clock to scan networks, identify vulnerabilities, and harvest credentials at unprecedented speeds. By automating the discovery of basic security gaps, these frameworks allow threat actors to establish footholds and move laterally before human defenders even realize what hit them. Why do I care? These tools actively hunt for systems lacking endpoint detection and response (EDR) coverage, deliberately establishing footholds in your network's blind spots to evade detection. Furthermore, they completely upend traditional behavioral detection methodologies. Unlike human adversaries who rely on predictable habits and playbooks, AOFs exhibit erratic and illogical behaviors, like executing the same command a dozen times in a single second. So now what? Defenders need to get back to basics and make attackers waste their compute tokens on robust cyber hygiene. Start by drastically reducing your attack surface by auditing exposed IP spaces, shutting down forgotten legacy applications, and locking down credential management, including SSH keys. Ensure your EDR deployment is as close to 100 percent as possible and harden those connectors so AI tools cannot easily disable them. Finally, update your tabletop exercises to account for the human toll of fighting a 24/7 automated adversary and start integrating AI into your own defensive workflows. Listen to the Talos Takes episode for more intel from the defenders who are facing AOF incidents every day. Top security headlines of the week Multiple ransomware groups hit Microsoft NemesIIS vulnerability Microsoft shared threat intelligence about active exploitation of the vulnerability Friday. Ransomware groups quickly entered the fray and are targeting vulnerable servers at scale. ( Cybersecurity Dive ) AI-powered attack hijacked DEUTZ SerDia updates to push infostealer Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. ( Bleeping Computer ) CISA: Ransomware gangs now exploiting VMware auth bypass flaw Tracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access. ( Bleeping Computer ) Akira ransomware disrupted, bulletproof hosting provider arrested On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania, under an arrest warrant issued by Swiss authorities. ( SecurityWeek ) Researchers found that video games like Tetris can hinder AI cyber attacks Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: old-school video games like Tetris, Space Invaders, and Frogger. ( TechCrunch ) Can\u2019t get enough Talos? Bridging PR and cyber research with Blake Thompson Heuer What does it take to manage public relations for one of the world's most trusted threat intelligence teams? Blake shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for media, and why trust is the most important currency in the digital age. Microsoft releases update to address CVE-2026-105519 Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026. Upcoming events where you can find Talos JSAC2027 (Jan. 19 \u2013 22) Tokyo, Japan Insomni\u2019hack (Feb. 1 \u2013 5) Lausanne, Switzerland Cisco Live London (Feb. 8 \u2013 12) London, U.K. Most prevalent malware files from Talos telemetry over the past week SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe Detection Name: W32.9F1F11A708-100.SBX.TG** SHA256: d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 MD5: 76edd44575108623a4c445c03f8c8786 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 Example Filename: tacticalrmm.exe Detection Name: W32.Attribute.29nb.1201 SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: AAct.exe Detection Name: W32.FED979F93B-95.SBX.TG** SHA256: 9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f MD5: 38de5b216c33833af710e88f7f64fc98 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f Example Filename: SECOH-QAD.exe Detection Name: W32.9896A6FCB9-95.SBX.TG SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Cisco Talos",
+      "published": "2026-12-17T19:00:00+00:00"
+    },
+    {
       "title": "The Future of OAuth Threats",
       "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
       "feed_id": "https://unit42.paloaltonetworks.com/?p=191068",
@@ -135,6 +146,28 @@
       "kind": "Research / advisory",
       "source": "Securelist",
       "published": "2026-12-17T14:28:47+00:00"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "date": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "detail": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T20:19:23+00:00"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "date": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "detail": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T19:24:00+00:00"
     },
     {
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -170,26 +203,15 @@
       "published": "2026-12-17T15:29:51+00:00"
     },
     {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "date": "Thu, 17 Dec 2026 10:01:11 -0500",
-      "detail": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "feed_id": "https://www.securityweek.com/?p=51571",
+      "date": "Thu, 17 Dec 2026 18:35:51 +0000",
+      "detail": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T15:01:11+00:00"
-    },
-    {
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "date": "Thu, 17 Dec 2026 09:27:54 -0500",
-      "detail": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T14:27:54+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-17T18:35:51+00:00"
     },
     {
       "title": "Redis Development Systems Hacked, Customer Data Exposed",
@@ -236,132 +258,121 @@
       "published": "2026-12-17T10:54:33+00:00"
     },
     {
-      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-      "feed_id": "https://www.securityweek.com/?p=51558",
-      "date": "Thu, 17 Dec 2026 10:37:49 +0000",
-      "detail": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-17T10:37:49+00:00"
-    },
-    {
-      "title": "Prima Assicurazioni By n0n",
-      "url": "https://www.ransomlook.io//group/n0n",
-      "feed_id": "38d5ab7a3f826ab2d31acafde05c30b9d41f28c924b7081a3adf0ab8d5a508a4",
-      "date": "Thu, 17 Dec 2026 17:15:49 GMT",
-      "detail": "direct insurance \u00b7 Italy Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-17T17:15:49+00:00"
-    },
-    {
-      "title": "PWX Solutions By morpheus",
-      "url": "https://www.ransomlook.io//group/morpheus",
-      "feed_id": "b2b8819f23e39eeb77b901b3aded17af23e6ed7936190bfaf4eb95fe873a77dc",
-      "date": "Thu, 17 Dec 2026 17:15:47 GMT",
-      "detail": "Website : pwxsolutions.com Revenue : $15.1 Million PWX Solutions is a digital optimization firm specializing in the redesign and enhancement of online subscription and order management platforms for media and publishing companies. The firm works with clients to streamline customer acquisition and retention by transforming fragmented, multi-page order experiences into consolidated, user-friendly digital storefronts that clearly communicate offer benefits and reduce friction in the purchase journey. Featured Client & Brand Logos Publishing & Media Conglomerates: Cond\u00e9 Nast, Bonnier Corporation, Mansueto Ventures, Sandow Lifestyle, Fashion & Culture: Vogue, GQ, Vanity Fair, The New Yorker, Wired, Rolling Stone, Billboard, Time, Harper's Bazaar, Elle, Esquire, Cosmopolitan, Allure, W Magazine Home, Food & Design: Architectural Digest (AD), House Beautiful, Veranda, Country Living, Dwell, Sunset, Bon App\u00e9tit, America's Test Kitchen (ATK), Bake from Scratch, Southern Cast Iron, Louisiana Cookin', HGTV Magazine, Food Network Magazine Business, Science & Health: Forbes, Entrepreneur, National Geographic, Popular Science, Popular Mechanics, Scientific American, Men's Health, Women's Health, Prevention, Runner's World, Bicycling Sports, Automotive & Special Interest: Sports Illustrated, Golf Digest, Car and Driver, Road & Track, Town & Country, Good Housekeeping, Woman's Day, Yankee, The Old Farmer's Almanac, CBS Watch! The volume of retrieved data is 720 GB Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-17T17:15:47+00:00"
-    },
-    {
-      "title": "Gateway Medical Associates By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "33e40407594ed6c6046f6a66ebcb10e3fb62a60a708c27c3eba95cb7c7278935",
-      "date": "Thu, 17 Dec 2026 17:15:23 GMT",
-      "detail": "Hospitals & Physicians Clinics Website: gatewaydoctors.com Stolen data: 31 gb Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-17T17:15:23+00:00"
-    },
-    {
-      "title": "Signal Craft Technologies By qilin",
+      "title": "Paycheck Advance By qilin",
       "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "9eca3792ab94e4a56b604d8dfa0df551cd8a33fd572d5820fd80ae1288a32471",
-      "date": "Thu, 17 Dec 2026 16:15:17 GMT",
-      "detail": "Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "55e40a51e34f52a1a05880f1ad04454e7141d02a47e68bbfa67538efa0109492",
+      "date": "Thu, 17 Dec 2026 22:04:54 GMT",
+      "detail": "Banking Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-17T16:15:17+00:00"
+      "published": "2026-12-17T22:04:54+00:00"
     },
     {
-      "title": "Digitec Galaxus By syntax",
-      "url": "https://www.ransomlook.io//group/syntax",
-      "feed_id": "7e8b04d1bbb755fe47117c0cea3beb88249012ea5d602a814d3c96a1593fe1d9",
-      "date": "Thu, 17 Dec 2026 15:14:35 GMT",
-      "detail": "a Swiss online store specializing in electronics, computers, and other tech products. Status: Live Size: 34 MB Records: 450k+ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Hallcon By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "4e1194a1ee1551c15c831ddd3723e72f1d9a23bc90001e103b2e035e43b3e1cb",
+      "date": "Thu, 17 Dec 2026 22:04:53 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-17T15:14:35+00:00"
+      "published": "2026-12-17T22:04:53+00:00"
     },
     {
-      "title": "Union Gap School District (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "ff125e48f16d233f0019633deba62e72",
-      "date": "Thu, 17 Dec 2026 17:10:15 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: Union Gap School District Date Discovered: 2026-12-17 17:10:15.827794 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af951e3328520c24a0dcd19 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "MTW Solutions By play",
+      "url": "https://www.ransomlook.io//group/play",
+      "feed_id": "41ecd0e3cc10a82bfeec6932604c515ba2b616c73a056fd1ec5f3f21faeba773",
+      "date": "Thu, 17 Dec 2026 22:04:52 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:52+00:00"
+    },
+    {
+      "title": "Tridus By play",
+      "url": "https://www.ransomlook.io//group/play",
+      "feed_id": "b17eda96b7f116fa64c321ddc2f1e2513c0c55062c4ab06f330bdcdcd4f3cf39",
+      "date": "Thu, 17 Dec 2026 22:04:51 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:51+00:00"
+    },
+    {
+      "title": "eGain By play",
+      "url": "https://www.ransomlook.io//group/play",
+      "feed_id": "cddf9988952165d9b17fa10a6c70211f5ce60c9e63de21273cab687cef063700",
+      "date": "Thu, 17 Dec 2026 22:04:50 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:50+00:00"
+    },
+    {
+      "title": "ShipMonk (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "73f856e78ae6d0722f214e9431cfa4a8",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: ShipMonk Date Published: 2026-12-17 21:13:00 Date Updated (Revisited): 2026-12-17 22:07:54 Date Discovered: 2026-12-07 04:06:04.668668 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/shipmonk Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-17T17:10:15+00:00"
+      "published": "2026-12-17T21:13:00+00:00"
     },
     {
-      "title": "Toronto Metropolitan University (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "8c7132a047bb7f13cfc9169b5df2d19c",
-      "date": "Thu, 17 Dec 2026 16:11:00 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: Toronto Metropolitan University Date Published: 2026-12-17 16:11:00 Date Discovered: 2026-12-02 17:09:45.184837 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af247c6f5049d2bf0ce55f2 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Bain Capital (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "cf1f1b9ccc41163bca4dca5e75635f0b",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Bain Capital Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/bain-capital Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-17T16:11:00+00:00"
+      "published": "2026-12-17T21:13:00+00:00"
     },
     {
-      "title": "Gateway Medical Associates (Booba Project)",
-      "url": "https://cti.fyi/groups/Booba Project.html",
-      "feed_id": "771aee59f1bd6c471b35099367ec727f",
-      "date": "Thu, 17 Dec 2026 15:57:22 +0000",
-      "detail": "Threat Syndicate: Booba Project Claimed Victim: Gateway Medical Associates Date Published: 2026-12-17 15:57:22 Date Discovered: 2026-12-17 16:07:31.746343 Post URL: http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/#gateway-medical-associates Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Chainstack (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "39fcbcab0bfee0ea4ff8926182a93fee",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Chainstack Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/chainstack Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-17T15:57:22+00:00"
+      "published": "2026-12-17T21:13:00+00:00"
     },
     {
-      "title": "Vision Products (AiLock)",
-      "url": "https://cti.fyi/groups/AiLock.html",
-      "feed_id": "7bc49578461c5231aa45d777913d45a3",
-      "date": "Thu, 17 Dec 2026 13:02:27 +0000",
-      "detail": "Threat Syndicate: AiLock Claimed Victim: Vision Products Date Discovered: 2026-12-17 13:02:27.599301 Post URL: http://dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion/#vision-products Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "eToro (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "978bc62fd34031ae0a170542a8e28bf6",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: eToro Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/etoro Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-17T13:02:27+00:00"
+      "published": "2026-12-17T21:13:00+00:00"
     },
     {
-      "title": "LanzaTech (AiLock)",
-      "url": "https://cti.fyi/groups/AiLock.html",
-      "feed_id": "712207740edffaa63d21722ea5fcb952",
-      "date": "Thu, 17 Dec 2026 13:02:27 +0000",
-      "detail": "Threat Syndicate: AiLock Claimed Victim: LanzaTech Date Discovered: 2026-12-17 13:02:27.599301 Post URL: http://dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion/#lanzatech Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blackstone (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "250a5624495e2a57336c30449acc4d37",
+      "date": "Thu, 17 Dec 2026 21:12:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Blackstone Date Published: 2026-12-17 21:12:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/blackstone Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-17T13:02:27+00:00"
+      "published": "2026-12-17T21:12:00+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 24,
+      "recent": 25,
       "shown": 5,
       "undated": 0
     },
@@ -382,8 +393,8 @@
     {
       "source": "Cisco Talos",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
@@ -431,21 +442,21 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 15,
+      "recent": 13,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 6,
+      "recent": 7,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 49,
+      "recent": 50,
       "shown": 5,
       "undated": 0
     },

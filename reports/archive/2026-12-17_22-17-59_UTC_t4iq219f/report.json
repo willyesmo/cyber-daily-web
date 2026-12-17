@@ -1,0 +1,471 @@
+{
+  "generated": "2026-12-17T22:17:59.088166+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754",
+      "date": "2026-12-17",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Barracuda Networks",
+        "Producto": "Email Security Gateway (ESG)",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-20",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269",
+      "date": "2026-12-17",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Drupal",
+        "Producto": "Core",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-20",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146",
+      "date": "2026-12-17",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Ping Identity",
+        "Producto": "PingAM",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-20",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793",
+      "date": "2026-12-16",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Apple",
+        "Producto": "Multiple Products",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-19",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771",
+      "date": "2026-12-16",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Apple",
+        "Producto": "Multiple Products",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-19",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "feed_id": "https://isc.sans.edu/diary/rss/33596",
+      "date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "detail": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-17T11:41:08+00:00"
+    },
+    {
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "feed_id": "https://isc.sans.edu/diary/rss/33634",
+      "date": "Thu, 17 Dec 2026 02:55:12 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-17T02:55:12+00:00"
+    },
+    {
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "feed_id": "6b22e889e2616f0001e49f84",
+      "date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "detail": "Whooooweeeee! What a heck of a past 60 days. NemesIIS , am I right? Or was it PHP2Shell ? Terminal2Shell ? IIS2Bleed ? I can\u2019t keep them straight anymore, even the joke websites, and odds are most you can\u2019t either. This is our new normal. The Known Exploited Vulnerability (KEV) database, published by CISA, tracks CVEs that have been weaponized and are doing damage. As of writing this, CISA's KEV catalog has reached 1,826 entries, and 342 of them were added in 2026. That's up roughly 40% (!!!) from 2025's 245 and it\u2019s the biggest year since the catalog's 2022 launch backfill. And the year isn\u2019t even over yet. My bet is we hit 360. The tempo and severity of our new world has forced me to conclude that there are two classes of consumers as it comes to patching and change management in IT: The Quick and the Dead. The game has changed, and businesses that don\u2019t want to see themselves on a ransomware cartel site are going to be forced to adapt or see agentic offensive framework (AOF)-assisted spray-and-pray attacks ruin them. Business-critical systems that can\u2019t go offline without cogent recovery and failover are real issues, and no one wants to eat the risk if a patch fails or causes instability. I get it. Consider the alternative: Your 30 day critical patching window is now short by about 29 days, 23 hours. In many ways this was always the case. We knew that patches are reversed, and the vulnerability is discovered and weaponized super fast. What\u2019s changed is the speed and scale, and that\u2019s all thanks to AI and the advent and adoption of AOFs. The amount of damage you can do at scale and in parallel is the new frontier for adversaries. Sucks, doesn\u2019t it? If you want to hold your finger up in the air and test the winds of change, go look at the current market for retainers in incident response. They are booked up in a way never seen before across every shop and vendor. Many are not accepting new customers ! The absolute volume here is stupendous and unprecedented, and I hate to say it, but this is our new normal. Speaking of new normal \u2014 let\u2019s take a moment to give a shout out to our DFIR responders out there. Look after your mental health and look after each other. This is peak burnout territory, so make sure you\u2019re working with your teams and leadership to rotate your work exposure and dosage. The superlative human Matt Linton , who runs DFIR for Mandiant/Google, published an outstanding survey measuring burnout. Matt is a volunteer firefighter, incident responder, and a very experienced IR professional. He understands trauma, burnout, and the high cost of this work to people. Read the blog post. We, as an industry, are running really hot for burnout, and he has the data to prove it. When this crisis is over, and it eventually must be, there will others hurt by this. Not just the victims, but the helpers. We must look after each other. It\u2019s the only way we all make it. This is our last newsletter of 2026, so we\u2019ll see you in the new year, friends! The one big thing Talos' latest podcast episode highlights the rapid escalation of agentic offensive frameworks (AOFs) like ARTEX and CyberStrikeAI. In recent Talos Incident Response engagements, guests Yuri Kramarz and Craig Jackson have seen these tools operate around the clock to scan networks, identify vulnerabilities, and harvest credentials at unprecedented speeds. By automating the discovery of basic security gaps, these frameworks allow threat actors to establish footholds and move laterally before human defenders even realize what hit them. Why do I care? These tools actively hunt for systems lacking endpoint detection and response (EDR) coverage, deliberately establishing footholds in your network's blind spots to evade detection. Furthermore, they completely upend traditional behavioral detection methodologies. Unlike human adversaries who rely on predictable habits and playbooks, AOFs exhibit erratic and illogical behaviors, like executing the same command a dozen times in a single second. So now what? Defenders need to get back to basics and make attackers waste their compute tokens on robust cyber hygiene. Start by drastically reducing your attack surface by auditing exposed IP spaces, shutting down forgotten legacy applications, and locking down credential management, including SSH keys. Ensure your EDR deployment is as close to 100 percent as possible and harden those connectors so AI tools cannot easily disable them. Finally, update your tabletop exercises to account for the human toll of fighting a 24/7 automated adversary and start integrating AI into your own defensive workflows. Listen to the Talos Takes episode for more intel from the defenders who are facing AOF incidents every day. Top security headlines of the week Multiple ransomware groups hit Microsoft NemesIIS vulnerability Microsoft shared threat intelligence about active exploitation of the vulnerability Friday. Ransomware groups quickly entered the fray and are targeting vulnerable servers at scale. ( Cybersecurity Dive ) AI-powered attack hijacked DEUTZ SerDia updates to push infostealer Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. ( Bleeping Computer ) CISA: Ransomware gangs now exploiting VMware auth bypass flaw Tracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access. ( Bleeping Computer ) Akira ransomware disrupted, bulletproof hosting provider arrested On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania, under an arrest warrant issued by Swiss authorities. ( SecurityWeek ) Researchers found that video games like Tetris can hinder AI cyber attacks Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: old-school video games like Tetris, Space Invaders, and Frogger. ( TechCrunch ) Can\u2019t get enough Talos? Bridging PR and cyber research with Blake Thompson Heuer What does it take to manage public relations for one of the world's most trusted threat intelligence teams? Blake shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for media, and why trust is the most important currency in the digital age. Microsoft releases update to address CVE-2026-105519 Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026. Upcoming events where you can find Talos JSAC2027 (Jan. 19 \u2013 22) Tokyo, Japan Insomni\u2019hack (Feb. 1 \u2013 5) Lausanne, Switzerland Cisco Live London (Feb. 8 \u2013 12) London, U.K. Most prevalent malware files from Talos telemetry over the past week SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe Detection Name: W32.9F1F11A708-100.SBX.TG** SHA256: d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 MD5: 76edd44575108623a4c445c03f8c8786 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 Example Filename: tacticalrmm.exe Detection Name: W32.Attribute.29nb.1201 SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: AAct.exe Detection Name: W32.FED979F93B-95.SBX.TG** SHA256: 9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f MD5: 38de5b216c33833af710e88f7f64fc98 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f Example Filename: SECOH-QAD.exe Detection Name: W32.9896A6FCB9-95.SBX.TG SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Cisco Talos",
+      "published": "2026-12-17T19:00:00+00:00"
+    },
+    {
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=191068",
+      "date": "Wed, 16 Dec 2026 23:00:45 +0000",
+      "detail": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42\u2019s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-16T23:00:45+00:00"
+    },
+    {
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "feed_id": "https://kasperskycontenthub.com/securelist/?p=122383",
+      "date": "Thu, 17 Dec 2026 14:28:47 +0000",
+      "detail": "All threats In Q3 2026, the percentage of ICS computers on which malicious objects were blocked increased slightly and reached 19.17%. The figures for 2026 are still lower than in the previous four years. Percentage of ICS computers on which malicious objects were blocked, Q4 2023 \u2013 Q3 2026 Regionally, the percentages ranged from 7.9% in Northern Europe to 28.0% in Africa. Regions ranked by percentage of attacked ICS computers The percentage of ICS computers on which malicious objects were blocked decreased in the third quarter in Russia, Eastern Europe, Northern Europe and North America (Canada). Other regions saw an increase in this indicator, most notably in East Asia (by 5.37 pp) and Australia and New Zealand (by 1.53 pp). The growth in East Asia was driven by the spread of the XRed backdoor, which has the properties of self-propagating malware: viruses and worms. Overall, threat indicators in the region increased in all categories, except malicious scripts and phishing pages, worms, and malware for AutoCAD. The biggest increases were seen in spyware, denylisted internet resources, and malicious documents. The indicators for all the selected industries surveyed in this report increased in East Asia. Australia and New Zealand ranked 11th in terms of the percentage of ICS computers on which malicious objects were blocked. Rather unusually for this region, it ranked second in terms of growth. In this region, the percentage of ICS computers on which threats of all categories were blocked increased \u2013 except for denylisted internet resources, ransomware, and worms. The most notable increases were in the following categories: malicious scripts and phishing pages, spyware, and malicious documents. The percentages increased for all surveyed industries in the region, except for electric power. Selected industries Biometrics has traditionally led the ranking of industries and OT infrastructure surveyed in this report in terms of the percentage of ICS computers on which malicious objects were blocked, the figure reaching 27.6% in Q3 2026. Biometric systems are characterized by the availability of internet access, extensive email use for data exchange and approvals (e.g., granting access), and, in many cases, minimal cybersecurity controls within the organizations that use them. Industries ranked by percentage of ICS computers on which malicious objects were blocked Biometrics is the leader among industries in terms of email threats. Unlike in other industries, the figure for email threats in this sector exceeds that for internet threats. This sector ranks first among industries in terms of the following threat categories: malicious scripts and phishing pages, malicious documents, spyware, ransomware (tied with building automation), and worms. In Q3 2026, the figures increased in all the studied industries, except for the oil and gas industry. While there was an increase in this quarter, in the long term, all the studied industries are converging toward a decrease in the global average. Malicious objects from different categories In Q3 2026, Kaspersky security solutions blocked malware from 10,410 malware families of various categories on industrial automation systems. Over the quarter, the percentage of ICS computers on which malicious objects of the following categories were blocked mostly increased: malicious scripts and phishing pages (by 0.65 pp), spyware (by 0.41 pp), malicious documents (by 0.19 pp). The values of denylisted internet resources and worms decreased, while the values of the other categories changed insignificantly. Percentage of ICS computers on which the activity of malicious objects in various categories was blocked Denylisted internet resources Following an increase in the previous quarter, the global average percentage of ICS computers on which denylisted internet resources were blocked decreased to 3.61% in Q3 2026. In the rankings of malicious object categories by percentage of affected ICS computers, this category returned to third place. The quarterly values decreased in all regions except East Asia, Africa, and South Asia. The value increased most noticeably in East Asia (by 1.07 pp \u2013 to 3.86%). Among the selected industries in the region, the highest percentages for denylisted internet resources were in the electric power (5.76%) and engineering and ICS integration (4.47%) industries. The figures also increased the most in these industries. Malicious scripts and phishing pages (JS and HTML) Malicious scripts and phishing pages remained in first place in the threat category ranking based on the percentage of ICS computers on which the respective threats were blocked. In Q3 2026, the global average increased to 6.07%. Over the quarter, the values increased in all regions except East Asia, and Central Asia and the South Caucasus. The figure increased the most in Africa \u2013 by 1.70 pp \u2013 reaching 10.08% and becoming the third highest in the last three years. In Africa, the percentage of ICS computers on which malicious scripts and phishing pages were blocked increased in all selected industries. Building automation (13.40%) and biometrics (13.09%) had the highest values. Malicious documents (MS Office + PDF) Malicious documents came fourth in the threat category ranking by the percentage of ICS computers on which they were blocked. The global average for this category increased for the second quarter in a row and reached its maximum value in the last four quarters \u2013 1.96%. Over the quarter, the percentage increased in all regions except Central Asia and the South Caucasus, as well as Eastern Europe. South America led the growth rate among the regions (up 0.75 pp), with the Australia and New Zealand region in second place (up 0.60 pp). In South America, the percentage reached 4.31% in Q3 2026. This is the highest value in the region since Q3 2023. It is 2.2 times higher than the global average for this category of threats. Of the selected industries in South America, biometrics (8.84%) and building automation (6.27%) had the highest percentages of ICS computers on which malicious documents were blocked. Southern Europe ranked second in the regional rankings in terms of malicious documents. The figure in the region has increased for two consecutive quarters and reached 3.90%. Among the selected industries in Southern Europe, biometrics (12.12%) and building automation (7.23%) had the highest percentages of ICS computers on which malicious documents were blocked. In Australia and New Zealand, the percentage reached 1.66%, the highest value for the region over the past four quarters. Among the selected industries in Australia and New Zealand, the figure for malicious documents increased in the building automation (by a factor of 1.9), construction, and engineering and ICS integration industries. Building automation had the highest value (3.05%). This figure is at least twice as high as in other industries. Spyware Spyware ranked second in the threat category rankings based on the percentage of ICS computers on which it was blocked. Over the quarter, the global average for this category increased to 3.71%. Over the quarter, the figure increased in all regions except Russia and Southeast Asia. The biggest growth was seen in East Asia (by 1.77 pp), South America (by 0.96 pp) and the Middle East (by 0.89 pp). In East Asia, the percentage of ICS computers on which spyware was blocked reached 6.54%. This was the highest value for the region since the beginning of 2022. Such high rates are largely due to the spread of XRed malware, which Kaspersky may also detect as Backdoor.Win32.DarkKomet. In addition to extensive remote control capabilities, this backdoor exhibits self-propagating malware (virus and worm) behavior and, accordingly, can spread across ICS networks in the form of infected files. This backdoor is often distributed via trojanized legitimate software or drivers (e.g., Synaptics.exe, Windows InstantView.exe) and is also known to be distributed through, and to perform additional downloads from, legitimate file-sharing services such as Google Drive. The version of the Trojan program that was blocked on ICS computers in East Asia (mainly in mainland China) was created in 2024. The surge was apparently triggered by users accessing infected files stored on their computers. Among the selected industries in East Asia, the active spread of this malware was noted in the electric power and engineering and ICS integration industries. The Middle East was third in the rankings of regions in terms of spyware, with a figure of 5.31%. This was the region\u2019s highest value in the last four quarters. Among the selected industries in the region, building automation (7.99%) and biometrics (5.93%) experienced the highest rates of spyware. The values increased in all selected industries over the quarter. South America (4.38%) ranked sixth among regions in terms of the percentage of ICS computers on which spyware was blocked. This was the highest quarterly figure in the region over the past four quarters. Of the selected industries in the region, biometrics (9.46%) and building automation (6.14%) had the highest percentages of spyware. Values increased in all the selected industries over the quarter. Ransomware The percentage of ICS computers on which ransomware was blocked has increased for two consecutive quarters, reaching 0.17%. This is the highest quarterly figure in the last four quarters. In the Middle East, the percentage of ICS computers on which ransomware was blocked has increased for two consecutive quarters. In Q3 2026, the value increased 1.5-fold, reaching 0.43%. Over the past three years, the figure has been higher only in Q1 2024 (0.52%). Among the selected industries in the Middle East, the highest percentages of ICS computers on which ransomware was blocked were in building automation (0.76%) and biometrics (0.62%). Over the quarter, it increased in all industries except manufacturing, and oil and gas. In Russia, the percentage of ICS computers on which ransomware was blocked in biometrics decreased from 1.22% in the previous quarter to 0.73% in Q3 2026. Although figures decreased in all industries, they remain higher than in the region as a whole. Miners In Q3 2026, the percentage of ICS computers on which miners in the form of executable files for Windows were blocked remained unchanged at 0.48%, while the percentage of web miners slightly increased, reaching 0.17%. At the same time, the figures for miners in the form of executable files for Windows increased in most regions, most notably in East Asia (by 0.09 pp \u2013 to 0.21%). The percentage for web miners increased in all regions except North America (Canada), South Asia, and South America. The percentage increased the most \u2013 almost doubling \u2013 in Southern Europe (to 0.15%). Worms In Q3 2026, the percentage of ICS computers on which worms were blocked decreased to 1.37%. Regionally, it increased most in the Middle East (by 0.34 pp) and Southern Europe (by 0.27 pp). The Middle East saw the figure increase for the second consecutive quarter, reaching 2.45%. Among the selected industries in the region, the highest percentage of ICS computers on which worms were blocked was in building automation (3.44%). Over the quarter, values increased in all industries in the region except manufacturing. Southern Europe (1.33%) was seventh in the ranking of regions in terms of the percentage of ICS computers on which worms were blocked. This is the second highest value for the region since 2022, surpassed only by the Q4 2025 figure. Among the selected industries in the region, the highest percentages of ICS computers on which worms were blocked were in biometrics (4.43%) and building automation (2.34%). Figures increased in all industries over the quarter. Viruses In Q3 2026, the percentage of ICS computers on which viruses were blocked increased to 1.31%. The figures increased in nine regions, most of all in East Asia (by 0.20 pp). In this region, the percentage has increased for three consecutive quarters and reached 3.34%. This is the highest value since the beginning of 2023. Among the selected industries in East Asia, the highest percentage of ICS computers on which viruses were blocked was in construction (6.60%). Over the quarter, figures increased in all industries except engineering and ICS integration. Malware for AutoCAD In Q3 2026, the percentage of ICS computers on which malware for AutoCAD was blocked remained unchanged at 0.312%. Southeast Asia (1.888%) consistently leads the rankings for this metric by a wide margin. East Asia (1.182%) and Africa (0.885%) ranked second and third, respectively. The figures for other regions are significantly lower. Among the selected industries both globally and in Southeast Asia. The highest figure for malware for AutoCAD in Southeast Asia is in the construction industry (3.67%). This value is at least 2.6 times higher than in other industries. Main threat sources Of all the threat sources in Q3 2026, only email saw a slight increase in percentage. Percentage of ICS computers on which malicious objects from various sources were blocked Internet The percentage of ICS computers on which threats from the internet were blocked decreased to 7.15%, reaching its lowest level since 2022. Over the quarter, the percentage increased in 10 regions, most notably in East Asia (by 0.92 pp \u2013 to 7.24%). Among the selected industries in East Asia, the highest percentage of ICS computers on which threats from the internet were blocked was in the electric power industry (9.49%). Over the quarter, figures increased in all industries. Email The percentage of ICS computers on which email threats were blocked increased to 2.89%. The figure has increased for two consecutive quarters and reached its highest level in the last year. In Q3 2026, the percentage of ICS computers on which email threats were blocked increased in 10 regions, with the largest increases in Australia and New Zealand (by 0.26 pp \u2013 to 2.08%) and in North America (Canada) (by 0.25 pp \u2013 to 1.82%). Among the selected industries in Australia and New Zealand, the highest percentage of ICS computers on which email threats were blocked was in building automation (3.63%). Over the quarter, values increased in all industries except the electric power industry. In North America (Canada), the highest figure was in building automation (3.78%). Over the quarter, percentages increased the most in the construction and electric power industries. Removable media The percentage of ICS computers on which threats from removable media were blocked continued to decrease, reaching 0.18%, the lowest value for the period under review. Africa is the long-term leader of this rankings. Although the percentage of ICS computers on which threats from removable media were blocked is steadily decreasing in the region, the figure for Africa exceeds those for other regions by at least 2.4 times. Among the selected industries in Africa, the highest figure for threats from removable media was in the oil and gas industry (1.12%). Over the quarter, the percentages increased in the oil and gas and manufacturing industries. Network folders The percentage of ICS computers on which threats from network folders were blocked continued to decrease. In Q3 2026, it was the lowest for the period under review, at 0.022%. Over the quarter, the percentage of ICS computers on which threats from network folders were blocked increased most in East Asia (by 0.006 pp \u2013 to 0.116%). This region has traditionally led these rankings by a wide margin over other regions. Among the selected industries in the region, the highest rate of threats from network folders was in the manufacturing industry (0.258%). For more information on industrial threats, see the full version of the report.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Securelist",
+      "published": "2026-12-17T14:28:47+00:00"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "date": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "detail": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T20:19:23+00:00"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "date": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "detail": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T19:24:00+00:00"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "date": "Thu, 17 Dec 2026 12:32:37 -0500",
+      "detail": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T17:32:37+00:00"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "date": "Thu, 17 Dec 2026 11:38:25 -0500",
+      "detail": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T16:38:25+00:00"
+    },
+    {
+      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "date": "Thu, 17 Dec 2026 10:29:51 -0500",
+      "detail": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T15:29:51+00:00"
+    },
+    {
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "feed_id": "https://www.securityweek.com/?p=51571",
+      "date": "Thu, 17 Dec 2026 18:35:51 +0000",
+      "detail": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-17T18:35:51+00:00"
+    },
+    {
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "feed_id": "https://www.securityweek.com/?p=51568",
+      "date": "Thu, 17 Dec 2026 14:41:17 +0000",
+      "detail": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-17T14:41:17+00:00"
+    },
+    {
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "feed_id": "https://www.securityweek.com/?p=51565",
+      "date": "Thu, 17 Dec 2026 12:34:51 +0000",
+      "detail": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-17T12:34:51+00:00"
+    },
+    {
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "feed_id": "https://www.securityweek.com/?p=51563",
+      "date": "Thu, 17 Dec 2026 11:53:15 +0000",
+      "detail": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-17T11:53:15+00:00"
+    },
+    {
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "feed_id": "https://www.securityweek.com/?p=51560",
+      "date": "Thu, 17 Dec 2026 10:54:33 +0000",
+      "detail": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-17T10:54:33+00:00"
+    },
+    {
+      "title": "Paycheck Advance By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "55e40a51e34f52a1a05880f1ad04454e7141d02a47e68bbfa67538efa0109492",
+      "date": "Thu, 17 Dec 2026 22:04:54 GMT",
+      "detail": "Banking Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:54+00:00"
+    },
+    {
+      "title": "Hallcon By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "4e1194a1ee1551c15c831ddd3723e72f1d9a23bc90001e103b2e035e43b3e1cb",
+      "date": "Thu, 17 Dec 2026 22:04:53 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:53+00:00"
+    },
+    {
+      "title": "MTW Solutions By play",
+      "url": "https://www.ransomlook.io//group/play",
+      "feed_id": "41ecd0e3cc10a82bfeec6932604c515ba2b616c73a056fd1ec5f3f21faeba773",
+      "date": "Thu, 17 Dec 2026 22:04:52 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:52+00:00"
+    },
+    {
+      "title": "Tridus By play",
+      "url": "https://www.ransomlook.io//group/play",
+      "feed_id": "b17eda96b7f116fa64c321ddc2f1e2513c0c55062c4ab06f330bdcdcd4f3cf39",
+      "date": "Thu, 17 Dec 2026 22:04:51 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:51+00:00"
+    },
+    {
+      "title": "eGain By play",
+      "url": "https://www.ransomlook.io//group/play",
+      "feed_id": "cddf9988952165d9b17fa10a6c70211f5ce60c9e63de21273cab687cef063700",
+      "date": "Thu, 17 Dec 2026 22:04:50 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-17T22:04:50+00:00"
+    },
+    {
+      "title": "ShipMonk (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "73f856e78ae6d0722f214e9431cfa4a8",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: ShipMonk Date Published: 2026-12-17 21:13:00 Date Updated (Revisited): 2026-12-17 22:07:54 Date Discovered: 2026-12-07 04:06:04.668668 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/shipmonk Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-17T21:13:00+00:00"
+    },
+    {
+      "title": "Bain Capital (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "cf1f1b9ccc41163bca4dca5e75635f0b",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Bain Capital Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/bain-capital Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-17T21:13:00+00:00"
+    },
+    {
+      "title": "Chainstack (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "39fcbcab0bfee0ea4ff8926182a93fee",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Chainstack Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/chainstack Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-17T21:13:00+00:00"
+    },
+    {
+      "title": "eToro (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "978bc62fd34031ae0a170542a8e28bf6",
+      "date": "Thu, 17 Dec 2026 21:13:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: eToro Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/etoro Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-17T21:13:00+00:00"
+    },
+    {
+      "title": "Blackstone (Emperador)",
+      "url": "https://cti.fyi/groups/Emperador.html",
+      "feed_id": "250a5624495e2a57336c30449acc4d37",
+      "date": "Thu, 17 Dec 2026 21:12:00 +0000",
+      "detail": "Threat Syndicate: Emperador Claimed Victim: Blackstone Date Published: 2026-12-17 21:12:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/blackstone Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-17T21:12:00+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 25,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 13,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 7,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 50,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 36,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
