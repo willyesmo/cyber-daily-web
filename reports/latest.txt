@@ -1,7 +1,31 @@
-CYBER DAILY — 2026-12-17 10:11 UTC
+CYBER DAILY — 2026-12-17 17:58 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
 29 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-17T00:00:00+00:00
+Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-151754
+Fabricante: Barracuda Networks
+Producto: Email Security Gateway (ESG)
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-20
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754
+
+CVE-2026-154269: Drupal Core Missing Authorization Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-17T00:00:00+00:00
+Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-154269
+Fabricante: Drupal
+Producto: Core
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-20
+Uso conocido en ransomware: Unknown
+Notas de CISA: This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269
 
 CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability
 CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
@@ -39,29 +63,11 @@ Uso conocido en ransomware: Unknown
 Notas de CISA: This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157
 
-CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
-SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2026-120017
-Fabricante: SAP
-Producto: NetWeaver AS ABAP and ABAP Platform
-Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-19
-Uso conocido en ransomware: Unknown
-Notas de CISA: https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017
-
-CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
-"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable. Catalog addition date is not the attack date.
-CVEs: CVE-2025-29927
-Fabricante: Vercel
-Producto: Next.js
-Acción requerida: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.
-Fecha límite indicada por CISA: 2026-12-19
-Uso conocido en ransomware: Unknown
-Notas de CISA: https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927
+Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)
+SANS Internet Storm Center | Research / advisory | 2026-12-17T11:41:08+00:00
+[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33596
 
 ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)
 SANS Internet Storm Center | Research / advisory | 2026-12-17T02:55:12+00:00
@@ -69,156 +75,150 @@ No feed summary supplied. Open the original source for details.
 CVEs: Not stated in feed
 https://isc.sans.edu/diary/rss/33634
 
-Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)
-SANS Internet Storm Center | Research / advisory | 2026-12-16T15:38:20+00:00
-I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.
-CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33632
-
-Bridging PR and cyber research with Blake Thompson Heuer
-Cisco Talos | Research / advisory | 2026-12-16T11:00:00+00:00
-What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age. Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe. Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche. Blake Thompson Heuer: It's pretty niche and I came to the public relations business by way of journalism. I started my career actually as an intern way out in the Jerusalem bureau for the Associated Press before making my way to Washington D.C. and starting to cover cybersecurity. Back then it was all about the cloud migration. This is circa 2013, 2014. A lot of critical infrastructure companies were just starting to wrap their heads around what cyber would even mean for them. There was a really cool opportunity to forge ahead with what became a career for me and latch on to this really nascent and interesting beat. I know a lot of Talos folks would say that cybersecurity was around before then, but I feel like that was a pretty pivotal moment with the Sony Pictures hack and some of these big events that really catapulted it into the public conversation. So, I wrote about it for a while at Politico and covered that niche critical infrastructure slice of the pie. How are electric utilities protecting themselves against hackers? How are oil and gas companies doing so? What are the threats to these lesser-known industrial control systems that probably shouldn't be facing the internet at all, let's face it, but still come under threat? From there, I made my way to a company called Synac, which was on the penetration testing side, having a bunch of different security researchers around the world vet systems. I learned a lot about the red team inside of the house there before joining Cisco about a year ago on the security PR team. It's been a pretty natural transition, honestly. I was familiar with some Cisco folks from my time as a journalist, which has been interesting seeing the other side of the coin here. It's been an exciting time at Cisco and working so closely with Talos, the tip of the spear with these latest and greatest AI threats. It's a really exciting time. There's never a dull moment. AC: I'm curious what your favorite part of representing Talos is and what you find to be the most challenging part of your day-to-day. BTH: Talos has built up over many, many years a sterling reputation in the cybersecurity industry. As we all know, and certainly security practitioners know this well, trust is very hard to win in this business and it's all too easy to lose. All it takes is a massive breach or a problem with anything that I see in my day-to-day, monitoring the news. It's a scary world out there. There's a lot going on. I think Cisco Talos has done an incredible job of keeping a stewardship of customers and keeping the bad guys in check, building that up over many years. As far as the most challenging part, it can be difficult sometimes to translate the importance of technical research for certain audiences. Obviously, the practitioners are going to get it. They are going to take in all the technical data and use it to better defend their networks, apply whatever Snort rules they need to run. All of that is great, but how am I going to convey what a Snort rule is to somebody who doesn't collect Snorties and doesn't have the context? Want to see more? Watch the full interview , and don’t forget to subscribe to our YouTube channel for future episodes of Humans of Talos.
-CVEs: Not stated in feed
-https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
-
 The Future of OAuth Threats
 Unit 42 | Research / advisory | 2026-12-16T23:00:45+00:00
 Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .
 CVEs: Not stated in feed
 https://unit42.paloaltonetworks.com/future-of-oauth-threats/
 
-New GhostBroker Android malware uses 133 exploits to root devices
-BleepingComputer | Research / advisory | 2026-12-17T10:00:00+00:00
-A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]
+Threat landscape for industrial automation systems. Q3 2026
+Securelist | Research / advisory | 2026-12-17T14:28:47+00:00
+All threats In Q3 2026, the percentage of ICS computers on which malicious objects were blocked increased slightly and reached 19.17%. The figures for 2026 are still lower than in the previous four years. Percentage of ICS computers on which malicious objects were blocked, Q4 2023 – Q3 2026 Regionally, the percentages ranged from 7.9% in Northern Europe to 28.0% in Africa. Regions ranked by percentage of attacked ICS computers The percentage of ICS computers on which malicious objects were blocked decreased in the third quarter in Russia, Eastern Europe, Northern Europe and North America (Canada). Other regions saw an increase in this indicator, most notably in East Asia (by 5.37 pp) and Australia and New Zealand (by 1.53 pp). The growth in East Asia was driven by the spread of the XRed backdoor, which has the properties of self-propagating malware: viruses and worms. Overall, threat indicators in the region increased in all categories, except malicious scripts and phishing pages, worms, and malware for AutoCAD. The biggest increases were seen in spyware, denylisted internet resources, and malicious documents. The indicators for all the selected industries surveyed in this report increased in East Asia. Australia and New Zealand ranked 11th in terms of the percentage of ICS computers on which malicious objects were blocked. Rather unusually for this region, it ranked second in terms of growth. In this region, the percentage of ICS computers on which threats of all categories were blocked increased – except for denylisted internet resources, ransomware, and worms. The most notable increases were in the following categories: malicious scripts and phishing pages, spyware, and malicious documents. The percentages increased for all surveyed industries in the region, except for electric power. Selected industries Biometrics has traditionally led the ranking of industries and OT infrastructure surveyed in this report in terms of the percentage of ICS computers on which malicious objects were blocked, the figure reaching 27.6% in Q3 2026. Biometric systems are characterized by the availability of internet access, extensive email use for data exchange and approvals (e.g., granting access), and, in many cases, minimal cybersecurity controls within the organizations that use them. Industries ranked by percentage of ICS computers on which malicious objects were blocked Biometrics is the leader among industries in terms of email threats. Unlike in other industries, the figure for email threats in this sector exceeds that for internet threats. This sector ranks first among industries in terms of the following threat categories: malicious scripts and phishing pages, malicious documents, spyware, ransomware (tied with building automation), and worms. In Q3 2026, the figures increased in all the studied industries, except for the oil and gas industry. While there was an increase in this quarter, in the long term, all the studied industries are converging toward a decrease in the global average. Malicious objects from different categories In Q3 2026, Kaspersky security solutions blocked malware from 10,410 malware families of various categories on industrial automation systems. Over the quarter, the percentage of ICS computers on which malicious objects of the following categories were blocked mostly increased: malicious scripts and phishing pages (by 0.65 pp), spyware (by 0.41 pp), malicious documents (by 0.19 pp). The values of denylisted internet resources and worms decreased, while the values of the other categories changed insignificantly. Percentage of ICS computers on which the activity of malicious objects in various categories was blocked Denylisted internet resources Following an increase in the previous quarter, the global average percentage of ICS computers on which denylisted internet resources were blocked decreased to 3.61% in Q3 2026. In the rankings of malicious object categories by percentage of affected ICS computers, this category returned to third place. The quarterly values decreased in all regions except East Asia, Africa, and South Asia. The value increased most noticeably in East Asia (by 1.07 pp – to 3.86%). Among the selected industries in the region, the highest percentages for denylisted internet resources were in the electric power (5.76%) and engineering and ICS integration (4.47%) industries. The figures also increased the most in these industries. Malicious scripts and phishing pages (JS and HTML) Malicious scripts and phishing pages remained in first place in the threat category ranking based on the percentage of ICS computers on which the respective threats were blocked. In Q3 2026, the global average increased to 6.07%. Over the quarter, the values increased in all regions except East Asia, and Central Asia and the South Caucasus. The figure increased the most in Africa – by 1.70 pp – reaching 10.08% and becoming the third highest in the last three years. In Africa, the percentage of ICS computers on which malicious scripts and phishing pages were blocked increased in all selected industries. Building automation (13.40%) and biometrics (13.09%) had the highest values. Malicious documents (MS Office + PDF) Malicious documents came fourth in the threat category ranking by the percentage of ICS computers on which they were blocked. The global average for this category increased for the second quarter in a row and reached its maximum value in the last four quarters – 1.96%. Over the quarter, the percentage increased in all regions except Central Asia and the South Caucasus, as well as Eastern Europe. South America led the growth rate among the regions (up 0.75 pp), with the Australia and New Zealand region in second place (up 0.60 pp). In South America, the percentage reached 4.31% in Q3 2026. This is the highest value in the region since Q3 2023. It is 2.2 times higher than the global average for this category of threats. Of the selected industries in South America, biometrics (8.84%) and building automation (6.27%) had the highest percentages of ICS computers on which malicious documents were blocked. Southern Europe ranked second in the regional rankings in terms of malicious documents. The figure in the region has increased for two consecutive quarters and reached 3.90%. Among the selected industries in Southern Europe, biometrics (12.12%) and building automation (7.23%) had the highest percentages of ICS computers on which malicious documents were blocked. In Australia and New Zealand, the percentage reached 1.66%, the highest value for the region over the past four quarters. Among the selected industries in Australia and New Zealand, the figure for malicious documents increased in the building automation (by a factor of 1.9), construction, and engineering and ICS integration industries. Building automation had the highest value (3.05%). This figure is at least twice as high as in other industries. Spyware Spyware ranked second in the threat category rankings based on the percentage of ICS computers on which it was blocked. Over the quarter, the global average for this category increased to 3.71%. Over the quarter, the figure increased in all regions except Russia and Southeast Asia. The biggest growth was seen in East Asia (by 1.77 pp), South America (by 0.96 pp) and the Middle East (by 0.89 pp). In East Asia, the percentage of ICS computers on which spyware was blocked reached 6.54%. This was the highest value for the region since the beginning of 2022. Such high rates are largely due to the spread of XRed malware, which Kaspersky may also detect as Backdoor.Win32.DarkKomet. In addition to extensive remote control capabilities, this backdoor exhibits self-propagating malware (virus and worm) behavior and, accordingly, can spread across ICS networks in the form of infected files. This backdoor is often distributed via trojanized legitimate software or drivers (e.g., Synaptics.exe, Windows InstantView.exe) and is also known to be distributed through, and to perform additional downloads from, legitimate file-sharing services such as Google Drive. The version of the Trojan program that was blocked on ICS computers in East Asia (mainly in mainland China) was created in 2024. The surge was apparently triggered by users accessing infected files stored on their computers. Among the selected industries in East Asia, the active spread of this malware was noted in the electric power and engineering and ICS integration industries. The Middle East was third in the rankings of regions in terms of spyware, with a figure of 5.31%. This was the region’s highest value in the last four quarters. Among the selected industries in the region, building automation (7.99%) and biometrics (5.93%) experienced the highest rates of spyware. The values increased in all selected industries over the quarter. South America (4.38%) ranked sixth among regions in terms of the percentage of ICS computers on which spyware was blocked. This was the highest quarterly figure in the region over the past four quarters. Of the selected industries in the region, biometrics (9.46%) and building automation (6.14%) had the highest percentages of spyware. Values increased in all the selected industries over the quarter. Ransomware The percentage of ICS computers on which ransomware was blocked has increased for two consecutive quarters, reaching 0.17%. This is the highest quarterly figure in the last four quarters. In the Middle East, the percentage of ICS computers on which ransomware was blocked has increased for two consecutive quarters. In Q3 2026, the value increased 1.5-fold, reaching 0.43%. Over the past three years, the figure has been higher only in Q1 2024 (0.52%). Among the selected industries in the Middle East, the highest percentages of ICS computers on which ransomware was blocked were in building automation (0.76%) and biometrics (0.62%). Over the quarter, it increased in all industries except manufacturing, and oil and gas. In Russia, the percentage of ICS computers on which ransomware was blocked in biometrics decreased from 1.22% in the previous quarter to 0.73% in Q3 2026. Although figures decreased in all industries, they remain higher than in the region as a whole. Miners In Q3 2026, the percentage of ICS computers on which miners in the form of executable files for Windows were blocked remained unchanged at 0.48%, while the percentage of web miners slightly increased, reaching 0.17%. At the same time, the figures for miners in the form of executable files for Windows increased in most regions, most notably in East Asia (by 0.09 pp – to 0.21%). The percentage for web miners increased in all regions except North America (Canada), South Asia, and South America. The percentage increased the most – almost doubling – in Southern Europe (to 0.15%). Worms In Q3 2026, the percentage of ICS computers on which worms were blocked decreased to 1.37%. Regionally, it increased most in the Middle East (by 0.34 pp) and Southern Europe (by 0.27 pp). The Middle East saw the figure increase for the second consecutive quarter, reaching 2.45%. Among the selected industries in the region, the highest percentage of ICS computers on which worms were blocked was in building automation (3.44%). Over the quarter, values increased in all industries in the region except manufacturing. Southern Europe (1.33%) was seventh in the ranking of regions in terms of the percentage of ICS computers on which worms were blocked. This is the second highest value for the region since 2022, surpassed only by the Q4 2025 figure. Among the selected industries in the region, the highest percentages of ICS computers on which worms were blocked were in biometrics (4.43%) and building automation (2.34%). Figures increased in all industries over the quarter. Viruses In Q3 2026, the percentage of ICS computers on which viruses were blocked increased to 1.31%. The figures increased in nine regions, most of all in East Asia (by 0.20 pp). In this region, the percentage has increased for three consecutive quarters and reached 3.34%. This is the highest value since the beginning of 2023. Among the selected industries in East Asia, the highest percentage of ICS computers on which viruses were blocked was in construction (6.60%). Over the quarter, figures increased in all industries except engineering and ICS integration. Malware for AutoCAD In Q3 2026, the percentage of ICS computers on which malware for AutoCAD was blocked remained unchanged at 0.312%. Southeast Asia (1.888%) consistently leads the rankings for this metric by a wide margin. East Asia (1.182%) and Africa (0.885%) ranked second and third, respectively. The figures for other regions are significantly lower. Among the selected industries both globally and in Southeast Asia. The highest figure for malware for AutoCAD in Southeast Asia is in the construction industry (3.67%). This value is at least 2.6 times higher than in other industries. Main threat sources Of all the threat sources in Q3 2026, only email saw a slight increase in percentage. Percentage of ICS computers on which malicious objects from various sources were blocked Internet The percentage of ICS computers on which threats from the internet were blocked decreased to 7.15%, reaching its lowest level since 2022. Over the quarter, the percentage increased in 10 regions, most notably in East Asia (by 0.92 pp – to 7.24%). Among the selected industries in East Asia, the highest percentage of ICS computers on which threats from the internet were blocked was in the electric power industry (9.49%). Over the quarter, figures increased in all industries. Email The percentage of ICS computers on which email threats were blocked increased to 2.89%. The figure has increased for two consecutive quarters and reached its highest level in the last year. In Q3 2026, the percentage of ICS computers on which email threats were blocked increased in 10 regions, with the largest increases in Australia and New Zealand (by 0.26 pp – to 2.08%) and in North America (Canada) (by 0.25 pp – to 1.82%). Among the selected industries in Australia and New Zealand, the highest percentage of ICS computers on which email threats were blocked was in building automation (3.63%). Over the quarter, values increased in all industries except the electric power industry. In North America (Canada), the highest figure was in building automation (3.78%). Over the quarter, percentages increased the most in the construction and electric power industries. Removable media The percentage of ICS computers on which threats from removable media were blocked continued to decrease, reaching 0.18%, the lowest value for the period under review. Africa is the long-term leader of this rankings. Although the percentage of ICS computers on which threats from removable media were blocked is steadily decreasing in the region, the figure for Africa exceeds those for other regions by at least 2.4 times. Among the selected industries in Africa, the highest figure for threats from removable media was in the oil and gas industry (1.12%). Over the quarter, the percentages increased in the oil and gas and manufacturing industries. Network folders The percentage of ICS computers on which threats from network folders were blocked continued to decrease. In Q3 2026, it was the lowest for the period under review, at 0.022%. Over the quarter, the percentage of ICS computers on which threats from network folders were blocked increased most in East Asia (by 0.006 pp – to 0.116%). This region has traditionally led these rankings by a wide margin over other regions. Among the selected industries in the region, the highest rate of threats from network folders was in the manufacturing industry (0.258%). For more information on industrial threats, see the full version of the report.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
+https://securelist.com/industrial-threat-report-q3-2026/122383/
 
-US Justice Department confirms cyberattack amid AI hacking wave
-BleepingComputer | Research / advisory | 2026-12-17T01:34:34+00:00
-The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
+Germany sends Android device alerts to Keenadu malware victims
+BleepingComputer | Research / advisory | 2026-12-17T17:32:37+00:00
+Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
 
-Luxury watchmaker OMEGA discloses data breach impacting customers
-BleepingComputer | Research / advisory | 2026-12-16T22:32:21+00:00
-Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
+PHP fixes two critical RCE flaws in Apache mod_php
+BleepingComputer | Research / advisory | 2026-12-17T16:38:25+00:00
+The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/
 
-Hostelworld data breach exposes guest bookings, contact details
-BleepingComputer | Research / advisory | 2026-12-16T21:37:40+00:00
-Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]
+FTC seeks $1 billion Google settlement over children’s Gemini privacy
+BleepingComputer | Research / advisory | 2026-12-17T15:29:51+00:00
+The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/
 
-Resy dining reservation service taken offline after security incident
-BleepingComputer | Research / advisory | 2026-12-16T20:46:03+00:00
-Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]
+NemesIIS exploitation: From reconnaissance to ransomware
+BleepingComputer | Research / advisory | 2026-12-17T15:01:11+00:00
+NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/
+https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/
 
-Irregular Bags $200 Million at $1.5 Billion Valuation
-SecurityWeek | Research / advisory | 2026-12-17T05:31:30+00:00
-The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .
+Hackers now exploit max-severity SAP NetWeaver flaw in attacks
+BleepingComputer | Research / advisory | 2026-12-17T14:27:54+00:00
+Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]
 CVEs: Not stated in feed
-https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/
+https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
 
-Recently Patched FortiWeb Vulnerability Comes Under Attack
-SecurityWeek | Research / advisory | 2026-12-16T14:22:28+00:00
-Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .
-CVEs: CVE-2026-142383
-https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
-
-Oracle Patches 797 Vulnerabilities With December 2026 CSPU
-SecurityWeek | Research / advisory | 2026-12-16T13:05:45+00:00
-Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .
+Redis Development Systems Hacked, Customer Data Exposed
+SecurityWeek | Research / advisory | 2026-12-17T14:41:17+00:00
+A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
+https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
 
-$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion
-SecurityWeek | Research / advisory | 2026-12-16T13:00:23+00:00
-The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .
+US Justice Department Reportedly Hacked via NemesIIS Vulnerability
+SecurityWeek | Research / advisory | 2026-12-17T12:34:51+00:00
+Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
+https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
 
-Trend Micro Hacked via NemesIIS Vulnerability
-SecurityWeek | Research / advisory | 2026-12-16T12:30:20+00:00
-Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .
-CVEs: Not stated in feed
-https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
+SecurityWeek | Research / advisory | 2026-12-17T11:53:15+00:00
+Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .
+CVEs: CVE-2026-145705
+https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
 
-Weinberg Wheeler Hudgins Gunn & Dial By leakeddata
-RansomLook | Ransomware claim / observation | 2026-12-17T09:14:34+00:00
-Weinberg, Wheeler, Hudgins, Gunn & Dial, LLC is a national litigation firm specializing in constructio… Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Abbott Data Breach Reportedly Impacts 14.5 Million People
+SecurityWeek | Research / advisory | 2026-12-17T10:54:33+00:00
+Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/leakeddata
+https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
 
-FTI · UHNW FIDUCIARY By sanguis
-RansomLook | Ransomware claim / observation | 2026-12-17T08:14:59+00:00
-CASE-11 Status: open Records: 192,632 Sector: Wealth / Fiduciary Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/sanguis
+Code Execution Flaw in Cisco Firewalls Exploited in Attacks
+SecurityWeek | Research / advisory | 2026-12-17T10:37:49+00:00
+CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .
+CVEs: CVE-2026-131524
+https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
 
-Chesterfield Township By rhysida
-RansomLook | Ransomware claim / observation | 2026-12-17T07:14:29+00:00
-Chesterfield Township 19,863 PDFs: letters, applications, permits, court papers, scans3,376 DOCX, 1,161 DOC, 2,471 XLSX, 595 XLS, 116 PPTX - working documents1,794 images: scanned IDs, licences, birth certificates, photos1,166 unique Social Security numbers8 Outlook archives (PST): about 14,000 e-mails, 2005-20265 Exchange databasesOutlook messages, CSV registers (checks, ACH, Positive Pay) More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Prima Assicurazioni By n0n
+RansomLook | Ransomware claim / observation | 2026-12-17T17:15:49+00:00
+direct insurance · Italy Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
+https://www.ransomlook.io//group/n0n
 
-rt-pitanie.ru By gorgona
-RansomLook | Ransomware claim / observation | 2026-12-17T07:14:06+00:00
-Revenue: 19.2m$ Employees: 600-700 Data exfiltrated: none Sample size: none Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+PWX Solutions By morpheus
+RansomLook | Ransomware claim / observation | 2026-12-17T17:15:47+00:00
+Website : pwxsolutions.com Revenue : $15.1 Million PWX Solutions is a digital optimization firm specializing in the redesign and enhancement of online subscription and order management platforms for media and publishing companies. The firm works with clients to streamline customer acquisition and retention by transforming fragmented, multi-page order experiences into consolidated, user-friendly digital storefronts that clearly communicate offer benefits and reduce friction in the purchase journey. Featured Client & Brand Logos Publishing & Media Conglomerates: Condé Nast, Bonnier Corporation, Mansueto Ventures, Sandow Lifestyle, Fashion & Culture: Vogue, GQ, Vanity Fair, The New Yorker, Wired, Rolling Stone, Billboard, Time, Harper's Bazaar, Elle, Esquire, Cosmopolitan, Allure, W Magazine Home, Food & Design: Architectural Digest (AD), House Beautiful, Veranda, Country Living, Dwell, Sunset, Bon Appétit, America's Test Kitchen (ATK), Bake from Scratch, Southern Cast Iron, Louisiana Cookin', HGTV Magazine, Food Network Magazine Business, Science & Health: Forbes, Entrepreneur, National Geographic, Popular Science, Popular Mechanics, Scientific American, Men's Health, Women's Health, Prevention, Runner's World, Bicycling Sports, Automotive & Special Interest: Sports Illustrated, Golf Digest, Car and Driver, Road & Track, Town & Country, Good Housekeeping, Woman's Day, Yankee, The Old Farmer's Almanac, CBS Watch! The volume of retrieved data is 720 GB Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/gorgona
+https://www.ransomlook.io//group/morpheus
 
-Measurement Inc By endzone
-RansomLook | Ransomware claim / observation | 2026-12-17T07:14:04+00:00
-Measurment Inc is in the education sector and is a mid-size to large company and a leading provider in their core services. We have over 500GB of data and have encrypted systems on the network. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Gateway Medical Associates By booba team
+RansomLook | Ransomware claim / observation | 2026-12-17T17:15:23+00:00
+Hospitals & Physicians Clinics Website: gatewaydoctors.com Stolen data: 31 gb Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/endzone
+https://www.ransomlook.io//group/booba%20team
 
-ALDO Group Inc. (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
-Threat Syndicate: N0n Claimed Victim: ALDO Group Inc. Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#aldo-group-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Signal Craft Technologies By qilin
+RansomLook | Ransomware claim / observation | 2026-12-17T16:15:17+00:00
+Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://www.ransomlook.io//group/qilin
 
-Amount Inc. (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
-Threat Syndicate: N0n Claimed Victim: Amount Inc. Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#amount-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Digitec Galaxus By syntax
+RansomLook | Ransomware claim / observation | 2026-12-17T15:14:35+00:00
+a Swiss online store specializing in electronics, computers, and other tech products. Status: Live Size: 34 MB Records: 450k+ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://www.ransomlook.io//group/syntax
 
-Aspire Lifestyles (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
-Threat Syndicate: N0n Claimed Victim: Aspire Lifestyles Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#aspire-lifestyles Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Union Gap School District (Aoqin)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T17:10:15+00:00
+Threat Syndicate: Aoqin Claimed Victim: Union Gap School District Date Discovered: 2026-12-17 17:10:15.827794 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af951e3328520c24a0dcd19 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://cti.fyi/groups/Aoqin.html
 
-Shionogi & Co., Ltd. (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
-Threat Syndicate: N0n Claimed Victim: Shionogi & Co., Ltd. Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#shionogi-co-ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Toronto Metropolitan University (Aoqin)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T16:11:00+00:00
+Threat Syndicate: Aoqin Claimed Victim: Toronto Metropolitan University Date Published: 2026-12-17 16:11:00 Date Discovered: 2026-12-02 17:09:45.184837 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af247c6f5049d2bf0ce55f2 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://cti.fyi/groups/Aoqin.html
 
-Harley Davidson Motor Company (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
-Threat Syndicate: N0n Claimed Victim: Harley Davidson Motor Company Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#harley-davidson-motor-company Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Gateway Medical Associates (Booba Project)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T15:57:22+00:00
+Threat Syndicate: Booba Project Claimed Victim: Gateway Medical Associates Date Published: 2026-12-17 15:57:22 Date Discovered: 2026-12-17 16:07:31.746343 Post URL: http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/#gateway-medical-associates Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://cti.fyi/groups/Booba Project.html
+
+Vision Products (AiLock)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T13:02:27+00:00
+Threat Syndicate: AiLock Claimed Victim: Vision Products Date Discovered: 2026-12-17 13:02:27.599301 Post URL: http://dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion/#vision-products Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/AiLock.html
+
+LanzaTech (AiLock)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T13:02:27+00:00
+Threat Syndicate: AiLock Claimed Victim: LanzaTech Date Discovered: 2026-12-17 13:02:27.599301 Post URL: http://dhnsppqjaaa22lsqxl2tfhji4ca43743kubltnodvsft3hkvai77p6ad.onion/#lanzatech Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/AiLock.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=22; shown=5; undated excluded=0
+CISA KEV: OK; recent=24; shown=5; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
 SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
-Cisco Talos: OK; recent=1; shown=1; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
 Unit 42: OK; recent=1; shown=1; undated excluded=0
-Securelist: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=13; shown=5; undated excluded=0
-SecurityWeek: OK; recent=8; shown=5; undated excluded=0
-RansomLook: OK; recent=27; shown=5; undated excluded=0
-CTI.fyi: OK; recent=39; shown=5; undated excluded=0
+BleepingComputer: OK; recent=15; shown=5; undated excluded=0
+SecurityWeek: OK; recent=6; shown=5; undated excluded=0
+RansomLook: OK; recent=49; shown=5; undated excluded=0
+CTI.fyi: OK; recent=36; shown=5; undated excluded=0
