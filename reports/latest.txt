@@ -1,4 +1,4 @@
-CYBER DAILY — 2026-12-16 19:31 UTC
+CYBER DAILY — 2026-12-17 01:49 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
 30 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
@@ -75,17 +75,17 @@ No feed summary supplied. Open the original source for details.
 CVEs: Not stated in feed
 https://isc.sans.edu/diary/rss/33630
 
-Who Can Pull the Plug on December 24?, (Wed, Dec 16th)
-SANS Internet Storm Center | Research / advisory | 2026-12-16T00:11:40+00:00
-It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.
-CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33628
-
 Bridging PR and cyber research with Blake Thompson Heuer
 Cisco Talos | Research / advisory | 2026-12-16T11:00:00+00:00
 What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age. Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe. Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche. Blake Thompson Heuer: It's pretty niche and I came to the public relations business by way of journalism. I started my career actually as an intern way out in the Jerusalem bureau for the Associated Press before making my way to Washington D.C. and starting to cover cybersecurity. Back then it was all about the cloud migration. This is circa 2013, 2014. A lot of critical infrastructure companies were just starting to wrap their heads around what cyber would even mean for them. There was a really cool opportunity to forge ahead with what became a career for me and latch on to this really nascent and interesting beat. I know a lot of Talos folks would say that cybersecurity was around before then, but I feel like that was a pretty pivotal moment with the Sony Pictures hack and some of these big events that really catapulted it into the public conversation. So, I wrote about it for a while at Politico and covered that niche critical infrastructure slice of the pie. How are electric utilities protecting themselves against hackers? How are oil and gas companies doing so? What are the threats to these lesser-known industrial control systems that probably shouldn't be facing the internet at all, let's face it, but still come under threat? From there, I made my way to a company called Synac, which was on the penetration testing side, having a bunch of different security researchers around the world vet systems. I learned a lot about the red team inside of the house there before joining Cisco about a year ago on the security PR team. It's been a pretty natural transition, honestly. I was familiar with some Cisco folks from my time as a journalist, which has been interesting seeing the other side of the coin here. It's been an exciting time at Cisco and working so closely with Talos, the tip of the spear with these latest and greatest AI threats. It's a really exciting time. There's never a dull moment. AC: I'm curious what your favorite part of representing Talos is and what you find to be the most challenging part of your day-to-day. BTH: Talos has built up over many, many years a sterling reputation in the cybersecurity industry. As we all know, and certainly security practitioners know this well, trust is very hard to win in this business and it's all too easy to lose. All it takes is a massive breach or a problem with anything that I see in my day-to-day, monitoring the news. It's a scary world out there. There's a lot going on. I think Cisco Talos has done an incredible job of keeping a stewardship of customers and keeping the bad guys in check, building that up over many years. As far as the most challenging part, it can be difficult sometimes to translate the importance of technical research for certain audiences. Obviously, the practitioners are going to get it. They are going to take in all the technical data and use it to better defend their networks, apply whatever Snort rules they need to run. All of that is great, but how am I going to convey what a Snort rule is to somebody who doesn't collect Snorties and doesn't have the context? Want to see more? Watch the full interview , and don’t forget to subscribe to our YouTube channel for future episodes of Humans of Talos.
 CVEs: Not stated in feed
 https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+
+The Future of OAuth Threats
+Unit 42 | Research / advisory | 2026-12-16T23:00:45+00:00
+Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/future-of-oauth-threats/
 
 Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution
 Securelist | Research / advisory | 2026-12-16T08:00:30+00:00
@@ -93,35 +93,35 @@ The pickle serialization format is popular with Python developers for good reaso
 CVEs: Not stated in feed
 https://securelist.com/python-pickle-exploitation/122317/
 
-Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks
-BleepingComputer | Research / advisory | 2026-12-16T19:04:36+00:00
-Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]
+US Justice Department confirms cyberattack amid AI hacking wave
+BleepingComputer | Research / advisory | 2026-12-17T01:34:34+00:00
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
 
-24-year-old Oracle24Shell database flaw lets remote hackers run commands
-BleepingComputer | Research / advisory | 2026-12-16T18:15:05+00:00
-A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]
+Luxury watchmaker OMEGA discloses data breach impacting customers
+BleepingComputer | Research / advisory | 2026-12-16T22:32:21+00:00
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/
+https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
 
-RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives
-BleepingComputer | Research / advisory | 2026-12-16T16:46:07+00:00
-A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]
+Hostelworld data breach exposes guest bookings, contact details
+BleepingComputer | Research / advisory | 2026-12-16T21:37:40+00:00
+Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/
+https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
 
-CISA warns of critical VMware vCenter Server flaw exploited in attacks
-BleepingComputer | Research / advisory | 2026-12-16T15:28:51+00:00
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]
+Resy dining reservation service taken offline after security incident
+BleepingComputer | Research / advisory | 2026-12-16T20:46:03+00:00
+Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/
 
-The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure
-BleepingComputer | Research / advisory | 2026-12-16T15:00:10+00:00
-As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]
+Hackers exploit critical FortiWeb flaw to create rogue admin accounts
+BleepingComputer | Research / advisory | 2026-12-16T20:42:34+00:00
+Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
 
 Recently Patched FortiWeb Vulnerability Comes Under Attack
 SecurityWeek | Research / advisory | 2026-12-16T14:22:28+00:00
@@ -153,78 +153,78 @@ Three major US insurers revealed intrusions this week, with MetLife and Athene r
 CVEs: Not stated in feed
 https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
 
-Atlantis Management Group By qilin
-RansomLook | Ransomware claim / observation | 2026-12-16T19:15:30+00:00
-Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+kmkconsultinginc.com By 2027 dataleaks
+RansomLook | Ransomware claim / observation | 2026-12-16T23:15:05+00:00
+KMK Consulting has 5,147 files spanning pharmaceutical research, health-data analysis and client work. One prescription-claim analysis contains 169,145 populated rows, each carrying a distinct pseudonymous patient identifier, claim dates and formulary-restriction outcomes. These are research subjects behind tokens, not named KMK patients. Another research extract links five pseudonymous residents to 6,873 populated data rows covering admissions, diagnoses, assessments, medications and incidents. Current client work includes health-economics analysis, evidence strategy and access to Medicare and Medicaid data for pharmaceutical research. The archive also contains a workforce report with employee IDs, race, gender and job titles, plus a vendor register with tax identifiers and contact details. KMK’s exposure is not just confidential pharmaceutical planning: it holds substantial clinical research data whose tokens, dates and care histories could still matter to clients and the people behind them. Countdown: 237h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.ransomlook.io//group/2027%20dataleaks
 
-Company #404 By n0n
-RansomLook | Ransomware claim / observation | 2026-12-16T19:15:27+00:00
-equipment financing · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+kolster.fi By 2027 dataleaks
+RansomLook | Ransomware claim / observation | 2026-12-16T23:15:04+00:00
+Kolster’s 12,539 files expose far more than published patents and trademark registrations. Client-system exports include 86,029 unbilled work entries and more than 20,000 client and applicant records, with names, addresses, contact details, credit flags and active-portfolio figures. Current action trackers connect client matters to responsible attorneys, deadlines, drafting notes and invoicing tasks. A 2026 sales budget lays out client-by-client forecasts and monthly targets; internal price schedules show planned fee changes and commercial margins. The leak also reaches live operations. A December 2026 steering review records a SharePoint integration outage caused by an expired secret, warning that edited Word documents may not have synchronized correctly. Another internal review describes duplicate client email addresses causing delivery problems and criticizes the client-communication system’s usability. For a firm entrusted with confidential inventions, brand disputes and product plans, this is a client-confidence problem as much as an IT one. Portfolio reporting, attorney workloads, commercial strategy and client-communication weaknesses are all visible together. Countdown: 237h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/2027%20dataleaks
 
-Company #403 By n0n
-RansomLook | Ransomware claim / observation | 2026-12-16T19:15:26+00:00
-department store retail · Canada Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+legacyhealthllc.com By 2027 dataleaks
+RansomLook | Ransomware claim / observation | 2026-12-16T23:15:03+00:00
+Legacy Health’s 1,930 files expose a hospital revenue-cycle operation in unusually close detail. Just two monthly exports from October and November 2026 contain 227,318 revenue entries with patient names, birth dates, encounter identifiers, charges and personal demographics. The same months add 72,683 payment and adjustment entries and 6,781 generated-claim rows. A separate medical-document set holds 625 PDFs totaling 12,533 pages. Discharge summaries and insurer appeals identify patients, clinicians, diagnoses, procedures, medications and medical-record numbers; some records extend into late 2026. Older accounting extracts add more than 160,000 rows, including detailed patient and service histories. Remittance documents show claim payments and denials alongside patient billing data. This is not an abstract compliance problem. Legacy’s files connect hospital clients’ finances to identifiable patients’ intimate care, exposing both to scrutiny. Internal whistleblowing reports add employee complaints and workplace allegations to a leak already rich in clinical and financial consequences. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/2027%20dataleaks
 
-Company #402 By n0n
-RansomLook | Ransomware claim / observation | 2026-12-16T19:15:25+00:00
-cloud data platform software · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+legalaid.nsw.gov.au By 2027 dataleaks
+RansomLook | Ransomware claim / observation | 2026-12-16T23:15:01+00:00
+Legal Aid NSW’s 6,763-file archive exposes 264 trust-payment emails covering 126 numbered requests. Of these, 209 messages populate the client, file and payment total, while a separate receipts-and-payments ledger ties client identities and matter references to trust transactions. Settlement-related files span 75 distinct matter references. The client exposure extends far beyond account administration. One family-law case series contains 405 documents, another client’s legal and medical series contains 322, and a property-matter series contains 233. Their contents include family and mediation correspondence, health records, treatment updates, expert reports, valuations, settlement negotiations and payment instructions. Dormant-trust reports preserve client balances and the internal handling of undistributed funds. Together, these records connect legal problems with medical histories, family disputes, finances and trust money. Clients can see sensitive case details exposed alongside the internal decisions controlling when and how their funds move, placing Legal Aid’s confidentiality duties and financial controls under uncomfortable scrutiny. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/2027%20dataleaks
 
-Company #401 By n0n
-RansomLook | Ransomware claim / observation | 2026-12-16T19:15:24+00:00
-advertising and media agency (Starcom) · France Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+liakaslaw.com By 2027 dataleaks
+RansomLook | Ransomware claim / observation | 2026-12-16T23:15:00+00:00
+Liakas Law’s archive exposes 812 named matters in its Platinum working case lists, with 499 entries containing injury or treatment details and 236 containing insurance-coverage information. Clients’ accident histories, surgical treatment, litigation posture and policy limits sit beside the firm’s assessment of settlement prospects. A separate litigation workbook holds 345 named matters across five insurance-focused case lists, including 273 entries with coverage details. Hundreds of settled-case entries preserve client identities and resolution dates, giving a broad view of how injury claims moved through the practice. Medical and surgical records track procedures, providers, follow-up care and case readiness. Personal and surgical funding files connect clients to requested amounts, funding companies and approval decisions, exposing not just medical need but the financial pressure surrounding litigation. For plaintiffs, this means private injuries, treatment and financial vulnerability become visible outside the lawyer-client relationship. For Liakas Law, insurers, opposing parties, medical providers and funding companies can all see how cases were evaluated and prepared. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/2027%20dataleaks
 
-IRCCS Ospedale San Raffaele (anubis)
-CTI.fyi | Ransomware claim / observation | 2026-12-16T19:05:49+00:00
-Threat Syndicate: anubis Claimed Victim: IRCCS Ospedale San Raffaele Date Discovered: 2026-12-16 19:05:49.895962 Post URL: http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/YYuiwxdYcT+uiFgMQDvSWlPx11MG4aUJSPyV1qWSH+yg4fjvoyRMl6auyTFI5USlinSedA901QunheYMremI0QnJtUFJI Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Company #381 (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T01:07:56+00:00
+Threat Syndicate: N0n Claimed Victim: Company #381 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-381 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/anubis.html
+https://cti.fyi/groups/N0n.html
 
-Ardian (Whitearmor)
-CTI.fyi | Ransomware claim / observation | 2026-12-16T18:27:36+00:00
-Threat Syndicate: Whitearmor Claimed Victim: Ardian Date Published: 2026-12-16 18:27:36 Date Discovered: 2026-12-16 19:09:37.127687 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/ardian Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Company #382 (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T01:07:56+00:00
+Threat Syndicate: N0n Claimed Victim: Company #382 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-382 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Whitearmor.html
+https://cti.fyi/groups/N0n.html
 
-intersolutions.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-16T18:09:04+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: intersolutions.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/intersolutions Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Company #383 (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T01:07:56+00:00
+Threat Syndicate: N0n Claimed Victim: Company #383 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-383 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/N0n.html
 
-inspyrsolutions.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-16T18:09:04+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: inspyrsolutions.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/inspyrsolutions Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Company #384 (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T01:07:56+00:00
+Threat Syndicate: N0n Claimed Victim: Company #384 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-384 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/N0n.html
 
-infinityrehab.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-16T18:09:04+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: infinityrehab.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/infinityrehab Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Company #385 (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T01:07:56+00:00
+Threat Syndicate: N0n Claimed Victim: Company #385 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-385 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/N0n.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=23; shown=5; undated excluded=0
+CISA KEV: OK; recent=22; shown=5; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
+SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
 Cisco Talos: OK; recent=1; shown=1; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
-Unit 42: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
 Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=12; shown=5; undated excluded=0
+BleepingComputer: OK; recent=15; shown=5; undated excluded=0
 SecurityWeek: OK; recent=9; shown=5; undated excluded=0
-RansomLook: OK; recent=45; shown=5; undated excluded=0
-CTI.fyi: OK; recent=41; shown=5; undated excluded=0
+RansomLook: OK; recent=49; shown=5; undated excluded=0
+CTI.fyi: OK; recent=25; shown=5; undated excluded=0

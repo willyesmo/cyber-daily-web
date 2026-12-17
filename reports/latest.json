@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:31:41.588826+00:00",
+  "generated": "2026-12-17T01:49:55.800373+00:00",
   "hours": 24,
   "items": [
     {
@@ -115,17 +115,6 @@
       "published": "2026-12-16T04:25:11+00:00"
     },
     {
-      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "feed_id": "https://isc.sans.edu/diary/rss/33628",
-      "date": "Wed, 16 Dec 2026 00:11:40 GMT",
-      "detail": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-16T00:11:40+00:00"
-    },
-    {
       "title": "Bridging PR and cyber research with Blake Thompson Heuer",
       "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
       "feed_id": "6b203f156c846b000190afb4",
@@ -135,6 +124,17 @@
       "kind": "Research / advisory",
       "source": "Cisco Talos",
       "published": "2026-12-16T11:00:00+00:00"
+    },
+    {
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=191068",
+      "date": "Wed, 16 Dec 2026 23:00:45 +0000",
+      "detail": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42\u2019s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-16T23:00:45+00:00"
     },
     {
       "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
@@ -148,59 +148,59 @@
       "published": "2026-12-16T08:00:30+00:00"
     },
     {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "date": "Wed, 16 Dec 2026 14:04:36 -0500",
-      "detail": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "date": "Wed, 16 Dec 2026 20:34:34 -0500",
+      "detail": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-16T19:04:36+00:00"
+      "published": "2026-12-17T01:34:34+00:00"
     },
     {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "date": "Wed, 16 Dec 2026 13:15:05 -0500",
-      "detail": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "date": "Wed, 16 Dec 2026 17:32:21 -0500",
+      "detail": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-16T18:15:05+00:00"
+      "published": "2026-12-16T22:32:21+00:00"
     },
     {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "date": "Wed, 16 Dec 2026 11:46:07 -0500",
-      "detail": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "date": "Wed, 16 Dec 2026 16:37:40 -0500",
+      "detail": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-16T16:46:07+00:00"
+      "published": "2026-12-16T21:37:40+00:00"
     },
     {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "date": "Wed, 16 Dec 2026 10:28:51 -0500",
-      "detail": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "date": "Wed, 16 Dec 2026 15:46:03 -0500",
+      "detail": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-16T15:28:51+00:00"
+      "published": "2026-12-16T20:46:03+00:00"
     },
     {
-      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "date": "Wed, 16 Dec 2026 10:00:10 -0500",
-      "detail": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "date": "Wed, 16 Dec 2026 15:42:34 -0500",
+      "detail": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-16T15:00:10+00:00"
+      "published": "2026-12-16T20:42:34+00:00"
     },
     {
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -258,121 +258,121 @@
       "published": "2026-12-16T11:31:30+00:00"
     },
     {
-      "title": "Atlantis Management Group By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "6e27ef71c24e8505875d8d83901ec9a479c5383e899a7eb8dacd8d3200293f02",
-      "date": "Wed, 16 Dec 2026 19:15:30 GMT",
-      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "kmkconsultinginc.com By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "f797c3dfa1552b805c3210fd01134cc49760e25653aad7a29eaaf821b86a7b24",
+      "date": "Wed, 16 Dec 2026 23:15:05 GMT",
+      "detail": "KMK Consulting has 5,147 files spanning pharmaceutical research, health-data analysis and client work. One prescription-claim analysis contains 169,145 populated rows, each carrying a distinct pseudonymous patient identifier, claim dates and formulary-restriction outcomes. These are research subjects behind tokens, not named KMK patients. Another research extract links five pseudonymous residents to 6,873 populated data rows covering admissions, diagnoses, assessments, medications and incidents. Current client work includes health-economics analysis, evidence strategy and access to Medicare and Medicaid data for pharmaceutical research. The archive also contains a workforce report with employee IDs, race, gender and job titles, plus a vendor register with tax identifiers and contact details. KMK\u2019s exposure is not just confidential pharmaceutical planning: it holds substantial clinical research data whose tokens, dates and care histories could still matter to clients and the people behind them. Countdown: 237h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-16T19:15:30+00:00"
+      "published": "2026-12-16T23:15:05+00:00"
     },
     {
-      "title": "Company #404 By n0n",
-      "url": "https://www.ransomlook.io//group/n0n",
-      "feed_id": "bbf449eff984a8e3eed74dae247afea5cc622a7261886483377bb0e406ad00ea",
-      "date": "Wed, 16 Dec 2026 19:15:27 GMT",
-      "detail": "equipment financing \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "kolster.fi By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "fcebbf296c1369a2c378d4b2198abf8ecf60e9fc808301d26b0ca786c38e47ef",
+      "date": "Wed, 16 Dec 2026 23:15:04 GMT",
+      "detail": "Kolster\u2019s 12,539 files expose far more than published patents and trademark registrations. Client-system exports include 86,029 unbilled work entries and more than 20,000 client and applicant records, with names, addresses, contact details, credit flags and active-portfolio figures. Current action trackers connect client matters to responsible attorneys, deadlines, drafting notes and invoicing tasks. A 2026 sales budget lays out client-by-client forecasts and monthly targets; internal price schedules show planned fee changes and commercial margins. The leak also reaches live operations. A December 2026 steering review records a SharePoint integration outage caused by an expired secret, warning that edited Word documents may not have synchronized correctly. Another internal review describes duplicate client email addresses causing delivery problems and criticizes the client-communication system\u2019s usability. For a firm entrusted with confidential inventions, brand disputes and product plans, this is a client-confidence problem as much as an IT one. Portfolio reporting, attorney workloads, commercial strategy and client-communication weaknesses are all visible together. Countdown: 237h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-16T19:15:27+00:00"
+      "published": "2026-12-16T23:15:04+00:00"
     },
     {
-      "title": "Company #403 By n0n",
-      "url": "https://www.ransomlook.io//group/n0n",
-      "feed_id": "83b897962f877e544a62c71abac8d3a893ba7b1ec9c4453c0cf8727a6e45f45f",
-      "date": "Wed, 16 Dec 2026 19:15:26 GMT",
-      "detail": "department store retail \u00b7 Canada Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "legacyhealthllc.com By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "a2fff4276f2144b70baea740c9a4010fcca366092eba7d12eb7d609366688050",
+      "date": "Wed, 16 Dec 2026 23:15:03 GMT",
+      "detail": "Legacy Health\u2019s 1,930 files expose a hospital revenue-cycle operation in unusually close detail. Just two monthly exports from October and November 2026 contain 227,318 revenue entries with patient names, birth dates, encounter identifiers, charges and personal demographics. The same months add 72,683 payment and adjustment entries and 6,781 generated-claim rows. A separate medical-document set holds 625 PDFs totaling 12,533 pages. Discharge summaries and insurer appeals identify patients, clinicians, diagnoses, procedures, medications and medical-record numbers; some records extend into late 2026. Older accounting extracts add more than 160,000 rows, including detailed patient and service histories. Remittance documents show claim payments and denials alongside patient billing data. This is not an abstract compliance problem. Legacy\u2019s files connect hospital clients\u2019 finances to identifiable patients\u2019 intimate care, exposing both to scrutiny. Internal whistleblowing reports add employee complaints and workplace allegations to a leak already rich in clinical and financial consequences. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-16T19:15:26+00:00"
+      "published": "2026-12-16T23:15:03+00:00"
     },
     {
-      "title": "Company #402 By n0n",
-      "url": "https://www.ransomlook.io//group/n0n",
-      "feed_id": "ab11d87e608a55f6fa3d68c947b28f7a6848df9fc560666b9f66e221101a7ee3",
-      "date": "Wed, 16 Dec 2026 19:15:25 GMT",
-      "detail": "cloud data platform software \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "legalaid.nsw.gov.au By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "66afce8e957359bf754e7db31387048d62a2b62d738247f79dda4a3abd764309",
+      "date": "Wed, 16 Dec 2026 23:15:01 GMT",
+      "detail": "Legal Aid NSW\u2019s 6,763-file archive exposes 264 trust-payment emails covering 126 numbered requests. Of these, 209 messages populate the client, file and payment total, while a separate receipts-and-payments ledger ties client identities and matter references to trust transactions. Settlement-related files span 75 distinct matter references. The client exposure extends far beyond account administration. One family-law case series contains 405 documents, another client\u2019s legal and medical series contains 322, and a property-matter series contains 233. Their contents include family and mediation correspondence, health records, treatment updates, expert reports, valuations, settlement negotiations and payment instructions. Dormant-trust reports preserve client balances and the internal handling of undistributed funds. Together, these records connect legal problems with medical histories, family disputes, finances and trust money. Clients can see sensitive case details exposed alongside the internal decisions controlling when and how their funds move, placing Legal Aid\u2019s confidentiality duties and financial controls under uncomfortable scrutiny. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-16T19:15:25+00:00"
+      "published": "2026-12-16T23:15:01+00:00"
     },
     {
-      "title": "Company #401 By n0n",
-      "url": "https://www.ransomlook.io//group/n0n",
-      "feed_id": "92c807daef974655e2b55f68ec76081c64d117c27112697c09a6a1918a9359d9",
-      "date": "Wed, 16 Dec 2026 19:15:24 GMT",
-      "detail": "advertising and media agency (Starcom) \u00b7 France Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "liakaslaw.com By 2027 dataleaks",
+      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
+      "feed_id": "7d3be6c69ac21efefa784bb2453d92898099e6fb8a2cb86851c81e1e3b69cd93",
+      "date": "Wed, 16 Dec 2026 23:15:00 GMT",
+      "detail": "Liakas Law\u2019s archive exposes 812 named matters in its Platinum working case lists, with 499 entries containing injury or treatment details and 236 containing insurance-coverage information. Clients\u2019 accident histories, surgical treatment, litigation posture and policy limits sit beside the firm\u2019s assessment of settlement prospects. A separate litigation workbook holds 345 named matters across five insurance-focused case lists, including 273 entries with coverage details. Hundreds of settled-case entries preserve client identities and resolution dates, giving a broad view of how injury claims moved through the practice. Medical and surgical records track procedures, providers, follow-up care and case readiness. Personal and surgical funding files connect clients to requested amounts, funding companies and approval decisions, exposing not just medical need but the financial pressure surrounding litigation. For plaintiffs, this means private injuries, treatment and financial vulnerability become visible outside the lawyer-client relationship. For Liakas Law, insurers, opposing parties, medical providers and funding companies can all see how cases were evaluated and prepared. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-16T19:15:24+00:00"
+      "published": "2026-12-16T23:15:00+00:00"
     },
     {
-      "title": "IRCCS Ospedale San Raffaele (anubis)",
-      "url": "https://cti.fyi/groups/anubis.html",
-      "feed_id": "74585f9b3502abc5f54460d49374185c",
-      "date": "Wed, 16 Dec 2026 19:05:49 +0000",
-      "detail": "Threat Syndicate: anubis Claimed Victim: IRCCS Ospedale San Raffaele Date Discovered: 2026-12-16 19:05:49.895962 Post URL: http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/YYuiwxdYcT+uiFgMQDvSWlPx11MG4aUJSPyV1qWSH+yg4fjvoyRMl6auyTFI5USlinSedA901QunheYMremI0QnJtUFJI Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #381 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "e4f488eb9f709e03ae16a88233f54437",
+      "date": "Thu, 17 Dec 2026 01:07:56 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #381 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-381 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-16T19:05:49+00:00"
+      "published": "2026-12-17T01:07:56+00:00"
     },
     {
-      "title": "Ardian (Whitearmor)",
-      "url": "https://cti.fyi/groups/Whitearmor.html",
-      "feed_id": "8e9b407f11079c293dd6417c3f7aa649",
-      "date": "Wed, 16 Dec 2026 18:27:36 +0000",
-      "detail": "Threat Syndicate: Whitearmor Claimed Victim: Ardian Date Published: 2026-12-16 18:27:36 Date Discovered: 2026-12-16 19:09:37.127687 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/ardian Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #382 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "b70f8af15d12afa38c03b05fae4be82e",
+      "date": "Thu, 17 Dec 2026 01:07:56 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #382 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-382 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-16T18:27:36+00:00"
+      "published": "2026-12-17T01:07:56+00:00"
     },
     {
-      "title": "intersolutions.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "5a59bc2fe9544abf04668431c5673d7f",
-      "date": "Wed, 16 Dec 2026 18:09:04 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: intersolutions.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/intersolutions Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #383 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "5158044705caec3592938c2af0ca6aa7",
+      "date": "Thu, 17 Dec 2026 01:07:56 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #383 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-383 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-16T18:09:04+00:00"
+      "published": "2026-12-17T01:07:56+00:00"
     },
     {
-      "title": "inspyrsolutions.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "b1c6ba29634463d976fb401a08eebbdf",
-      "date": "Wed, 16 Dec 2026 18:09:04 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: inspyrsolutions.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/inspyrsolutions Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #384 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "111ac0305f13fe2f157854498786a20f",
+      "date": "Thu, 17 Dec 2026 01:07:56 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #384 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-384 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-16T18:09:04+00:00"
+      "published": "2026-12-17T01:07:56+00:00"
     },
     {
-      "title": "infinityrehab.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "ea472ab3d1302a566e7805c4603648a0",
-      "date": "Wed, 16 Dec 2026 18:09:04 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: infinityrehab.com Date Discovered: 2026-12-16 18:09:04.778516 Post URL: https://2027-dataleaks.at/leak/infinityrehab Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #385 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "35a6a62d5a9e3d129b312ad3ab4a1451",
+      "date": "Thu, 17 Dec 2026 01:07:56 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #385 Date Discovered: 2026-12-17 01:07:56.284064 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-385 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-16T18:09:04+00:00"
+      "published": "2026-12-17T01:07:56+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 23,
+      "recent": 22,
       "shown": 5,
       "undated": 0
     },
@@ -386,8 +386,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 3,
-      "shown": 3,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -414,8 +414,8 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
@@ -442,7 +442,7 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 12,
+      "recent": 15,
       "shown": 5,
       "undated": 0
     },
@@ -456,14 +456,14 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 45,
+      "recent": 49,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 41,
+      "recent": 25,
       "shown": 5,
       "undated": 0
     }
