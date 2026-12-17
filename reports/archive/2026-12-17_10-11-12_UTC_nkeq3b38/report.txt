@@ -1,0 +1,224 @@
+CYBER DAILY — 2026-12-17 10:11 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+29 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2022-32793
+Fabricante: Apple
+Producto: Multiple Products
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793
+
+CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2022-26771
+Fabricante: Apple
+Producto: Multiple Products
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771
+
+CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2024-3157
+Fabricante: Google
+Producto: Chromium
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-30
+Uso conocido en ransomware: Unknown
+Notas de CISA: This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157
+
+CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-120017
+Fabricante: SAP
+Producto: NetWeaver AS ABAP and ABAP Platform
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017
+
+CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
+"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable. Catalog addition date is not the attack date.
+CVEs: CVE-2025-29927
+Fabricante: Vercel
+Producto: Next.js
+Acción requerida: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.
+Fecha límite indicada por CISA: 2026-12-19
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927
+
+ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)
+SANS Internet Storm Center | Research / advisory | 2026-12-17T02:55:12+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33634
+
+Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)
+SANS Internet Storm Center | Research / advisory | 2026-12-16T15:38:20+00:00
+I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33632
+
+Bridging PR and cyber research with Blake Thompson Heuer
+Cisco Talos | Research / advisory | 2026-12-16T11:00:00+00:00
+What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age. Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe. Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche. Blake Thompson Heuer: It's pretty niche and I came to the public relations business by way of journalism. I started my career actually as an intern way out in the Jerusalem bureau for the Associated Press before making my way to Washington D.C. and starting to cover cybersecurity. Back then it was all about the cloud migration. This is circa 2013, 2014. A lot of critical infrastructure companies were just starting to wrap their heads around what cyber would even mean for them. There was a really cool opportunity to forge ahead with what became a career for me and latch on to this really nascent and interesting beat. I know a lot of Talos folks would say that cybersecurity was around before then, but I feel like that was a pretty pivotal moment with the Sony Pictures hack and some of these big events that really catapulted it into the public conversation. So, I wrote about it for a while at Politico and covered that niche critical infrastructure slice of the pie. How are electric utilities protecting themselves against hackers? How are oil and gas companies doing so? What are the threats to these lesser-known industrial control systems that probably shouldn't be facing the internet at all, let's face it, but still come under threat? From there, I made my way to a company called Synac, which was on the penetration testing side, having a bunch of different security researchers around the world vet systems. I learned a lot about the red team inside of the house there before joining Cisco about a year ago on the security PR team. It's been a pretty natural transition, honestly. I was familiar with some Cisco folks from my time as a journalist, which has been interesting seeing the other side of the coin here. It's been an exciting time at Cisco and working so closely with Talos, the tip of the spear with these latest and greatest AI threats. It's a really exciting time. There's never a dull moment. AC: I'm curious what your favorite part of representing Talos is and what you find to be the most challenging part of your day-to-day. BTH: Talos has built up over many, many years a sterling reputation in the cybersecurity industry. As we all know, and certainly security practitioners know this well, trust is very hard to win in this business and it's all too easy to lose. All it takes is a massive breach or a problem with anything that I see in my day-to-day, monitoring the news. It's a scary world out there. There's a lot going on. I think Cisco Talos has done an incredible job of keeping a stewardship of customers and keeping the bad guys in check, building that up over many years. As far as the most challenging part, it can be difficult sometimes to translate the importance of technical research for certain audiences. Obviously, the practitioners are going to get it. They are going to take in all the technical data and use it to better defend their networks, apply whatever Snort rules they need to run. All of that is great, but how am I going to convey what a Snort rule is to somebody who doesn't collect Snorties and doesn't have the context? Want to see more? Watch the full interview , and don’t forget to subscribe to our YouTube channel for future episodes of Humans of Talos.
+CVEs: Not stated in feed
+https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+
+The Future of OAuth Threats
+Unit 42 | Research / advisory | 2026-12-16T23:00:45+00:00
+Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/future-of-oauth-threats/
+
+New GhostBroker Android malware uses 133 exploits to root devices
+BleepingComputer | Research / advisory | 2026-12-17T10:00:00+00:00
+A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
+
+US Justice Department confirms cyberattack amid AI hacking wave
+BleepingComputer | Research / advisory | 2026-12-17T01:34:34+00:00
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+
+Luxury watchmaker OMEGA discloses data breach impacting customers
+BleepingComputer | Research / advisory | 2026-12-16T22:32:21+00:00
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+
+Hostelworld data breach exposes guest bookings, contact details
+BleepingComputer | Research / advisory | 2026-12-16T21:37:40+00:00
+Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+
+Resy dining reservation service taken offline after security incident
+BleepingComputer | Research / advisory | 2026-12-16T20:46:03+00:00
+Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/
+
+Irregular Bags $200 Million at $1.5 Billion Valuation
+SecurityWeek | Research / advisory | 2026-12-17T05:31:30+00:00
+The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/
+
+Recently Patched FortiWeb Vulnerability Comes Under Attack
+SecurityWeek | Research / advisory | 2026-12-16T14:22:28+00:00
+Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .
+CVEs: CVE-2026-142383
+https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
+
+Oracle Patches 797 Vulnerabilities With December 2026 CSPU
+SecurityWeek | Research / advisory | 2026-12-16T13:05:45+00:00
+Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/
+
+$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion
+SecurityWeek | Research / advisory | 2026-12-16T13:00:23+00:00
+The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
+
+Trend Micro Hacked via NemesIIS Vulnerability
+SecurityWeek | Research / advisory | 2026-12-16T12:30:20+00:00
+Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+
+Weinberg Wheeler Hudgins Gunn & Dial By leakeddata
+RansomLook | Ransomware claim / observation | 2026-12-17T09:14:34+00:00
+Weinberg, Wheeler, Hudgins, Gunn & Dial, LLC is a national litigation firm specializing in constructio… Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/leakeddata
+
+FTI · UHNW FIDUCIARY By sanguis
+RansomLook | Ransomware claim / observation | 2026-12-17T08:14:59+00:00
+CASE-11 Status: open Records: 192,632 Sector: Wealth / Fiduciary Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/sanguis
+
+Chesterfield Township By rhysida
+RansomLook | Ransomware claim / observation | 2026-12-17T07:14:29+00:00
+Chesterfield Township 19,863 PDFs: letters, applications, permits, court papers, scans3,376 DOCX, 1,161 DOC, 2,471 XLSX, 595 XLS, 116 PPTX - working documents1,794 images: scanned IDs, licences, birth certificates, photos1,166 unique Social Security numbers8 Outlook archives (PST): about 14,000 e-mails, 2005-20265 Exchange databasesOutlook messages, CSV registers (checks, ACH, Positive Pay) More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+rt-pitanie.ru By gorgona
+RansomLook | Ransomware claim / observation | 2026-12-17T07:14:06+00:00
+Revenue: 19.2m$ Employees: 600-700 Data exfiltrated: none Sample size: none Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/gorgona
+
+Measurement Inc By endzone
+RansomLook | Ransomware claim / observation | 2026-12-17T07:14:04+00:00
+Measurment Inc is in the education sector and is a mid-size to large company and a leading provider in their core services. We have over 500GB of data and have encrypted systems on the network. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/endzone
+
+ALDO Group Inc. (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
+Threat Syndicate: N0n Claimed Victim: ALDO Group Inc. Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#aldo-group-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+Amount Inc. (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
+Threat Syndicate: N0n Claimed Victim: Amount Inc. Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#amount-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+Aspire Lifestyles (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
+Threat Syndicate: N0n Claimed Victim: Aspire Lifestyles Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#aspire-lifestyles Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+Shionogi & Co., Ltd. (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
+Threat Syndicate: N0n Claimed Victim: Shionogi & Co., Ltd. Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#shionogi-co-ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+Harley Davidson Motor Company (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-17T09:07:37+00:00
+Threat Syndicate: N0n Claimed Victim: Harley Davidson Motor Company Date Discovered: 2026-12-17 09:07:37.305467 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#harley-davidson-motor-company Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=22; shown=5; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
+Cisco Talos: OK; recent=1; shown=1; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=13; shown=5; undated excluded=0
+SecurityWeek: OK; recent=8; shown=5; undated excluded=0
+RansomLook: OK; recent=27; shown=5; undated excluded=0
+CTI.fyi: OK; recent=39; shown=5; undated excluded=0
