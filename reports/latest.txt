@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-17 22:17 UTC
+CYBER DAILY — 2026-12-18 05:39 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-30 entries selected. Feed excerpts, not full-article or AI analysis.
+29 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability
@@ -39,29 +39,17 @@ Uso conocido en ransomware: Unknown
 Notas de CISA: https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146
 
-CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
-Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2022-32793
-Fabricante: Apple
-Producto: Multiple Products
-Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-19
-Uso conocido en ransomware: Unknown
-Notas de CISA: https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793
+ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)
+SANS Internet Storm Center | Research / advisory | 2026-12-18T03:05:10+00:00
+No feed summary supplied. Open the original source for details.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33640
 
-CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-16T00:00:00+00:00
-Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2022-26771
-Fabricante: Apple
-Producto: Multiple Products
-Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-19
-Uso conocido en ransomware: Unknown
-Notas de CISA: https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771
+Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)
+SANS Internet Storm Center | Research / advisory | 2026-12-18T01:04:20+00:00
+If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior leadership: "Saw this in the news: are we vulnerable? What are we doing about it?"
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33636
 
 Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)
 SANS Internet Storm Center | Research / advisory | 2026-12-17T11:41:08+00:00
@@ -69,23 +57,17 @@ SANS Internet Storm Center | Research / advisory | 2026-12-17T11:41:08+00:00
 CVEs: Not stated in feed
 https://isc.sans.edu/diary/rss/33596
 
-ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)
-SANS Internet Storm Center | Research / advisory | 2026-12-17T02:55:12+00:00
-No feed summary supplied. Open the original source for details.
-CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33634
-
 Pour one out for our incident response friends
 Cisco Talos | Research / advisory | 2026-12-17T19:00:00+00:00
 Whooooweeeee! What a heck of a past 60 days. NemesIIS , am I right? Or was it PHP2Shell ? Terminal2Shell ? IIS2Bleed ? I can’t keep them straight anymore, even the joke websites, and odds are most you can’t either. This is our new normal. The Known Exploited Vulnerability (KEV) database, published by CISA, tracks CVEs that have been weaponized and are doing damage. As of writing this, CISA's KEV catalog has reached 1,826 entries, and 342 of them were added in 2026. That's up roughly 40% (!!!) from 2025's 245 and it’s the biggest year since the catalog's 2022 launch backfill. And the year isn’t even over yet. My bet is we hit 360. The tempo and severity of our new world has forced me to conclude that there are two classes of consumers as it comes to patching and change management in IT: The Quick and the Dead. The game has changed, and businesses that don’t want to see themselves on a ransomware cartel site are going to be forced to adapt or see agentic offensive framework (AOF)-assisted spray-and-pray attacks ruin them. Business-critical systems that can’t go offline without cogent recovery and failover are real issues, and no one wants to eat the risk if a patch fails or causes instability. I get it. Consider the alternative: Your 30 day critical patching window is now short by about 29 days, 23 hours. In many ways this was always the case. We knew that patches are reversed, and the vulnerability is discovered and weaponized super fast. What’s changed is the speed and scale, and that’s all thanks to AI and the advent and adoption of AOFs. The amount of damage you can do at scale and in parallel is the new frontier for adversaries. Sucks, doesn’t it? If you want to hold your finger up in the air and test the winds of change, go look at the current market for retainers in incident response. They are booked up in a way never seen before across every shop and vendor. Many are not accepting new customers ! The absolute volume here is stupendous and unprecedented, and I hate to say it, but this is our new normal. Speaking of new normal — let’s take a moment to give a shout out to our DFIR responders out there. Look after your mental health and look after each other. This is peak burnout territory, so make sure you’re working with your teams and leadership to rotate your work exposure and dosage. The superlative human Matt Linton , who runs DFIR for Mandiant/Google, published an outstanding survey measuring burnout. Matt is a volunteer firefighter, incident responder, and a very experienced IR professional. He understands trauma, burnout, and the high cost of this work to people. Read the blog post. We, as an industry, are running really hot for burnout, and he has the data to prove it. When this crisis is over, and it eventually must be, there will others hurt by this. Not just the victims, but the helpers. We must look after each other. It’s the only way we all make it. This is our last newsletter of 2026, so we’ll see you in the new year, friends! The one big thing Talos' latest podcast episode highlights the rapid escalation of agentic offensive frameworks (AOFs) like ARTEX and CyberStrikeAI. In recent Talos Incident Response engagements, guests Yuri Kramarz and Craig Jackson have seen these tools operate around the clock to scan networks, identify vulnerabilities, and harvest credentials at unprecedented speeds. By automating the discovery of basic security gaps, these frameworks allow threat actors to establish footholds and move laterally before human defenders even realize what hit them. Why do I care? These tools actively hunt for systems lacking endpoint detection and response (EDR) coverage, deliberately establishing footholds in your network's blind spots to evade detection. Furthermore, they completely upend traditional behavioral detection methodologies. Unlike human adversaries who rely on predictable habits and playbooks, AOFs exhibit erratic and illogical behaviors, like executing the same command a dozen times in a single second. So now what? Defenders need to get back to basics and make attackers waste their compute tokens on robust cyber hygiene. Start by drastically reducing your attack surface by auditing exposed IP spaces, shutting down forgotten legacy applications, and locking down credential management, including SSH keys. Ensure your EDR deployment is as close to 100 percent as possible and harden those connectors so AI tools cannot easily disable them. Finally, update your tabletop exercises to account for the human toll of fighting a 24/7 automated adversary and start integrating AI into your own defensive workflows. Listen to the Talos Takes episode for more intel from the defenders who are facing AOF incidents every day. Top security headlines of the week Multiple ransomware groups hit Microsoft NemesIIS vulnerability Microsoft shared threat intelligence about active exploitation of the vulnerability Friday. Ransomware groups quickly entered the fray and are targeting vulnerable servers at scale. ( Cybersecurity Dive ) AI-powered attack hijacked DEUTZ SerDia updates to push infostealer Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. ( Bleeping Computer ) CISA: Ransomware gangs now exploiting VMware auth bypass flaw Tracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access. ( Bleeping Computer ) Akira ransomware disrupted, bulletproof hosting provider arrested On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania, under an arrest warrant issued by Swiss authorities. ( SecurityWeek ) Researchers found that video games like Tetris can hinder AI cyber attacks Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: old-school video games like Tetris, Space Invaders, and Frogger. ( TechCrunch ) Can’t get enough Talos? Bridging PR and cyber research with Blake Thompson Heuer What does it take to manage public relations for one of the world's most trusted threat intelligence teams? Blake shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for media, and why trust is the most important currency in the digital age. Microsoft releases update to address CVE-2026-105519 Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026. Upcoming events where you can find Talos JSAC2027 (Jan. 19 – 22) Tokyo, Japan Insomni’hack (Feb. 1 – 5) Lausanne, Switzerland Cisco Live London (Feb. 8 – 12) London, U.K. Most prevalent malware files from Talos telemetry over the past week SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe Detection Name: W32.9F1F11A708-100.SBX.TG** SHA256: d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 MD5: 76edd44575108623a4c445c03f8c8786 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 Example Filename: tacticalrmm.exe Detection Name: W32.Attribute.29nb.1201 SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: AAct.exe Detection Name: W32.FED979F93B-95.SBX.TG** SHA256: 9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f MD5: 38de5b216c33833af710e88f7f64fc98 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f Example Filename: SECOH-QAD.exe Detection Name: W32.9896A6FCB9-95.SBX.TG SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG
 CVEs: CVE-2023-20867, CVE-2026-105519, CVE-2026-142748, CVE-2026-145705
 https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/
 
-The Future of OAuth Threats
-Unit 42 | Research / advisory | 2026-12-16T23:00:45+00:00
-Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .
-CVEs: Not stated in feed
-https://unit42.paloaltonetworks.com/future-of-oauth-threats/
+How Project Hyenas found a missing reference in ksmbd
+Microsoft Security | Research / advisory | 2026-12-17T21:07:16+00:00
+In this article A tree becomes visible before it is ready Project Hyenas follows the pointer across the return Logoff waits on one channel KASAN records a four-byte read The patch gives the creator a reference A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it. Insertion and removal used the same lock, but the request lacked its own reference to the entry after unlocking, leading to a use-after-free. The public record for CVE-2026-89788 describes this lifetime issue. The race sounds simple in hindsight. During the audit, two questions were still open. Did the caller hold a reference through another path? Would logoff wait for the caller to finish? We investigated both with Project Hyenas, our code scanner and a research prototype of MDASH . This case study focuses on the research workflow. For deeper analysis, see the Project Hyenas paper . At the table insertion, Project Hyenas’s annotations marked the table-lock requirement as enforced while leaving the entry’s lifetime unresolved. Following that open question took the audit from share creation into session teardown. A tree becomes visible before it is ready SMB calls the connection between a session and a file share a tree connection . ksmbd gives each tree an ID and stores it in the session’s XArray, a kernel table indexed by that ID. A tree enters the table as TREE_NEW. Ordinary lookup accepts it only after the creator finishes setting its permissions and marks it TREE_CONNECTED. A successful lookup takes a reference before releasing the table lock. Tree management source Logoff has to clean up every attached tree, including one still being initialized. A new tree is therefore visible to teardown before it is available to ordinary requests. That matters because SMB3 lets multiple transport connections, or channels , share one session. One channel can log off and free the tree while another is still initializing it, because the creator holds no reference of its own. The lower panel shows the same removal after the fix. One reference remains until the creator finishes. Project Hyenas follows the pointer across the return Project Hyenas’s Code Enricher analyzing smb2_tree_connect(), the handler that builds the reply, requested an annotated copy of the helper that creates the tree. Because the helper had not yet been enriched, that request launched another Code Enricher to analyze it on demand. The annotations recorded what each operation required, which requirements the analysis marked as satisfied, and which ones needed evidence from elsewhere. Project Hyenas calls this enrichment . The two excerpts show the code and condensed comments from the audit. Each links to its original annotation records. ksmbd_tree_conn_connect() (helper, mgmt/tree_connect.c · lines 77–100): C excerpt · Annotation JSON At xa_store(), Project Hyenas marked the lock requirement enforced . Both insertion and removal take tree_conns_lock for writing. The same line carries a second annotation, lifetime unresolved . The helper sets the count to one, and the table owns that reference. To account for the caller’s next use, Project Hyenas had to follow the pointer back across the return. smb2_tree_connect() (caller, smb2pdu.c · lines 2015–2051): C excerpt · Annotation JSON Two adjacent lines show how the caller handles different requirements. At line 2016 it checks the status returned by the helper. An insertion failure therefore takes the error path. At line 2017 the success path reads status.tree_conn->id for the reply. The status check establishes that insertion succeeded. It says nothing about who owns the tree at the instant of the read. Project Hyenas attached the open lifetime question to that line and recorded the helper as its origin. Request handler source Logoff waits on one channel Project Hyenas’s general auditor and Linux locking specialist both flagged the ID read as a static candidate. Its static validator then assessed whether that candidate was feasible for an authenticated, non-guest SMB3 client with two bound channels to its own session. Two protections mattered to the lifetime question. Does the creating request already own a reference? An ordinary request holds the tree it looked up through work->tcon. Tree creation skips that lookup and uses the pointer returned by the insertion helper. The request holds a reference to the parent session, whose table can stay alive while individual entries are removed. Does logoff wait for the creator? The analysis followed teardown into ksmbd_conn_wait_idle(). The wait covers work on the connection that issued logoff. The tree table belongs to the whole session. A creator already running on another bound channel falls outside that wait. Logoff source · Connection-idle wait With both questions answered, the static validator marked the finding likely . It predicted that the worker building the reply could read a tree another worker had already freed. KASAN records a four-byte read Dynamic testing confirmed that prediction under controlled conditions. The kernel address sanitizer (KASAN) detected a slab use-after-free in smb2_tree_connect(), which also reproduced in a clean replay. In the separate test run summarized here, task 11 allocated the object, task 34 freed it, and task 11 then read four bytes at the start of the freed region. That access width and offset are consistent with the tree-ID read flagged during static analysis. Later writes are visible in the source, but the reported fault was a read. The outlined four bytes show the access KASAN reported within the 64-byte slab region. Clean replay ran in a freshly booted QEMU guest. Starting from a fresh guest checked whether the result depended on state left behind during test development. The harness used privileged scheduling controls, so the evidence establishes the fault under the tested ordering. Its frequency in ordinary traffic remains unknown. The patch gives the creator a reference The patch takes a second reference as soon as insertion succeeds, while the helper still holds the table lock. At unlock, the table owns one reference and the creator owns the other. If the helper waited until after unlocking, teardown could free the object before the increment. Xiang Mei reported the issue and Cen Zhang authored the fix. Mainline patch · Stable backport The creator can now hold a live, detached tree . It can safely inspect the object even after logoff has removed it from the session. Whether it may finish connecting the tree is a separate decision. Outcome How the patch handles it The tree is still attached The handler marks it connected under the lock and drops its creator reference on exit. The table keeps its reference. Logoff has detached the tree The handler sees TREE_DISCONNECTED under the lock, fails the connect, and drops its creator reference. Building the reply fails after insertion Cleanup checks that the slot still holds this tree. Only the path that removes the entry drops the table reference. The handler releases its own reference on exit. Two details in the diff explain how that accounting survives an error. A tree ID can be reused, so cleanup compares the pointer in the slot with the object it intends to remove while holding the lock. The handler saves its creator-owned pointer in a local variable, so it can still release its reference on exit even if error handling clears status.tree_conn. Patch diff When reviewing a helper that returns a pointer from a shared table, start at the caller’s first use after unlock. Identify the reference that keeps the object alive through its last use. Then consider what the caller may still do if teardown removes the entry in between. In ksmbd the first question governs the read of the tree ID. The second governs the final transition to TREE_CONNECTED. About codename MDASH. Project Hyenas is an internal research prototype behind codename MDASH , Microsoft Security’s multi-model agentic scanning system. Codename MDASH coordinates more than 100 specialized AI agents across multiple models to discover, validate and help fix vulnerabilities from start to finish. It is now in preview as an agentic code scanner in Microsoft Defender. Learn more about codename MDASH and sign up to join the preview . The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .
+CVEs: CVE-2026-89788
+https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
 
 Threat landscape for industrial automation systems. Q3 2026
 Securelist | Research / advisory | 2026-12-17T14:28:47+00:00
@@ -153,78 +135,78 @@ Abbott has started notifying people affected by the cyberattack on its Cancer Di
 CVEs: Not stated in feed
 https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
 
-Paycheck Advance By qilin
-RansomLook | Ransomware claim / observation | 2026-12-17T22:04:54+00:00
-Banking Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Pepsi-Cola Products Philippines, Inc. (PCPPI) By soul
+RansomLook | Ransomware claim / observation | 2026-12-18T04:12:16+00:00
+Sector: Pepsi-Cola Manufacturing and Distribution Company | Location: Muntinlupa City | Employees: 5000 | Revenue: $ 800 Million | Website: https://www.pepsiphilippines.com/ | Deadline: 2026-12-15 14:05 UTC A Philippine-based Pepsi-Cola Manufacturing and Distribution Company Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.ransomlook.io//group/soul
 
-Hallcon By qilin
-RansomLook | Ransomware claim / observation | 2026-12-17T22:04:53+00:00
-Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+bajagac By bavacai
+RansomLook | Ransomware claim / observation | 2026-12-18T04:11:46+00:00
+Data is being prepared for publication. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.ransomlook.io//group/bavacai
 
-MTW Solutions By play
-RansomLook | Ransomware claim / observation | 2026-12-17T22:04:52+00:00
+AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic By hyflock
+RansomLook | Ransomware claim / observation | 2026-12-18T03:08:19+00:00
+Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016 (2,819 items: EXCEL/PDF/WORD, VAT, CSR F-I petty cash, Correspondence Letters, Project Tracking Sheets, Items Sent to Seville), backup as of 01/31/2017 (1,767 items) Personal/HR Directories: Luis Juarez 2,811, Alva 2,044, Joseph (Do Not Delete) 1,553, Malena 1,450, Malena Backup 1,404 Passports/Identification Documents (PII): BILATERAL INTERVENTIONS\FCAS\TTEC_Josep\IRPF Contract_Tragsa\**1 Passport 2025**, GENERAL AFFAIRS\OTC\...\Laura Soriano\**RE Identity Document**_files, CORPORATE IDENTITY MANUAL Statistical Hits: Contract (contrato) 645, Resolution (resolución) 65, Minutes (acta) 336, Report (informe) 7,942, Photo (foto) 3,307 + Photograph (fotografía) 243, Resume (curriculum) 1.38 TB / 411,000+ files** (contracts, project files, passports/identification documents, 4–24 GB Outlook PST files) The Spanish Agency for International Development Cooperation (AECID) (Spanish: Agencia Española de Cooperación Internacional para el Desarrollo) is an autonomous agency of the Spanish government responsible for the management of the government's international development cooperation policy. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/hyflock
+
+Runergy USA Inc. By nightspire
+RansomLook | Ransomware claim / observation | 2026-12-18T02:12:39+00:00
  Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/play
+https://www.ransomlook.io//group/nightspire
 
-Tridus By play
-RansomLook | Ransomware claim / observation | 2026-12-17T22:04:51+00:00
+I&M Machine & Fabrication Corp By nightspire
+RansomLook | Ransomware claim / observation | 2026-12-18T02:12:38+00:00
  Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/play
+https://www.ransomlook.io//group/nightspire
 
-eGain By play
-RansomLook | Ransomware claim / observation | 2026-12-17T22:04:50+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+fzr.ch (Memory Hole)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T03:09:49+00:00
+Threat Syndicate: Memory Hole Claimed Victim: fzr.ch Date Discovered: 2026-12-18 03:09:49.235605 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=fzr.ch Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/play
+https://cti.fyi/groups/Memory Hole.html
 
-ShipMonk (Emperador)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T21:13:00+00:00
-Threat Syndicate: Emperador Claimed Victim: ShipMonk Date Published: 2026-12-17 21:13:00 Date Updated (Revisited): 2026-12-17 22:07:54 Date Discovered: 2026-12-07 04:06:04.668668 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/shipmonk Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+iyelo.com (Memory Hole)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T03:09:49+00:00
+Threat Syndicate: Memory Hole Claimed Victim: iyelo.com Date Discovered: 2026-12-18 03:09:49.235605 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=iyelo.com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Emperador.html
+https://cti.fyi/groups/Memory Hole.html
 
-Bain Capital (Emperador)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T21:13:00+00:00
-Threat Syndicate: Emperador Claimed Victim: Bain Capital Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/bain-capital Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+The Accounting & Business Coach LLC (Memory Hole)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T03:09:49+00:00
+Threat Syndicate: Memory Hole Claimed Victim: The Accounting & Business Coach LLC Date Discovered: 2026-12-18 03:09:49.235605 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=the-accounting-%26-business-coach-llc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Emperador.html
+https://cti.fyi/groups/Memory Hole.html
 
-Chainstack (Emperador)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T21:13:00+00:00
-Threat Syndicate: Emperador Claimed Victim: Chainstack Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/chainstack Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+thepropertycrew.co.uk (Memory Hole)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T03:09:49+00:00
+Threat Syndicate: Memory Hole Claimed Victim: thepropertycrew.co.uk Date Discovered: 2026-12-18 03:09:49.235605 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=thepropertycrew.co.uk Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Emperador.html
+https://cti.fyi/groups/Memory Hole.html
 
-eToro (Emperador)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T21:13:00+00:00
-Threat Syndicate: Emperador Claimed Victim: eToro Date Published: 2026-12-17 21:13:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/etoro Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+aerasmedical.com (Memory Hole)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T03:09:49+00:00
+Threat Syndicate: Memory Hole Claimed Victim: aerasmedical.com Date Discovered: 2026-12-18 03:09:49.235605 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=ym2f5iaisbjsmhgfxcvlqowln2rpgdho Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Emperador.html
-
-Blackstone (Emperador)
-CTI.fyi | Ransomware claim / observation | 2026-12-17T21:12:00+00:00
-Threat Syndicate: Emperador Claimed Victim: Blackstone Date Published: 2026-12-17 21:12:00 Date Discovered: 2026-12-17 22:07:40.659614 Post URL: http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/blackstone Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Emperador.html
+https://cti.fyi/groups/Memory Hole.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=25; shown=5; undated excluded=0
+CISA KEV: OK; recent=3; shown=3; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
+SANS Internet Storm Center: OK; recent=3; shown=3; undated excluded=0
 Cisco Talos: OK; recent=1; shown=1; undated excluded=0
-Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=1; shown=1; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
-Unit 42: OK; recent=1; shown=1; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=13; shown=5; undated excluded=0
-SecurityWeek: OK; recent=7; shown=5; undated excluded=0
+BleepingComputer: OK; recent=11; shown=5; undated excluded=0
+SecurityWeek: OK; recent=6; shown=5; undated excluded=0
 RansomLook: OK; recent=50; shown=5; undated excluded=0
-CTI.fyi: OK; recent=36; shown=5; undated excluded=0
+CTI.fyi: OK; recent=37; shown=5; undated excluded=0
