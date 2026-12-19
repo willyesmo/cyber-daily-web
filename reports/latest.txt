@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-19 17:12 UTC
+CYBER DAILY — 2026-12-19 21:30 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-22 entries selected. Feed excerpts, not full-article or AI analysis.
+20 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability
@@ -71,7 +71,7 @@ https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude
 
 Konami breach impacts up to 2.24 million accounts dating back to 2003
 BleepingComputer | Research / advisory | 2026-12-19T15:17:34+00:00
-Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]
+Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/
 
@@ -80,18 +80,6 @@ BleepingComputer | Research / advisory | 2026-12-18T22:41:27+00:00
 Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
-
-FreshBooks takes accounting platform offline after security threat
-BleepingComputer | Research / advisory | 2026-12-18T21:11:31+00:00
-Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
-
-Polish energy giants hit by cyberattacks disrupting gas station sales
-BleepingComputer | Research / advisory | 2026-12-18T20:12:09+00:00
-Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
 
 Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
 SecurityWeek | Research / advisory | 2026-12-19T12:58:06+00:00
@@ -135,35 +123,35 @@ US · 0 · 2026-12-15 Ransomware group claim; not independently verified. The ob
 CVEs: Not stated in feed
 https://www.ransomlook.io//group/metaencryptor
 
-Cens (ven0m)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T15:11:07+00:00
-Threat Syndicate: ven0m Claimed Victim: Cens Date Discovered: 2026-12-19 15:11:07.109674 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#cens Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Kimai Valais (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
+Threat Syndicate: ven0m Claimed Victim: Kimai Valais Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#kimai-valais Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
 https://cti.fyi/groups/ven0m.html
 
-Industrial Louvers, Inc. (Barracuda)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T13:05:21+00:00
-Threat Syndicate: Barracuda Claimed Victim: Industrial Louvers, Inc. Date Discovered: 2026-12-19 13:05:21.148516 Post URL: http://uvm6hk4wwstfddja5z5htgtlehmfyflffijz6iozsuqyacyibzxefkqd.onion/leaks#industrial-louvers-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Valais State Employee Union (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
+Threat Syndicate: ven0m Claimed Victim: Valais State Employee Union Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#valais-state-employee-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Barracuda.html
+https://cti.fyi/groups/ven0m.html
 
-Transocean Ltd (Falcon)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T09:06:03+00:00
-Threat Syndicate: Falcon Claimed Victim: Transocean Ltd Date Discovered: 2026-12-19 09:06:03.600424 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#transocean-ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+City of Liddes (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
+Threat Syndicate: ven0m Claimed Victim: City of Liddes Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#city-of-liddes Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Falcon.html
+https://cti.fyi/groups/ven0m.html
 
-Hilcorp Energy Company (Falcon)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T09:06:03+00:00
-Threat Syndicate: Falcon Claimed Victim: Hilcorp Energy Company Date Discovered: 2026-12-19 09:06:03.600424 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#hilcorp-energy-company Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Letunnel.com (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
+Threat Syndicate: ven0m Claimed Victim: Letunnel.com Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#letunnelcom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Falcon.html
+https://cti.fyi/groups/ven0m.html
 
-C.R. Laurence Co., Inc. (Vortex)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T05:54:50+00:00
-Threat Syndicate: Vortex Claimed Victim: C.R. Laurence Co., Inc. Date Published: 2026-12-19 05:54:50 Date Discovered: 2026-12-16 06:08:13.948931 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/60 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+BTEE Airport Leak (ven0m)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
+Threat Syndicate: ven0m Claimed Victim: BTEE Airport Leak Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#btee-airport-leak Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Vortex.html
+https://cti.fyi/groups/ven0m.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=10; shown=5; undated excluded=0
@@ -176,7 +164,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=6; shown=5; undated excluded=0
+BleepingComputer: OK; recent=3; shown=3; undated excluded=0
 SecurityWeek: OK; recent=2; shown=2; undated excluded=0
 RansomLook: OK; recent=50; shown=5; undated excluded=0
-CTI.fyi: OK; recent=17; shown=5; undated excluded=0
+CTI.fyi: OK; recent=19; shown=5; undated excluded=0

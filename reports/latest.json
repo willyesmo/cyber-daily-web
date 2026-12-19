@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:12:40.902355+00:00",
+  "generated": "2026-12-19T21:30:38.342211+00:00",
   "hours": 24,
   "items": [
     {
@@ -108,7 +108,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "feed_id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "date": "Sat, 19 Dec 2026 10:17:34 -0500",
-      "detail": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "detail": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
@@ -124,28 +124,6 @@
       "kind": "Research / advisory",
       "source": "BleepingComputer",
       "published": "2026-12-18T22:41:27+00:00"
-    },
-    {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "date": "Fri, 18 Dec 2026 16:11:31 -0500",
-      "detail": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T21:11:31+00:00"
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "date": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "detail": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T20:12:09+00:00"
     },
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -225,59 +203,59 @@
       "published": "2026-12-19T13:19:10+00:00"
     },
     {
-      "title": "Cens (ven0m)",
+      "title": "Kimai Valais (ven0m)",
       "url": "https://cti.fyi/groups/ven0m.html",
-      "feed_id": "5624a7af9bf35850e7fe44a5717003de",
-      "date": "Sat, 19 Dec 2026 15:11:07 +0000",
-      "detail": "Threat Syndicate: ven0m Claimed Victim: Cens Date Discovered: 2026-12-19 15:11:07.109674 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#cens Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "458184184062490cf0b80fdfb41bcbc1",
+      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: Kimai Valais Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#kimai-valais Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T15:11:07+00:00"
+      "published": "2026-12-19T21:09:30+00:00"
     },
     {
-      "title": "Industrial Louvers, Inc. (Barracuda)",
-      "url": "https://cti.fyi/groups/Barracuda.html",
-      "feed_id": "7718f868fd3835011a076ea4d1ab63e2",
-      "date": "Sat, 19 Dec 2026 13:05:21 +0000",
-      "detail": "Threat Syndicate: Barracuda Claimed Victim: Industrial Louvers, Inc. Date Discovered: 2026-12-19 13:05:21.148516 Post URL: http://uvm6hk4wwstfddja5z5htgtlehmfyflffijz6iozsuqyacyibzxefkqd.onion/leaks#industrial-louvers-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Valais State Employee Union (ven0m)",
+      "url": "https://cti.fyi/groups/ven0m.html",
+      "feed_id": "e5ca2e42a8e6cdaea3c1f373a09e5215",
+      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: Valais State Employee Union Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#valais-state-employee-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T13:05:21+00:00"
+      "published": "2026-12-19T21:09:30+00:00"
     },
     {
-      "title": "Transocean Ltd (Falcon)",
-      "url": "https://cti.fyi/groups/Falcon.html",
-      "feed_id": "82066615dd80ab4d4ba909e5558e180e",
-      "date": "Sat, 19 Dec 2026 09:06:03 +0000",
-      "detail": "Threat Syndicate: Falcon Claimed Victim: Transocean Ltd Date Discovered: 2026-12-19 09:06:03.600424 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#transocean-ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "City of Liddes (ven0m)",
+      "url": "https://cti.fyi/groups/ven0m.html",
+      "feed_id": "172279cf403a9db3d4105f157cc6f06a",
+      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: City of Liddes Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#city-of-liddes Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T09:06:03+00:00"
+      "published": "2026-12-19T21:09:30+00:00"
     },
     {
-      "title": "Hilcorp Energy Company (Falcon)",
-      "url": "https://cti.fyi/groups/Falcon.html",
-      "feed_id": "7195053df5514dca73aaac66f4a0afe7",
-      "date": "Sat, 19 Dec 2026 09:06:03 +0000",
-      "detail": "Threat Syndicate: Falcon Claimed Victim: Hilcorp Energy Company Date Discovered: 2026-12-19 09:06:03.600424 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#hilcorp-energy-company Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Letunnel.com (ven0m)",
+      "url": "https://cti.fyi/groups/ven0m.html",
+      "feed_id": "14ee2e3e669093e56f86592766a65413",
+      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: Letunnel.com Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#letunnelcom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T09:06:03+00:00"
+      "published": "2026-12-19T21:09:30+00:00"
     },
     {
-      "title": "C.R. Laurence Co., Inc. (Vortex)",
-      "url": "https://cti.fyi/groups/Vortex.html",
-      "feed_id": "ccb0b8b0c5e10cbc48e26e5b2232f0f1",
-      "date": "Sat, 19 Dec 2026 05:54:50 +0000",
-      "detail": "Threat Syndicate: Vortex Claimed Victim: C.R. Laurence Co., Inc. Date Published: 2026-12-19 05:54:50 Date Discovered: 2026-12-16 06:08:13.948931 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/60 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "BTEE Airport Leak (ven0m)",
+      "url": "https://cti.fyi/groups/ven0m.html",
+      "feed_id": "eb40c9546c1949e991370f32ba7fa264",
+      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: BTEE Airport Leak Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#btee-airport-leak Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T05:54:50+00:00"
+      "published": "2026-12-19T21:09:30+00:00"
     }
   ],
   "sources": [
@@ -354,8 +332,8 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 6,
-      "shown": 5,
+      "recent": 3,
+      "shown": 3,
       "undated": 0
     },
     {
@@ -375,7 +353,7 @@
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 17,
+      "recent": 19,
       "shown": 5,
       "undated": 0
     }
