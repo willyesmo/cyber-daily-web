@@ -1,43 +1,67 @@
-CYBER DAILY — 2026-12-18 19:52 UTC
+CYBER DAILY — 2026-12-19 00:43 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-30 entries selected. Feed excerpts, not full-article or AI analysis.
+31 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
-CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-17T00:00:00+00:00
-Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2026-151754
-Fabricante: Barracuda Networks
-Producto: Email Security Gateway (ESG)
+CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-18T00:00:00+00:00
+Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-152070
+Fabricante: Acronis
+Producto: Acronis Backup
 Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-20
+Fecha límite indicada por CISA: 2027-01-01
 Uso conocido en ransomware: Unknown
-Notas de CISA: https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754
+Notas de CISA: https://security-advisory.acronis.com/advisories/SEC-12765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152070
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070
 
-CVE-2026-154269: Drupal Core Missing Authorization Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-17T00:00:00+00:00
-Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2026-154269
-Fabricante: Drupal
-Producto: Core
+CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-18T00:00:00+00:00
+Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-152079
+Fabricante: Acronis
+Producto: Acronis Backup
 Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-20
+Fecha límite indicada por CISA: 2027-01-01
 Uso conocido en ransomware: Unknown
-Notas de CISA: This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269
+Notas de CISA: https://security-advisory.acronis.com/advisories/SEC-12778 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152079
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079
 
-CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-17T00:00:00+00:00
-Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2026-133146
-Fabricante: Ping Identity
-Producto: PingAM
+CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-18T00:00:00+00:00
+Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-146888
+Fabricante: Mitel
+Producto: MiCollab
 Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-20
+Fecha límite indicada por CISA: 2026-12-21
 Uso conocido en ransomware: Unknown
-Notas de CISA: https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146
+Notas de CISA: https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146888
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888
+
+CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-18T00:00:00+00:00
+Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-146879
+Fabricante: Mitel
+Producto: MiCollab
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-21
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146879
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879
+
+CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-18T00:00:00+00:00
+Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-146868
+Fabricante: Mitel
+Producto: MiCollab and MiVoice
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-21
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146868
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868
 
 ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)
 SANS Internet Storm Center | Research / advisory | 2026-12-18T03:05:10+00:00
@@ -63,12 +87,6 @@ Moving toward post-quantum cryptography (PQC) starts with a practical question: 
 CVEs: Not stated in feed
 https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/
 
-How Project Hyenas found a missing reference in ksmbd
-Microsoft Security | Research / advisory | 2026-12-17T21:07:16+00:00
-In this article A tree becomes visible before it is ready Project Hyenas follows the pointer across the return Logoff waits on one channel KASAN records a four-byte read The patch gives the creator a reference A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it. Insertion and removal used the same lock, but the request lacked its own reference to the entry after unlocking, leading to a use-after-free. The public record for CVE-2026-89788 describes this lifetime issue. The race sounds simple in hindsight. During the audit, two questions were still open. Did the caller hold a reference through another path? Would logoff wait for the caller to finish? We investigated both with Project Hyenas, our code scanner and a research prototype of MDASH . This case study focuses on the research workflow. For deeper analysis, see the Project Hyenas paper . At the table insertion, Project Hyenas’s annotations marked the table-lock requirement as enforced while leaving the entry’s lifetime unresolved. Following that open question took the audit from share creation into session teardown. A tree becomes visible before it is ready SMB calls the connection between a session and a file share a tree connection . ksmbd gives each tree an ID and stores it in the session’s XArray, a kernel table indexed by that ID. A tree enters the table as TREE_NEW. Ordinary lookup accepts it only after the creator finishes setting its permissions and marks it TREE_CONNECTED. A successful lookup takes a reference before releasing the table lock. Tree management source Logoff has to clean up every attached tree, including one still being initialized. A new tree is therefore visible to teardown before it is available to ordinary requests. That matters because SMB3 lets multiple transport connections, or channels , share one session. One channel can log off and free the tree while another is still initializing it, because the creator holds no reference of its own. The lower panel shows the same removal after the fix. One reference remains until the creator finishes. Project Hyenas follows the pointer across the return Project Hyenas’s Code Enricher analyzing smb2_tree_connect(), the handler that builds the reply, requested an annotated copy of the helper that creates the tree. Because the helper had not yet been enriched, that request launched another Code Enricher to analyze it on demand. The annotations recorded what each operation required, which requirements the analysis marked as satisfied, and which ones needed evidence from elsewhere. Project Hyenas calls this enrichment . The two excerpts show the code and condensed comments from the audit. Each links to its original annotation records. ksmbd_tree_conn_connect() (helper, mgmt/tree_connect.c · lines 77–100): C excerpt · Annotation JSON At xa_store(), Project Hyenas marked the lock requirement enforced . Both insertion and removal take tree_conns_lock for writing. The same line carries a second annotation, lifetime unresolved . The helper sets the count to one, and the table owns that reference. To account for the caller’s next use, Project Hyenas had to follow the pointer back across the return. smb2_tree_connect() (caller, smb2pdu.c · lines 2015–2051): C excerpt · Annotation JSON Two adjacent lines show how the caller handles different requirements. At line 2016 it checks the status returned by the helper. An insertion failure therefore takes the error path. At line 2017 the success path reads status.tree_conn->id for the reply. The status check establishes that insertion succeeded. It says nothing about who owns the tree at the instant of the read. Project Hyenas attached the open lifetime question to that line and recorded the helper as its origin. Request handler source Logoff waits on one channel Project Hyenas’s general auditor and Linux locking specialist both flagged the ID read as a static candidate. Its static validator then assessed whether that candidate was feasible for an authenticated, non-guest SMB3 client with two bound channels to its own session. Two protections mattered to the lifetime question. Does the creating request already own a reference? An ordinary request holds the tree it looked up through work->tcon. Tree creation skips that lookup and uses the pointer returned by the insertion helper. The request holds a reference to the parent session, whose table can stay alive while individual entries are removed. Does logoff wait for the creator? The analysis followed teardown into ksmbd_conn_wait_idle(). The wait covers work on the connection that issued logoff. The tree table belongs to the whole session. A creator already running on another bound channel falls outside that wait. Logoff source · Connection-idle wait With both questions answered, the static validator marked the finding likely . It predicted that the worker building the reply could read a tree another worker had already freed. KASAN records a four-byte read Dynamic testing confirmed that prediction under controlled conditions. The kernel address sanitizer (KASAN) detected a slab use-after-free in smb2_tree_connect(), which also reproduced in a clean replay. In the separate test run summarized here, task 11 allocated the object, task 34 freed it, and task 11 then read four bytes at the start of the freed region. That access width and offset are consistent with the tree-ID read flagged during static analysis. Later writes are visible in the source, but the reported fault was a read. The outlined four bytes show the access KASAN reported within the 64-byte slab region. Clean replay ran in a freshly booted QEMU guest. Starting from a fresh guest checked whether the result depended on state left behind during test development. The harness used privileged scheduling controls, so the evidence establishes the fault under the tested ordering. Its frequency in ordinary traffic remains unknown. The patch gives the creator a reference The patch takes a second reference as soon as insertion succeeds, while the helper still holds the table lock. At unlock, the table owns one reference and the creator owns the other. If the helper waited until after unlocking, teardown could free the object before the increment. Xiang Mei reported the issue and Cen Zhang authored the fix. Mainline patch · Stable backport The creator can now hold a live, detached tree . It can safely inspect the object even after logoff has removed it from the session. Whether it may finish connecting the tree is a separate decision. Outcome How the patch handles it The tree is still attached The handler marks it connected under the lock and drops its creator reference on exit. The table keeps its reference. Logoff has detached the tree The handler sees TREE_DISCONNECTED under the lock, fails the connect, and drops its creator reference. Building the reply fails after insertion Cleanup checks that the slot still holds this tree. Only the path that removes the entry drops the table reference. The handler releases its own reference on exit. Two details in the diff explain how that accounting survives an error. A tree ID can be reused, so cleanup compares the pointer in the slot with the object it intends to remove while holding the lock. The handler saves its creator-owned pointer in a local variable, so it can still release its reference on exit even if error handling clears status.tree_conn. Patch diff When reviewing a helper that returns a pointer from a shared table, start at the caller’s first use after unlock. Identify the reference that keeps the object alive through its last use. Then consider what the caller may still do if teardown removes the entry in between. In ksmbd the first question governs the read of the tree ID. The second governs the final transition to TREE_CONNECTED. About codename MDASH. Project Hyenas is an internal research prototype behind codename MDASH , Microsoft Security’s multi-model agentic scanning system. Codename MDASH coordinates more than 100 specialized AI agents across multiple models to discover, validate and help fix vulnerabilities from start to finish. It is now in preview as an agentic code scanner in Microsoft Defender. Learn more about codename MDASH and sign up to join the preview . The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .
-CVEs: CVE-2026-89788
-https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
-
 The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement
 Unit 42 | Research / advisory | 2026-12-18T15:00:21+00:00
 Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .
@@ -81,35 +99,35 @@ Introduction During a recent incident response engagement, we at Kaspersky GERT 
 CVEs: Not stated in feed
 https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/
 
+Quest Diagnostics breach exposes health data of 2.45 million patients
+BleepingComputer | Research / advisory | 2026-12-18T22:41:27+00:00
+Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
+
+FreshBooks takes accounting platform offline after security threat
+BleepingComputer | Research / advisory | 2026-12-18T21:11:31+00:00
+Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
+
+Polish energy giants hit by cyberattacks disrupting gas station sales
+BleepingComputer | Research / advisory | 2026-12-18T20:12:09+00:00
+Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
+
+Side-channel attack could leak 1Password vault data to any site
+BleepingComputer | Research / advisory | 2026-12-18T19:54:51+00:00
+A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/
+
 Chatbots Are Your Frontline and Your Biggest Risk
 BleepingComputer | Research / advisory | 2026-12-18T15:00:10+00:00
 AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/
-
-New Barracuda ESG vulnerability exploited in zero-day attacks
-BleepingComputer | Research / advisory | 2026-12-18T11:24:48+00:00
-Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
-
-Deloitte data breach exposed info of nearly 390,000 employees
-BleepingComputer | Research / advisory | 2026-12-18T10:20:40+00:00
-Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
-
-SonicWall warns of critical SMA1000 flaw targeted in attacks
-BleepingComputer | Research / advisory | 2026-12-18T09:16:32+00:00
-SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
-
-1Password links November security breach to fake job interview
-BleepingComputer | Research / advisory | 2026-12-18T08:13:51+00:00
-1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]
-CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
 
 In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
 SecurityWeek | Research / advisory | 2026-12-18T14:36:17+00:00
@@ -141,78 +159,78 @@ An improper validation vulnerability in default, unhardened self-hosted PingAM i
 CVEs: Not stated in feed
 https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/
 
-[DISCLOSED]Shanghai Pharmaceuticals (SPH) By ransomhouse
-RansomLook | Ransomware claim / observation | 2026-12-18T19:18:50+00:00
+Stanley Black & Decker By redwire
+RansomLook | Ransomware claim / observation | 2026-12-19T00:18:53+00:00
+Stanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue) Today, we are leaking the following data: 7,200,426 support ticket records from their global Zendesk platform covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, with customer intake forms containing names, emails, phone numbers, home addresses, product, order, and warranty details 9,220,437 customer records with names, emails, phone numbers, home addresses, and more. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+MERCURY DRUG CORPORATION By tempest
+RansomLook | Ransomware claim / observation | 2026-12-18T23:18:10+00:00
+Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. ID: TMPST-012 Status: PENDING LEAK Type: data extortion — employee portal database export (HR / payroll / auth tables) Origin: PH Records: 14,675 employee profiles / 14,684 portal accounts Size: 69.4 MB Price: ??? BTC, ETH, XMR Date: 2026-12-19 Tags: pharmaceutical, payroll, pii, government-ids, philippines Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/tempest
+
+Dexplo By bavacai
+RansomLook | Ransomware claim / observation | 2026-12-18T23:17:41+00:00
  Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/ransomhouse
+https://www.ransomlook.io//group/bavacai
 
-[DISCLOSED]OSWALD Elektromotoren GmbH By ransomhouse
-RansomLook | Ransomware claim / observation | 2026-12-18T19:18:49+00:00
- Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Hathcock By bavacai
+RansomLook | Ransomware claim / observation | 2026-12-18T22:19:07+00:00
+Personal comprehensive reports. Individuals: Noel Ray Hathcock, Trinity John Hathcock. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/ransomhouse
+https://www.ransomlook.io//group/bavacai
 
-City And County Of Honolulu By shiba
-RansomLook | Ransomware claim / observation | 2026-12-18T18:19:26+00:00
-Government - United States of America City & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety, planning, infrastructure, parks, environmental services, and resident programs such as driver licensing and motor vehicle registration. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+bahakai By bavacai
+RansomLook | Ransomware claim / observation | 2026-12-18T22:19:06+00:00
+Israeli jewelry company. Silver & accessories, participates in Vicenza jewelry fair (2025/2026). Sells via buyme.co.il gift cards. ~38k files, invoices in Hebrew (SI/IN/OV prefix). Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/shiba
+https://www.ransomlook.io//group/bavacai
 
-Response regarding the recent CloudSEK article By whitearmor
-RansomLook | Ransomware claim / observation | 2026-12-18T12:15:07+00:00
-Regarding the recent CloudSEK article: the ransomware found on our affiliate page has never been used against any victim on our DLS, in fact, it's never been used against anyone. It's there for no particular reason. The build is riddled with bugs our developer was too lazy to patch, and we simply don't care. We're a group that isn't out to destroy families, so we don't encrypt shit, data extortion is all we do, and that's the whole point of our model. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/whitearmor
-
-Shelby County, Indiana By rhysida
-RansomLook | Ransomware claim / observation | 2026-12-18T12:15:04+00:00
-Shelby County, Indiana 837,489 files. 978 GB.Shelby County sits in central Indiana; its county seat is Shelbyville. The archive comes from the county's own servers: the Circuit Court and Superior courts, the Prosecutor's Office, the Sheriff's Department and its jail, the 911 centre, probation and pre-trial services, human resources and the county insurance office.In November 2026 a complete copy of those servers was taken: 837,489 files, 978 GB, documents dated 1977 to 2026. Folder structure, file names and dates are preserved.By type: 259,615 files with no extension, the call audio and databases pulled from seized phones; 146,013 TIFF scans; 69,544 Word documents; 68,606 photographs; 53,870 PDF files; 26,280 DOCX documents; 21,477 PNG images; 13,837 spreadsheets. The remainder is XML exports, text, JSON, audio and video.By category: charging information, warrants and probable cause affidavits; bail bonds and advisements of rights; pre-sentence investigation reports; pre-trial risk assessments; jail intake, classification and programme files; medical and mental-health watch logs; expungement petitions and orders; personnel files; budgets and procurement; insurance claims and civil suits; evidence photography; and the case management systems of the prosecutor and the jail.By source: the county file server, including the home directories of seventeen employees; the prosecutor's case shares and the Filebound scan archive behind them; the court recording platform, with 3,965 session recordings of 167 GB, 767 video files of 79 GB and 1,628 more recordings of 44 GB, each with an XML session log naming the room, the time and the hearing type; the sheriff's network with jail programmes, billing to the Department of Correction and the year books of evidence photos; and the cyber-insurance folder with claims, policy files and standard procedures.The jail is in the archive as a system, not as papers: six backups of the jail management database, the last of 1 November 2026, with bookings, housing and classification. The prosecutor's case database is there too, in raw MySQL files, with its incidents and citations tables.What the county would rather not publish is in the same folders: expunged records that the law orders sealed, lying open in the scanner queue; mental-health questionnaires and suicide-watch logs with names; juvenile histories inside pre-sentence reports; social security numbers on every per-diem and bond form; immigration detainers; staff grievances, settlements and insurance enrolment forms.The archive goes to auction as one lot: the county server, the sheriff's network, the jail database and the prosecutor's case files. The winner receives the complete copy and its deletion. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
-
-iqvia.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-18T18:09:05+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: iqvia.com Date Discovered: 2026-12-18 18:09:05.388852 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/iqvia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
-
-knightsplc.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-18T18:09:05+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: knightsplc.com Date Discovered: 2026-12-18 18:09:05.388852 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/knightsplccom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
-
-City And County Of Honolulu (Shiba)
-CTI.fyi | Ransomware claim / observation | 2026-12-18T18:06:04+00:00
-Threat Syndicate: Shiba Claimed Victim: City And County Of Honolulu Date Discovered: 2026-12-18 18:06:04.435351 Post URL: http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/#city-and-county-of-honolulu Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Shiba.html
-
-Spanish security forces - 6 (Noname057)
-CTI.fyi | Ransomware claim / observation | 2026-12-18T16:46:43+00:00
-Threat Syndicate: Noname057 Claimed Victim: Spanish security forces - 6 Date Published: 2026-12-18 16:46:43 Date Updated (Revisited): 2026-12-18 17:08:28 Date Discovered: 2026-11-30 09:07:22.903773 Post URL: http://nnmo57xxqhah6i2tydttlvjg7azar6ifek3odif2j5672mvhfq7ojnid.onion/data/Military_6.7z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Noname057.html
-
-VAST Data (Handsome Boy Hacking Club)
-CTI.fyi | Ransomware claim / observation | 2026-12-18T14:07:47+00:00
-Threat Syndicate: Handsome Boy Hacking Club Claimed Victim: VAST Data Date Discovered: 2026-12-18 14:07:47.483346 Post URL: http://hbhcy4diiazfr6m2j6du7ishlfd3qlhr7end4sq67nfpfqovx5u6x7yd.onion/#vast-data Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Redacted (Handsome Boy Hacking Club)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T00:09:12+00:00
+Threat Syndicate: Handsome Boy Hacking Club Claimed Victim: Redacted Date Discovered: 2026-12-19 00:09:12.799902 Post URL: http://hbhcy4diiazfr6m2j6du7ishlfd3qlhr7end4sq67nfpfqovx5u6x7yd.onion/#redacted Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
 https://cti.fyi/groups/Handsome Boy Hacking Club.html
 
+MERCURY DRUG CORPORATION (Tempest)
+CTI.fyi | Ransomware claim / observation | 2026-12-19T00:00:00+00:00
+Threat Syndicate: Tempest Claimed Victim: MERCURY DRUG CORPORATION Date Published: 2026-12-19 00:00:00 Date Discovered: 2026-12-18 22:10:41.541338 Post URL: http://kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion/#TMPST-012 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Tempest.html
+
+alHidden nameo.com (everstake)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T23:30:00+00:00
+Threat Syndicate: everstake Claimed Victim: alHidden nameo.com Date Published: 2026-12-18 23:30:00 Date Discovered: 2026-11-20 15:05:27.127285 Post URL: http://everstakewfma6sxdpshoq4ebtnqamsxnajrtzu2cflai77kfup5kzyd.onion/about/announcement/b25ca6da-97fe-4260-b743-509c8fa084a1 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/everstake.html
+
+Chiomenti (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T20:09:13+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: Chiomenti Date Discovered: 2026-12-18 20:09:13.839312 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/chiomenti Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
+
+Levitt-Safety (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-18T20:04:25+00:00
+Threat Syndicate: rhysida Claimed Victim: Levitt-Safety Date Discovered: 2026-12-18 20:04:25.408991 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#levitt-safety Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/rhysida.html
+
 SOURCE COVERAGE
-CISA KEV: OK; recent=3; shown=3; undated excluded=0
+CISA KEV: OK; recent=10; shown=5; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
 SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
-Microsoft Security: OK; recent=3; shown=3; undated excluded=0
+Microsoft Security: OK; recent=2; shown=2; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
 Unit 42: OK; recent=1; shown=1; undated excluded=0
 Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=6; shown=5; undated excluded=0
+BleepingComputer: OK; recent=9; shown=5; undated excluded=0
 SecurityWeek: OK; recent=8; shown=5; undated excluded=0
-RansomLook: OK; recent=49; shown=5; undated excluded=0
-CTI.fyi: OK; recent=28; shown=5; undated excluded=0
+RansomLook: OK; recent=50; shown=5; undated excluded=0
+CTI.fyi: OK; recent=27; shown=5; undated excluded=0
