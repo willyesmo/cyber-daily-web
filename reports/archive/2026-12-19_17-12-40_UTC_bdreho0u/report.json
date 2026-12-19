@@ -1,0 +1,383 @@
+{
+  "generated": "2026-12-19T17:12:40.902355+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+      "date": "2026-12-18",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Acronis",
+        "Producto": "Acronis Backup",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-01",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://security-advisory.acronis.com/advisories/SEC-12765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
+      "date": "2026-12-18",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Acronis",
+        "Producto": "Acronis Backup",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-01",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://security-advisory.acronis.com/advisories/SEC-12778 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-146888: Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
+      "date": "2026-12-18",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Mitel",
+        "Producto": "MiCollab",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-21",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
+      "date": "2026-12-18",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Mitel",
+        "Producto": "MiCollab",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-21",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
+      "date": "2026-12-18",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Mitel",
+        "Producto": "MiCollab and MiVoice",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-21",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "date": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "detail": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:26:32+00:00"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "detail": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:17:34+00:00"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "date": "Fri, 18 Dec 2026 17:41:27 -0500",
+      "detail": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T22:41:27+00:00"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "date": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "detail": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T21:11:31+00:00"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "date": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "detail": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T20:12:09+00:00"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "feed_id": "https://www.securityweek.com/?p=51598",
+      "date": "Sat, 19 Dec 2026 12:58:06 +0000",
+      "detail": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-19T12:58:06+00:00"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "feed_id": "https://www.securityweek.com/?p=51596",
+      "date": "Sat, 19 Dec 2026 12:24:27 +0000",
+      "detail": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-19T12:24:27+00:00"
+    },
+    {
+      "title": "Cens By ven0m",
+      "url": "https://www.ransomlook.io//group/ven0m",
+      "feed_id": "8ad8ce5ad2bfdde7ddb9fe17a32bcbbf4b3f3f4e81094837e761cdbd60ecfa51",
+      "date": "Sat, 19 Dec 2026 16:20:33 GMT",
+      "detail": "\ud83c\udde8\ud83c\udded / Cantonal Site [ FULL ] Size: 1 GB More details about this listing will be provided shortly. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-19T16:20:33+00:00"
+    },
+    {
+      "title": "[DISCLOSED]Southwest Recovery Services By ransomhouse",
+      "url": "https://www.ransomlook.io//group/ransomhouse",
+      "feed_id": "023bb3c424d0b96fed8603509479498a2960da802b2f5d486d62fdbcc7865d3f",
+      "date": "Sat, 19 Dec 2026 16:20:29 GMT",
+      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-19T16:20:29+00:00"
+    },
+    {
+      "title": "ExteNet Systems By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "0430aac6da78c833526ed14190b50adaf9da026a6c2eb339df2584207a68bb64",
+      "date": "Sat, 19 Dec 2026 16:20:28 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-19T16:20:28+00:00"
+    },
+    {
+      "title": "Industrial Louvers, Inc. By barracuda",
+      "url": "https://www.ransomlook.io//group/barracuda",
+      "feed_id": "d710ad23841dee2c5a6ccb3df69d0eaf9c720e3b0ca9c89e940b0727b8ee4eee",
+      "date": "Sat, 19 Dec 2026 14:18:52 GMT",
+      "detail": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction. Its products include: Architectural louvers and vents Decorative metal grilles Equipment screens Sunshades and sun-control devices Column covers Custom architectural metal products The company describes itself as woman-owned and operated. Its products are manufactured and finished at its facility in Minnesota. Target website: https://www.industriallouvers.com/ Files list on storage: louvers.txt 615,557 Files leaked. Price: $200,000 Size: 1.59 TB Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-19T14:18:52+00:00"
+    },
+    {
+      "title": "Welgen One of Kentucky, LLC By metaencryptor",
+      "url": "https://www.ransomlook.io//group/metaencryptor",
+      "feed_id": "0cd971e0c966c45412d8a8f362ede24895dfb1dd1b5d3557d2c741e826b08836",
+      "date": "Sat, 19 Dec 2026 13:19:10 GMT",
+      "detail": "US \u00b7 0 \u00b7 2026-12-15 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-19T13:19:10+00:00"
+    },
+    {
+      "title": "Cens (ven0m)",
+      "url": "https://cti.fyi/groups/ven0m.html",
+      "feed_id": "5624a7af9bf35850e7fe44a5717003de",
+      "date": "Sat, 19 Dec 2026 15:11:07 +0000",
+      "detail": "Threat Syndicate: ven0m Claimed Victim: Cens Date Discovered: 2026-12-19 15:11:07.109674 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#cens Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-19T15:11:07+00:00"
+    },
+    {
+      "title": "Industrial Louvers, Inc. (Barracuda)",
+      "url": "https://cti.fyi/groups/Barracuda.html",
+      "feed_id": "7718f868fd3835011a076ea4d1ab63e2",
+      "date": "Sat, 19 Dec 2026 13:05:21 +0000",
+      "detail": "Threat Syndicate: Barracuda Claimed Victim: Industrial Louvers, Inc. Date Discovered: 2026-12-19 13:05:21.148516 Post URL: http://uvm6hk4wwstfddja5z5htgtlehmfyflffijz6iozsuqyacyibzxefkqd.onion/leaks#industrial-louvers-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-19T13:05:21+00:00"
+    },
+    {
+      "title": "Transocean Ltd (Falcon)",
+      "url": "https://cti.fyi/groups/Falcon.html",
+      "feed_id": "82066615dd80ab4d4ba909e5558e180e",
+      "date": "Sat, 19 Dec 2026 09:06:03 +0000",
+      "detail": "Threat Syndicate: Falcon Claimed Victim: Transocean Ltd Date Discovered: 2026-12-19 09:06:03.600424 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#transocean-ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-19T09:06:03+00:00"
+    },
+    {
+      "title": "Hilcorp Energy Company (Falcon)",
+      "url": "https://cti.fyi/groups/Falcon.html",
+      "feed_id": "7195053df5514dca73aaac66f4a0afe7",
+      "date": "Sat, 19 Dec 2026 09:06:03 +0000",
+      "detail": "Threat Syndicate: Falcon Claimed Victim: Hilcorp Energy Company Date Discovered: 2026-12-19 09:06:03.600424 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#hilcorp-energy-company Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-19T09:06:03+00:00"
+    },
+    {
+      "title": "C.R. Laurence Co., Inc. (Vortex)",
+      "url": "https://cti.fyi/groups/Vortex.html",
+      "feed_id": "ccb0b8b0c5e10cbc48e26e5b2232f0f1",
+      "date": "Sat, 19 Dec 2026 05:54:50 +0000",
+      "detail": "Threat Syndicate: Vortex Claimed Victim: C.R. Laurence Co., Inc. Date Published: 2026-12-19 05:54:50 Date Discovered: 2026-12-16 06:08:13.948931 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/60 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-19T05:54:50+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 10,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 6,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 50,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 17,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
