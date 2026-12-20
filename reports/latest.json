@@ -1,28 +1,17 @@
 {
-  "generated": "2026-12-20T12:41:23.571561+00:00",
+  "generated": "2026-12-20T19:25:14.539828+00:00",
   "hours": 24,
   "items": [
     {
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "date": "Sat, 19 Dec 2026 10:26:32 -0500",
-      "detail": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "date": "Sun, 20 Dec 2026 10:26:44 -0500",
+      "detail": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "BleepingComputer",
-      "published": "2026-12-19T15:26:32+00:00"
-    },
-    {
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "date": "Sat, 19 Dec 2026 10:17:34 -0500",
-      "detail": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-19T15:17:34+00:00"
+      "published": "2026-12-20T15:26:44+00:00"
     },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -34,17 +23,6 @@
       "kind": "Research / advisory",
       "source": "SecurityWeek",
       "published": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-      "feed_id": "https://www.securityweek.com/?p=51598",
-      "date": "Sat, 19 Dec 2026 12:58:06 +0000",
-      "detail": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-19T12:58:06+00:00"
     },
     {
       "title": "Brady By shiba",
@@ -102,59 +80,59 @@
       "published": "2026-12-20T00:11:26+00:00"
     },
     {
-      "title": "AP Dermatology (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "879e606df5af17387c782bb9f5d0b71d",
-      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: AP Dermatology Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/apdermatology Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "QSR24h (Wallstreet)",
+      "url": "https://cti.fyi/groups/Wallstreet.html",
+      "feed_id": "40155fa27072c4d102a0a830e22b08ea",
+      "date": "Sun, 20 Dec 2026 19:06:22 +0000",
+      "detail": "Threat Syndicate: Wallstreet Claimed Victim: QSR24h Date Discovered: 2026-12-20 19:06:22.821345 Post URL: http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/#qsr24h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-20T10:00:00+00:00"
+      "published": "2026-12-20T19:06:22+00:00"
     },
     {
-      "title": "Florida Financial Advisors (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "8415e408e5b56663ecc9b85503046d8c",
-      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Florida Financial Advisors Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/floridafa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Nan Jen Natural Gas Co., Ltd (Wallstreet)",
+      "url": "https://cti.fyi/groups/Wallstreet.html",
+      "feed_id": "007846e64d7c114b0da7f2305c0a44a4",
+      "date": "Sun, 20 Dec 2026 19:06:22 +0000",
+      "detail": "Threat Syndicate: Wallstreet Claimed Victim: Nan Jen Natural Gas Co., Ltd Date Discovered: 2026-12-20 19:06:22.821345 Post URL: http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/#nan-jen-natural-gas-co---ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-20T10:00:00+00:00"
+      "published": "2026-12-20T19:06:22+00:00"
     },
     {
-      "title": "McCready Law (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "4c5d6db27cc0ed8dbcefe61670c8f3a0",
-      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: McCready Law Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/mccready Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-20T10:00:00+00:00"
-    },
-    {
-      "title": "Hotel Central GmbH (rhysida)",
+      "title": "Neptune Marine (rhysida)",
       "url": "https://cti.fyi/groups/rhysida.html",
-      "feed_id": "b225a148b6a5ea40341552f0a729f904",
-      "date": "Sun, 20 Dec 2026 09:05:32 +0000",
-      "detail": "Threat Syndicate: rhysida Claimed Victim: Hotel Central GmbH Date Discovered: 2026-12-20 09:05:32.918624 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#hotel-central-gmbh Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "928cf90ade42002639ab3f037784893a",
+      "date": "Sun, 20 Dec 2026 14:05:05 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: Neptune Marine Date Discovered: 2026-12-20 14:05:05.911566 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#neptune-marine Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-20T09:05:32+00:00"
+      "published": "2026-12-20T14:05:05+00:00"
     },
     {
-      "title": "TWPD Law (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "792a63d0a0fb1983e966dbb5083c747f",
-      "date": "Sun, 20 Dec 2026 08:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: TWPD Law Date Published: 2026-12-20 08:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-14 21:08:34.798707 Post URL: https://2027-dataleaks.at/leak/twpd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "First Community Credit Union (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "cacbeb7d9040c8a9c548fe5e99f6f70a",
+      "date": "Sun, 20 Dec 2026 14:05:05 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: First Community Credit Union Date Discovered: 2026-12-20 14:05:05.911566 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#first-community-credit-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-20T08:00:00+00:00"
+      "published": "2026-12-20T14:05:05+00:00"
+    },
+    {
+      "title": "Liteline_backup_2026_02_11_000000_5696469.bak (BrainCipher)",
+      "url": "https://cti.fyi/groups/BrainCipher.html",
+      "feed_id": "f50deb6bf0313e59af799ca137bcc3c0",
+      "date": "Sun, 20 Dec 2026 14:03:50 +0000",
+      "detail": "Threat Syndicate: BrainCipher Claimed Victim: Liteline_backup_2026_02_11_000000_5696469.bak Date Discovered: 2026-12-20 14:03:50.059030 Post URL: http://zijgmuqjzb6dc7pofxhtaiz36qqyg35lhutybmzaz6whzgei2casjgid.onion/Liteline_backup_2026_02_11_000000_5696469.bak Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T14:03:50+00:00"
     }
   ],
   "sources": [
@@ -231,28 +209,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 24,
+      "recent": 14,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 18,
+      "recent": 39,
       "shown": 5,
       "undated": 0
     }
