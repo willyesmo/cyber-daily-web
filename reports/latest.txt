@@ -1,4 +1,4 @@
-CYBER DAILY — 2026-12-20 05:22 UTC
+CYBER DAILY — 2026-12-20 12:41 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
 14 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
@@ -15,17 +15,17 @@ Japanese gaming giant Konami disclosed that hackers accessed systems storing acc
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/
 
+Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm
+SecurityWeek | Research / advisory | 2026-12-20T11:00:00+00:00
+CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/
+
 Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
 SecurityWeek | Research / advisory | 2026-12-19T12:58:06+00:00
 Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .
 CVEs: Not stated in feed
 https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/
-
-Russian Jailed in US for Role in ICS Hacking Spree
-SecurityWeek | Research / advisory | 2026-12-19T12:24:27+00:00
-Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .
-CVEs: Not stated in feed
-https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/
 
 Brady By shiba
 RansomLook | Ransomware claim / observation | 2026-12-20T03:08:12+00:00
@@ -57,35 +57,35 @@ RansomLook | Ransomware claim / observation | 2026-12-20T00:11:26+00:00
 CVEs: Not stated in feed
 https://www.ransomlook.io//group/ven0m
 
-Grifols (Vortex)
-CTI.fyi | Ransomware claim / observation | 2026-12-20T02:00:06+00:00
-Threat Syndicate: Vortex Claimed Victim: Grifols Date Published: 2026-12-20 02:00:06 Date Discovered: 2026-12-17 02:08:03.264644 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/62 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+AP Dermatology (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T10:00:00+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: AP Dermatology Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/apdermatology Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Vortex.html
+https://cti.fyi/groups/2027 Dataleaks.html
 
-Catalyst MedTech (Vortex)
-CTI.fyi | Ransomware claim / observation | 2026-12-20T02:00:06+00:00
-Threat Syndicate: Vortex Claimed Victim: Catalyst MedTech Date Published: 2026-12-20 02:00:06 Date Discovered: 2026-12-17 02:08:03.264644 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/61 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Florida Financial Advisors (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T10:00:00+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: Florida Financial Advisors Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/floridafa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Vortex.html
+https://cti.fyi/groups/2027 Dataleaks.html
 
-Brady (Shiba)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T23:07:24+00:00
-Threat Syndicate: Shiba Claimed Victim: Brady Date Discovered: 2026-12-19 23:07:24.991712 Post URL: http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/#brady Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+McCready Law (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T10:00:00+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: McCready Law Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/mccready Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Shiba.html
+https://cti.fyi/groups/2027 Dataleaks.html
 
-Kimai Valais (ven0m)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
-Threat Syndicate: ven0m Claimed Victim: Kimai Valais Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#kimai-valais Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Hotel Central GmbH (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T09:05:32+00:00
+Threat Syndicate: rhysida Claimed Victim: Hotel Central GmbH Date Discovered: 2026-12-20 09:05:32.918624 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#hotel-central-gmbh Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/ven0m.html
+https://cti.fyi/groups/rhysida.html
 
-Valais State Employee Union (ven0m)
-CTI.fyi | Ransomware claim / observation | 2026-12-19T21:09:30+00:00
-Threat Syndicate: ven0m Claimed Victim: Valais State Employee Union Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#valais-state-employee-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+TWPD Law (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T08:00:00+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: TWPD Law Date Published: 2026-12-20 08:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-14 21:08:34.798707 Post URL: https://2027-dataleaks.at/leak/twpd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/ven0m.html
+https://cti.fyi/groups/2027 Dataleaks.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=0; shown=0; undated excluded=0
@@ -100,5 +100,5 @@ ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
 BleepingComputer: OK; recent=2; shown=2; undated excluded=0
 SecurityWeek: OK; recent=2; shown=2; undated excluded=0
-RansomLook: OK; recent=50; shown=5; undated excluded=0
+RansomLook: OK; recent=24; shown=5; undated excluded=0
 CTI.fyi: OK; recent=18; shown=5; undated excluded=0

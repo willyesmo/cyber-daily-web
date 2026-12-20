@@ -1,0 +1,260 @@
+{
+  "generated": "2026-12-20T12:41:23.571561+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "date": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "detail": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:26:32+00:00"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "detail": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:17:34+00:00"
+    },
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "feed_id": "https://www.securityweek.com/?p=51600",
+      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "detail": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "feed_id": "https://www.securityweek.com/?p=51598",
+      "date": "Sat, 19 Dec 2026 12:58:06 +0000",
+      "detail": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-19T12:58:06+00:00"
+    },
+    {
+      "title": "Brady By shiba",
+      "url": "https://www.ransomlook.io//group/shiba",
+      "feed_id": "f269f1aae79ceb1f5983a5f25eb19d90ed53ab7573707adee30e1f0b0122a11b",
+      "date": "Sun, 20 Dec 2026 03:08:12 GMT",
+      "detail": "Manufacturing - United States of America Brady Corporation, founded in 1914 and headquartered in Milwaukee, manufactures and supplies identification solutions, specialty materials, and workplace safety products globally. The company operates through two main segments: Identification Solutions and Workplace Safety. The Identification Solutions segment provides safety signs, pipe markers, labeling systems, spill control products, lockout/tagout devices, printing systems for product identification, and hand-held printers for wire identification. Their product line includes name tags, badges, access control software, patient tracking wristbands, and custom wristbands for entertainment venues. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-20T03:08:12+00:00"
+    },
+    {
+      "title": "JMCO Full Festivals By ven0m",
+      "url": "https://www.ransomlook.io//group/ven0m",
+      "feed_id": "31795a0770d05a0bde96c466581f6c31dc80de61e1d46d8da4631a68230cc87e",
+      "date": "Sun, 20 Dec 2026 00:11:30 GMT",
+      "detail": "\ud83c\udde8\ud83c\udded / Events and Festivals [ FULL ] Size: 4 GB Website: jm-contactless.ch SWISS EVENT PLATFORM + FESTIVAL AD-BOOKET (JMCO + Carnet) Part of the JMCO.ch leak \u2014 the cashless event platform and its festival advertising system This archive is part of our JMCO.ch leak: the full data of a Swiss cashless event platform (wristband payments) together with the festival ad-booklet system that ran on the same infrastructure. One breach, two products, one region's entire event calendar \u2014 from federal races and trail-running classics to village feasts, carnivals, fanfare festivals and nightclub nights, 2023 through 2027. What is inside The event platform (wristband cashless): \u2014 944,594 individuals with full personal records: full names (110,690), email addresses (62,931), phone numbers (33,345), IBAN bank accounts (41,553), full postal addresses (41,552), age/date-of-birth data incl. 53,657 minors \u2014 Wristband UIDs, account balances and unspent money per person \u2014 Itemized consumption of named individuals: what they bought, when, at which bar \u2014 GPS coordinates + timestamps of event check-ins (50,238) \u2014 CHF 78.5M total payment flow 2023\u20132026, 133,967 payments, 23,621 MyPOS + 54,048 TWINT transactions \u2014 CHF 5.75M in unspent customer balances \u2014 including CHF 4.06M held by 407 named employees of one major Swiss bank \u2014 3,483 event staff accounts with password hashes across 295 events \u2014 The company's sent mailbox (29,803 emails) and found credentials The festival ad-booklet system (Carnet): \u2014 58,216 festival advertisers: names, addresses, and 31,936 handwritten signatures stored as plain .png \u2014 CHF 7.39M in festival payments with 12,041 debtor IBANs (7,064 unique) and 12,887 TWINT transactions \u2014 99 festival/committee organizations with contacts, their own IBANs, named representatives and donor lists \u2014 Full multi-tenant databases (production + pre-production + old, 4 complete SQL dumps) and full source code of both systems From how many entities 239 client organizations ran their events through this platform \u2014 sports clubs, fanfares, municipalities, nightclubs, ski lifts, health insurers and banks among them. 296 events are included with their complete per-event holder lists (wristband holder CSV per event): after-parties of the region's largest fair, a federal patrol race, one of Europe's largest trail-running races, world championships, 100th anniversaries, Halloween and New Year nights. If you attended, volunteered, organized or advertised at any event in this region since 2023 \u2014 your data is in this archive. Ven0m Statement The operator of this platform stored signatures, IBANs and children's data with no encryption and no care. Soft-deleted customer records were kept forever while organizers were told data is removed. The unspent CHF 5.75M of festival visitors is still sitting in accounts controlled by this company \u2014 including CHF 4.06M belonging to bank staff of one single event. The individuals who engaged in CHF 7.35M of donations will be contacted; prices from 50 to 4,000 CHF to remove their data. Organizations and event committees may settle compensation confidentially to have their event's data excluded. Your data is safer with us. It was not safe with them. Festivals & events in question Every event below has its own folder in the archive with the full list of wristband holders. Find yours. Major races & championships: \u2014 Patrouille des Glaciers \u2013 Verbier (2026) \u2014 UTMB (2026) \u00b7 Course du Soleil (2024\u20132026) \u00b7 Race N' Play (2026) \u2014 Crans-Montana Challenge \u2013 Color Run (2026) \u00b7 Inalpe Dynafit Trail 2.0 \u2013 Nendaz \u2014 Championnats du Monde de VTT \u2013 Champ\u00e9ry \u2014 Championnats du Monde de la Raclette (2023, 2025) \u00b7 Bagnes Capitale de la Raclette (2024) \u2014 Finale Nationale de la Race d'H\u00e9rens (2023\u20132026) \u00b7 Miss H\u00e9rens (2026) \u00b7 La Reine des 4 Vall\u00e9es \u2014 F\u00eate F\u00e9d\u00e9rale de Lutte \u2013 Sion (2023) \u00b7 98e F\u00eate de Lutte du Jura-Bernois \u2013 Montoz \u00b7 F\u00eate de Lutte du Jura-Bernois (2026) \u2014 Rassemblement des Jeunesses Valaisannes \u2013 Conthey, Savi\u00e8se, Orsi\u00e8res (2024\u20132026) \u00b7 Rassemblement des JSP du Valais \u2014 Rassemblement des Jeunesses d'Entremont (2023, 2024) \u00b7 Rencontres des Jeunesses Gru\u00e9riennes \u2013 Vuadens \u00b7 Giron des Jeunesses Veveysannes \u2013 St-Martin \u00b7 Girons de la Broye \u2013 Cugy, Dompierre, Fribourgeoise Music, fanfares & festivals: \u2014 FFDCC: Rose des Alpes \u2013 Savi\u00e8se (109e), Is\u00e9rables (107e), Charrat, Avenir Saxon (108e) \u2014 FFLRC: Leytron (131e), Salins (132e), l'Avenir de Sembrancher (133e), Amicale FFLRE \u2013 Liddes \u2014 FMBV: Harmonie Municipale de Monthey, Fanfare Municipale de Salvan, Collonges (2023\u20132026) \u2014 ATFVR: Saint-Maurice (55e), V\u00e9troz (53e), H\u00e9r\u00e9mence \u2014 UCC: Basse-Nendaz (59e), Conthey (60e), Choeur-Mixte de Champsec \u2013 Sion (61e) \u2014 F\u00eate Cantonale des Musiques \u2013 Crans-Montana (2024) \u00b7 F\u00eate des Musiques de la Gl\u00e2ne \u2013 Le Ch\u00e2telard (64e) \u00b7 F\u00eate des Musiques Broyardes \u2013 Estavayer-le-Lac, Payerne (101e\u2013103e) \u2014 F\u00eate Romande des Fifres et Tambours \u2013 Romont (2024) \u00b7 F\u00eate F\u00e9d\u00e9rale des Tambours et Fifres \u00b7 64e Giron des Musiques du District d'Aigle \u00b7 Giron des Musiques de la Broye \u2014 Festival des Chanteurs du Valais Central (68e) \u00b7 F\u00eate de Chant du Bas-Valais \u2013 Lourtier (2026) \u2014 Amicales des Fanfares: Val d'H\u00e9rens (57e, 59e), Conthey (51e, 52e, 66e \u2013 Bramois, Chamoson), St-Maurice (6e, 2024), Martigny-Is\u00e9rables (40e), Drances \u2013 Sembrancher (56e), Noble et Louable Contr\u00e9e, lib\u00e9rales de Conthey \u2013 V\u00e9troz \u2014 Sierre Blues Festival (2026) \u00b7 Caprices Festival \u2013 Crans-Montana (2024, 2025) \u00b7 Numerik Games Festival \u00b7 Dritchino Open Air \u00b7 Fusion Afro Festival \u00b7 La Fraternit\u00e9 No\u00e9s \u00b7 Aigl'in Music (2026) \u00b7 MTZ Festival (2024) \u00b7 ElectroSplash (2024) \u00b7 NomadLand (2024) \u00b7 St-Jean Rock Festival (2025) \u00b7 Schlager Festival (2025) \u00b7 Oesch's die Dritten \u2013 Leytron \u00b7 Festival de la B\u00e2tie \u2013 Gen\u00e8ve \u00b7 FestiValdeRuz \u00b7 Festi Nax \u2013 FMVC \u00b7 Aproz \u00b7 Digital Dreams Festival (2025) \u00b7 Champex'estival \u00b7 Festival de Cor des Alpes de Nendaz (2024\u20132026) Traditions, village feasts & carnivals: \u2014 After Foire du Valais (2023\u20132026) \u00b7 Stand Raiffeisen \u00e0 la Foire du Valais \u00b7 Festival des Soci\u00e9taires Raiffeisen Sion et r\u00e9gion \u00b7 100e Anniversaire Raiffeisen Entremont \u2014 Combat de Reines: Foire (2024\u20132026), Is\u00e9rables, Voll\u00e8ges, Voll\u00e8ges-Levron, Sembrancher (2025), Rochefort (45e\u201347e, automne) \u2014 Combat des Syndicats: Bagnes, Dala, Vex-Aproz, C\u00f4teaux du Soleil \u2013 V\u00e9troz, Pied-du-Ch\u00e2teau \u2013 Martigny, Chermignon-Montana \u2014 Carnavals: Ch\u00e2teauneuf-Sion (2024\u20132026), Mi\u00e8ge (2024\u20132026), V\u00e9rseg\u00e8res (2026), Carnabagnes (2024\u20132026), CarnaBaar (2024\u20132026) \u2014 B\u00e9nichon et tradition \u2013 Ecuvillens (2026) \u00b7 F\u00eates Villageoises de Rochefort (45e\u201347e), d'Ardon, de Fully \u2014 Vir\u00e9es & Marches Gourmandes: Porrentruy-Chevenez (2024\u20132026), St-Martin \u2013 Cornol, Orsi\u00e8res (2026) \u00b7 Balade Gourmande de la St-Martin \u2014 F\u00eate Nationale de l'Abricot (2024) \u00b7 F\u00eates Nationales \u2013 Conthey, V\u00e9rseg\u00e8res (2023\u20132026) \u00b7 Bal de la mi-ao\u00fbt \u2013 Conthey \u00b7 Bals d'Hiver \u2013 Conthey, V\u00e9roz \u2014 Nouvel An \u2013 Martigny (2026, 2027) \u00b7 Le plus grand Halloween de Suisse \u2013 Martigny & Lausanne (2026) \u00b7 Nuit d'Horreur \u2013 Gr\u00f4ne, Chalais (2024\u20132026) \u00b7 Les Bi\u00e8res du St-Bernard \u2013 March\u00e9 Halloween (2026) \u2014 Oktoberfest \u2013 Monthey (2024, 2026) \u00b7 November Fest (2024) \u00b7 Terroir \u2013 Ch\u00e2teauneuf (2024) \u00b7 Fromage Cime \u2013 Ovronnaz \u00b7 F\u00eate des \u00c9coles \u2013 Carouge \u00b7 F\u00eate des Familles \u00b7 Oron Mad Village (2026) \u00b7 \u00c9v\u00e9nement au Port Franc \u00b7 Groupe Mutuel Event (2026) \u00b7 12e F\u00eate Japonaise JCG (2025) \u00b7 Redouane Bougheraba \u2013 Martigny Expo \u00b7 Gigi Trampolino (2026) \u00b7 PeCaFoot (2026) \u00b7 Paleta Loca \u00b7 KUD Opanak \u2013 Susten \u00b7 KUD Brojanica \u2013 Yverdon (Concert 10 ans, F\u00eate annuelle) \u00b7 F\u00eate M\u00e9di\u00e9vale au Ch\u00e2teau d'Aigle \u00b7 Conthey Show \u00b7 ACROSHOW \u2013 Villeneuve (2026) \u00b7 Lausanne Pride (2026) \u00b7 Congr\u00e8s International de M\u00e9decine de Montagne \u00b7 90e Anniversaire Rotary Club d'Yverdon-les-Bains \u00b7 100e Anniversaire AVLS \u00b7 Neuuniformierung Konkordia Varen \u00b7 Les Centenaires d'Orsi\u00e8res \u00b7 Jardin des Vins \u2013 Sion (Entr\u00e9es, 2026) \u00b7 OenoFestival \u2013 Martigny (2026) \u00b7 Les Bi\u00e8res du Grand St-Bernard (2025, 2026) \u00b7 Coup de Soleil & Le Coup du Milieu \u2013 Zikamart Fully \u00b7 Bar Express (2023) \u00b7 Soir\u00e9e Moksh \u2013 Lion's \u00b7 Bungy Niouc (2025, 2026) \u00b7 Boungy Niouc \u00b7 Glouglouggen \u00b7 Panora Malt \u00b7 Fully-Sorniot (2026) \u00b7 Food Truck and Art Festival \u2013 Payerne (2026) Ski, sports clubs & anniversaries: \u2014 Ski-Club V\u00e9troz (50 ans) \u00b7 Ski-Club Zanfleuron \u2013 Daillon (70 ans) \u00b7 Ski-Valais Forum \u2013 Savi\u00e8se \u00b7 Apr\u00e8s-Ski Opening Night (2026) \u00b7 Apr\u00e8s-Ski Closing Party \u2014 FC Bagnes \u00b7 FC Anniviers (50 ans) \u00b7 FC Vernayaz (100e) \u00b7 Tournois Populaires d'Orsi\u00e8res (2024\u20132026) \u00b7 Tournoi de Foot \u2013 Jeunesse d'Anniviers (20 ans) \u00b7 PeCaFoot \u2014 Solid Air Nendaz (2024\u20132026, 20 ans) \u00b7 Jeunesse Nendette (10 ans) \u00b7 10 ans de la Jeunesse de Chamoson \u00b7 30 ans des Chenegaudes \u2013 St-Martin \u00b7 25 ans de la Tripet \u00b7 50 ans de La Main Tendue \u2013 Martigny \u00b7 MC les Grenades de Nendaz (40e) \u00b7 Amicale du Rawyl \u2013 Ayent \u00b7 Amicale de la Quintette \u2013 Saillon \u00b7 F\u00eate des Guides de Montagne \u2013 Zinal (2025) \u00b7 T\u00e9l\u00e9s-Vich\u00e8res-Liddes (2026, 2027) \u00b7 Le Bourg en Glisse (2024\u20132026) \u00b7 La Trilogie (2024, 2025 + 50 ans Eksapette Conthey) \u00b7 2PPFM (2024\u20132026) \u00b7 Secours d'Hiver Valais Romand \u2013 Riddes \u00b7 BMF KJMF Varen \u00b7 GSB \u2013 Ovronnaz \u00b7 Les CIME \u2013 Evol\u00e8ne \u00b7 RJV Chalais \u00b7 Festi Live \u2013 Porrentruy \u00b7 Loto Union Instrumentale de Liddes \u00b7 R\u00e9ception de la Pr\u00e9sidente du Grand Conseil \u2013 Ayent \u00b7 Heat Club \u2013 Sion \u00b7 Soir\u00e9e Fiesta \u2013 Sion \u00b7 Souper de Team JM The complete folder list of all 296 events ships inside the archive \u2014 each with its about.json and its full holders.csv of named wristband holders. Is your village, your club, your fanfare, your night out in the list? Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-20T00:11:30+00:00"
+    },
+    {
+      "title": "BTEE Airport Leak By ven0m",
+      "url": "https://www.ransomlook.io//group/ven0m",
+      "feed_id": "d2de0acdcc13729bf49575b42f3f3c1043856b1fed959220c93975afbf176904",
+      "date": "Sun, 20 Dec 2026 00:11:28 GMT",
+      "detail": "\ud83c\udde8\ud83c\udded / Airports Full leak [ FULL ] Size: 14 GB Website: app.bteesa.com/en BTEE SA \u2014 AIRPORT WILDLIFE SAFETY, WEAPONS & TRAINING (full leak) The complete database of 62 airports \u2014 aircraft-wildlife collisions, firearms registers, 955 named trainees \u2014 plus the vendor's own CRM This archive is the full leak of BTEE SA \u2014 the Swiss company selling \"wildlife hazard management\" to 62 active airports in Europe, Africa and Polynesia, from Paris-CDG, Orly, Geneva and a Swiss Air Force base to Brazzaville, Dakar, Lom\u00e9 and Tahiti. Everything their clients ever logged into the portal is here: every dead bird, every fired shot, every weapon, every trained agent \u2014 and everything BTEE wrote about them behind their backs. What is inside The production database (full, 7.5M rows, 62 airports, 9 years): \u2014 8,167 aircraft-wildlife collision reports (BSR) with airlines, flight numbers and aircraft registrations \u2014 Air France, EasyJet, Ryanair, Transavia, British Airways, Lufthansa and more \u2014 807 registered firearms with serial numbers, purchase dates and named holders \u2014 including 13 Swiss Air Force members (@vtg.admin.ch) with their weapon serials \u2014 Complete ammunition ledger: stock movements, calibers, quantities \u2014 Wildlife observations, interventions, scare-tactic usage, patrol-zone grids for 60 airports incl. the military base \u2014 1,488 portal user accounts with password hashes \u2014 Runway data, regulation reports, 589 safetycube events Airtrace \u2014 the training division (955 named trainees, 108 airports): \u2014 Full name, email, date of birth and home airport for every person BTEE ever trained \u2014 83 courses: initial wildlife training, PPA referents, international specialist certificates, crisis management, emergency plans \u2014 269 training sessions with agreements, durations and certificate issue dates \u2014 Trainees spread across France and its overseas territories, Switzerland, Africa and Polynesia: Guadeloupe (51), Le Bourget (42), Martinique (39), Noum\u00e9a (35), Sion (34), Cayenne (30), Tahiti, R\u00e9union, Mayotte, Dakar, Lom\u00e9, Cotonou, Ouagadougou, Brazzaville... The vendor's own CRM (their sales brain, decoded): \u2014 558 offers: EUR 2.55M + CHF 387K in validated contracts, 167 offers in progress \u2014 44 service contracts (AWHM), 1246 people, 535 users \u2014 307 internal client-relations notes (\"handrails\") \u2014 including the written admission of falsified collision statistics for 2025, verbatim: \"Nous avons convenu de ne pas corriger la statistique des collisions pour 2025.\" The same client was awarded a 20-year VINCI concession (2027\u20132046) on the basis of this data. Documents (12.9 GB): \u2014 9,752 files: collision report files, weapon authorizations, weapon destruction certificates, French gun forms (cerfa-12650/12665), EASA/ICAO reference documents, per-airport analysis reports, wildlife photographs Airports in question Every airport below has its full data inside \u2014 users, weapons, collisions, trainings, documents. Find yours. France \u2014 Paris & North: \u2014 Paris-Charles de Gaulle (CDG) \u00b7 Paris-Orly (ORY) \u00b7 Paris-Le Bourget (LBG) \u00b7 Pontoise (POX) \u00b7 Paris-Saclay-Versailles (TNF) \u00b7 Beauvais (BVA) \u2014 Lille (LIL) \u00b7 Strasbourg (SXB) \u00b7 Nancy-Essey (ENC) \u00b7 Metz \u00b7 Reims \u2014 Le Havre (LEH) \u00b7 Deauville \u00b7 Rouen \u00b7 Calais (CQF) \u00b7 Saint-Nazaire (SNR) \u00b7 Vannes (VNE) \u00b7 Lorient (LRT) \u00b7 Dinard (DNR) \u00b7 Lannion (LAI) \u00b7 Caen \u00b7 Cherbourg (CER) \u00b7 Auxerre (AUF) \u00b7 Nevers (NVS) \u00b7 Troyes (QYR) \u00b7 Chalon (XCD) \u00b7 Valenciennes (XVS) \u00b7 Dole (DLE) \u00b7 Cholet (CET) \u2014 Amiens-Henry Potez (BYF) \u00b7 Merville-Lestrem (HZB) \u00b7 Melun-Villaroche \u00b7 P\u00e9rigueux (PGX) \u00b7 Poitiers (PIS) \u00b7 Valence (VAF) \u00b7 Clermont-Ferrand (CFE) \u00b7 Colmar (CMR) \u00b7 Auch (AUC) \u00b7 Chamb\u00e9ry (CMF) \u00b7 Grenoble (GNB) \u00b7 Lyon-Bron (LYN) France \u2014 South & West: \u2014 Marseille (MRS) \u00b7 Nice (NCE) \u00b7 Toulouse Blagnac (TLS) \u00b7 Francazal (QYF) \u00b7 Bordeaux (BOD) \u00b7 Montpellier (MPL) \u00b7 N\u00eemes (FNI) \u00b7 Avignon (AVN) \u00b7 La Rochelle (LRH) \u00b7 Biarritz (BIQ) \u00b7 Pau (PUF) \u00b7 Tarbes-Lourdes (LDE) \u00b7 Rodez (RDZ) \u00b7 Bergerac (EGC) \u00b7 Carcassonne (CCF) \u00b7 Castres-Mazamet (DCM) \u00b7 Brest (BES) \u00b7 Quimper (UIP) \u00b7 Rennes (RNS) \u00b7 Tours (TUF) \u00b7 Limoges \u00b7 Saint-\u00c9tienne \u00b7 Figari (FSC) \u00b7 Le Castellet (CTT) \u00b7 Saint-Tropez (LTT) \u00b7 Cannes-Mandelieu (CEQ) \u2014 Corsica: Ajaccio (AJA) \u00b7 Bastia (BIA) \u00b7 Calvi (CLY) \u2014 DGAC \u2014 the French civil aviation authority itself (trainees + Direction G\u00e9n\u00e9rale de l'Aviation Civile) Overseas France: \u2014 Guadeloupe Pointe-\u00e0-Pitre (PTP) 51 trainees \u00b7 Martinique Aim\u00e9 C\u00e9saire (FDF) 39 \u00b7 R\u00e9union Roland Garros (RUN) \u00b7 Mayotte Dzaoudzi (DZA) \u00b7 Cayenne-F\u00e9lix \u00c9bou\u00e9 (CAY) \u00b7 Saint-Pierre (FSP) \u00b7 Miquelon (MQC) \u00b7 Saint-Barth\u00e9lemy (SBH) \u00b7 Saint-Martin Grand Case (SFG) Switzerland: \u2014 Gen\u00e8ve A\u00e9roport (GVA) \u00b7 EuroAirport B\u00e2le-Mulhouse (BSL) \u00b7 Sion Airport Valais Wallis (SIR) \u00b7 Payerne Swiss Air Force base (VIP \u2014 13 named military personnel with weapon serials) Polynesia & New Caledonia: \u2014 Tahiti Faa'a (PPT, ADT group) \u00b7 DAC Polyn\u00e9sie (25 trainees) \u00b7 Noum\u00e9a Tontouta (NOU) + Magenta (GEA) \u00b7 Wallis (WLS) \u00b7 Huahine (HUH) \u00b7 Moorea (MOZ) \u00b7 Bora Bora \u00b7 Raiatea \u00b7 Fakarava (FAV) \u00b7 Rurutu (RUR) \u00b7 Tubuai (TUB) \u00b7 Tikehau (TIH) \u00b7 Nuku Hiva (NHV) \u00b7 Hiva Oa (AUQ) \u00b7 Maupiti (MAU) \u00b7 Ua Pou (UAP) \u00b7 Nukutepipi Africa: \u2014 Congo: Brazzaville Maya-Maya (BZV) \u00b7 Pointe-Noire (PNR) \u00b7 Ollombo (OLL) \u2014 Senegal: Dakar L\u00e9opold S\u00e9dar Senghor (DKR) \u00b7 Blaise Diagne (DSS) \u2014 Togo: Lom\u00e9 (LFW) \u00b7 Burkina Faso: Ouagadougou (OUA) \u00b7 Benin: Cotonou (COO) Source code & how to run: \u2014 The full AWHM/ABM application source (the portal 62 airports log into) with a ready local configuration \u2014 the whole system runs on your laptop: docker compose up, import the database, browse every airport's data like their own managers do. Public verification samples Collision reports (from the production database, verbatim): \u2014 COL26328-01/84 \u2014 24.11.2026 \u2014 Air France AFR372Y, aircraft F-GSPO (Orly) \u2014 COL26316-01/83 \u2014 12.11.2026 \u2014 Transavia TVF87XA, aircraft F-HXSR (Orly) \u2014 COL26285-01/8 \u2014 12.10.2026 \u2014 easyJet U21603, aircraft OE-IJX (Rennes) \u2014 AF AFR008 \u2014 06.12.2026 \u2014 48 hours before our extraction (CDG) Weapon register (serials held for all 807): \u2014 CDG: revolver 9mm n\u00b0 1801615 (27.06.2017) \u00b7 Orly: hunting rifles Browning EBO-20067 ZY132, NBR-20175 ZY132 (2012) \u2014 Payerne military base: revolvers RJC 21115149, RJC 21115153, RJC 21115157, RJC 21115159 (22\u201323.07.2024) Trainees (from Airtrace.ch, masked): \u2014 F. M*****N, fmo****@euroairport.com, born 1996 \u2014 EuroAirport B\u00e2le-Mulhouse \u2014 S. B*****D, sbe****@euroairport.com, born 2006 \u2014 EuroAirport B\u00e2le-Mulhouse Falsified statistics \u2014 admitted in their own internal notes (24.03.2026, verbatim): \"Nous avons convenu de ne pas corriger la statistique des collisions pour 2025.\" The tower's 2025 FNE collision reports were never entered into the system \u2014 then the 2025 annual report was redone. The same client won a 20-year VINCI concession (2027\u20132046) on the basis of this data. Regulator capture \u2014 in their own words: \"la DSAC ne les emb\u00eate pas\" . The French official responsible for oversight was trained and certified by BTEE SA \u2014 the Airtrace database is the proof. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-20T00:11:28+00:00"
+    },
+    {
+      "title": "Letunnel.com By ven0m",
+      "url": "https://www.ransomlook.io//group/ven0m",
+      "feed_id": "2850885c2ec79c8883ffa383da1f1a86e39bb2ea49710a590baeb620060b5a4d",
+      "date": "Sun, 20 Dec 2026 00:11:27 GMT",
+      "detail": "\ud83c\udde8\ud83c\udded / Tunnel Operator [ FULL ] Size: 30 MB Website: letunnel.com GRAND-SAINT-BERNARD TUNNEL \u2014 CONTROL-ROOM SYSTEM LEAK (TGSB/SISEX, letunnel.com) Part of the JMCO.ch leak \u2014 the maintenance system of a binational alpine road tunnel, with the control room's own credentials This archive is part of our JMCO.ch leak: the complete source code of the GMAO \u2014 the maintenance-management system of the Grand-Saint-Bernard tunnel (TGSB SA, Swiss concession holder, and SISEX SA, the binational operator of letunnel.com, \"Salle de Commande Nord\" \u2014 the North Control Room). Everything the tunnel's engineers built their daily operations on: breakdowns, work orders, on-call rosters, legal inspections, binational emergency plans. What is inside The GMAO maintenance system (full source, 61 business entities): \u2014 Tunnel incident journal with 117 fields per event: fires, dangerous goods (ONU codes), vehicles, casualties, SISEX/VVF/CSI response details \u2014 Binational CH/IT emergency plans: events, injured, deceased, means engaged \u2014 Planned legal inspections (EU directive 2004/54/CE safety regime): min/max values, results, responsible comments \u2014 Corrective interventions, work orders and repair reports with call/departure/return times \u2014 On-call rosters (piquet) with dates and occurrences, training records, snow-removal operations with weather data (pressures CH/IT, wind at 0m/3000m) \u2014 Traffic management: closure durations per country, shared calendars, internal chat \u2014 Database schema diagram and internal backup/restore procedures The control room's own security: \u2014 TLS private keys and certificates of pgm.letunnel.com \u2014 the control-room application server (Sectigo, valid to 2027-03-03) \u2014 included with both current and old key pairs \u2014 The control-room mailbox credentials (smtp.office365.com), send-verified while inside \u2014 Outdated TLS configuration (TLSv1.1/1.0 still enabled) on a critical-infrastructure server Staff database (temps-tgsb): \u2014 Named control-room and maintenance staff with bcrypt password hashes \u2014 Shift roles: operators, toll (p\u00e9agiste), fire (pompier), leave records \u2014 Night shifts 18:00\u201302:00 with full crew per shift, French + Chinese locales in active use Reports engine: \u2014 The JasperReports repository producing the tunnel's official PDF reports, French + Italian translations Why this matters The Grand-Saint-Bernard is critical road infrastructure under the EU tunnel-safety regime, carrying ~850,000 vehicles a year between Switzerland and Italy, mid-way through a CHF 52M renovation with live traffic maintained. Its maintenance and legal-inspection system ran on a server with plaintext passwords, outdated TLS, and a control-room mailbox we verified sending from. A security incident here means federal roads office (OFROU) attention and binational embarrassment between two states. The organization can settle confidentially to have its data excluded from further publication. The individuals in the staff database may be contacted separately. Public verification samples \u2014 The TLS private key in nginx-conf/ssl/ opens the certificate with subject CN = pgm.letunnel.com (verify with openssl) \u2014 Control-room mailbox sdcn@letunnel.com authenticated against smtp.office365.com while we were inside \u2014 The schema diagram in __doc/ shows the full tunnel model: 61 entities, 117-field incident journal, binational plans \u2014 Staff records with bcrypt hashes: MAX, LATTION, MEYLAN, MICHELLOD (passwords held) Ven0m Statement The tunnel's maintenance system was built by JM Contactless SA \u2014 the same company whose negligence exposed more than 30 hosted projects, including Swiss government data. We hold the full source of the tunnel's legal-inspection system and the keys to its control-room server. The operator and its two-state shareholders should examine how their critical infrastructure came to run on this chain of suppliers \u2014 and be glad it was us, not someone who blows up ventilation, who found the doors. We do not attack critical infrastructure; we warn it. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-20T00:11:27+00:00"
+    },
+    {
+      "title": "City of Liddes By ven0m",
+      "url": "https://www.ransomlook.io//group/ven0m",
+      "feed_id": "58ea46d3b2e696c17ab93172442b46fb0d782fa07d79201d64ec81aecbc01ec5",
+      "date": "Sun, 20 Dec 2026 00:11:26 GMT",
+      "detail": "\ud83c\udde8\ud83c\udded / City [ FULL ] Size: 2.9 GB Website: liddes.ch SWISS MUNICIPALITY \u2014 CITIZEN REGISTER LEAK (Commune de Liddes, Valais) Part of the JMCO.ch leak \u2014 a full village registry: every resident, every landowner, every child, with filiation This archive is part of our JMCO.ch leak: the complete data of a Swiss municipality in the Valais, near the Grand-St-Bernard pass What is inside The citizen & property register (4,566 people): \u2014 Every resident AND every landowner of the commune \u2014 with official register numbers and full addresses \u2014 FILIATION: guardianship chains for minors (\"Par M. ...\") \u2014 children linked to their parents by name \u2014 635 organizations in the property register: UBS Switzerland AG, Banque Raiffeisen, the commune itself, Paroisse Catholique, Ol\u00e9oduc du Rhone SA, EGL AG... \u2014 The backend system of the commune's citizen-management application, full database export Portal accounts (1,436 residents): \u2014 Self-registered citizen accounts with email addresses, phone numbers, home addresses, verification state The municipal machine (staff database): \u2014 6,670 timesheet rows of named commune employees: Police, Cadastre, Bureau des \u00e9trangers, Votations, Service du feu, Protection civile, EMCR, snow clearing, communal road maintenance, committee meetings \u2014 Staff accounts with password hashes Official documents (475 PDFs): \u2014 The commune's own publications 2015\u20132026: tax tariffs, r\u00e8glements, concessions, water quality reports, construction forms, school and nursery registration forms, job applications The full website source: \u2014 The official municipality website (Sitecake CMS) with all 60+ content pages \u2014 conseil municipal, police, cadastre, \u00e9coles, votations-\u00e9lections \u2014 plus both original GitLab repository exports Public verification samples \u2014 Any resident or landowner of the commune can find themselves in the register \u2014 by name, address, and for children, by their guardians \u2014 The staff timesheets show named municipal employees by activity: who worked Police, who worked Cadastre, when \u2014 The 475 PDFs are verifiable against the commune's own public documents Ven0m Statement No comment. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-20T00:11:26+00:00"
+    },
+    {
+      "title": "AP Dermatology (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "879e606df5af17387c782bb9f5d0b71d",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: AP Dermatology Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/apdermatology Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "title": "Florida Financial Advisors (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "8415e408e5b56663ecc9b85503046d8c",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Florida Financial Advisors Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/floridafa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "title": "McCready Law (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "4c5d6db27cc0ed8dbcefe61670c8f3a0",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: McCready Law Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/mccready Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T10:00:00+00:00"
+    },
+    {
+      "title": "Hotel Central GmbH (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "b225a148b6a5ea40341552f0a729f904",
+      "date": "Sun, 20 Dec 2026 09:05:32 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: Hotel Central GmbH Date Discovered: 2026-12-20 09:05:32.918624 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#hotel-central-gmbh Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T09:05:32+00:00"
+    },
+    {
+      "title": "TWPD Law (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "792a63d0a0fb1983e966dbb5083c747f",
+      "date": "Sun, 20 Dec 2026 08:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: TWPD Law Date Published: 2026-12-20 08:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-14 21:08:34.798707 Post URL: https://2027-dataleaks.at/leak/twpd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T08:00:00+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 24,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 18,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}

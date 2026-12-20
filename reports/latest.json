@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T05:22:43.499648+00:00",
+  "generated": "2026-12-20T12:41:23.571561+00:00",
   "hours": 24,
   "items": [
     {
@@ -25,6 +25,17 @@
       "published": "2026-12-19T15:17:34+00:00"
     },
     {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "feed_id": "https://www.securityweek.com/?p=51600",
+      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "detail": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-20T11:00:00+00:00"
+    },
+    {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "feed_id": "https://www.securityweek.com/?p=51598",
@@ -34,17 +45,6 @@
       "kind": "Research / advisory",
       "source": "SecurityWeek",
       "published": "2026-12-19T12:58:06+00:00"
-    },
-    {
-      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-      "feed_id": "https://www.securityweek.com/?p=51596",
-      "date": "Sat, 19 Dec 2026 12:24:27 +0000",
-      "detail": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-19T12:24:27+00:00"
     },
     {
       "title": "Brady By shiba",
@@ -102,59 +102,59 @@
       "published": "2026-12-20T00:11:26+00:00"
     },
     {
-      "title": "Grifols (Vortex)",
-      "url": "https://cti.fyi/groups/Vortex.html",
-      "feed_id": "a985e477794bb86efa8261e53d1d71c4",
-      "date": "Sun, 20 Dec 2026 02:00:06 +0000",
-      "detail": "Threat Syndicate: Vortex Claimed Victim: Grifols Date Published: 2026-12-20 02:00:06 Date Discovered: 2026-12-17 02:08:03.264644 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/62 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "AP Dermatology (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "879e606df5af17387c782bb9f5d0b71d",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: AP Dermatology Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/apdermatology Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-20T02:00:06+00:00"
+      "published": "2026-12-20T10:00:00+00:00"
     },
     {
-      "title": "Catalyst MedTech (Vortex)",
-      "url": "https://cti.fyi/groups/Vortex.html",
-      "feed_id": "49ab2f5551e6be6f4d0706a28ad644f8",
-      "date": "Sun, 20 Dec 2026 02:00:06 +0000",
-      "detail": "Threat Syndicate: Vortex Claimed Victim: Catalyst MedTech Date Published: 2026-12-20 02:00:06 Date Discovered: 2026-12-17 02:08:03.264644 Post URL: http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/61 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Florida Financial Advisors (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "8415e408e5b56663ecc9b85503046d8c",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Florida Financial Advisors Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/floridafa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-20T02:00:06+00:00"
+      "published": "2026-12-20T10:00:00+00:00"
     },
     {
-      "title": "Brady (Shiba)",
-      "url": "https://cti.fyi/groups/Shiba.html",
-      "feed_id": "74f36fac50cca2581cd4661d8fa1f1d6",
-      "date": "Sat, 19 Dec 2026 23:07:24 +0000",
-      "detail": "Threat Syndicate: Shiba Claimed Victim: Brady Date Discovered: 2026-12-19 23:07:24.991712 Post URL: http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/#brady Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "McCready Law (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "4c5d6db27cc0ed8dbcefe61670c8f3a0",
+      "date": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: McCready Law Date Published: 2026-12-20 10:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/mccready Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T23:07:24+00:00"
+      "published": "2026-12-20T10:00:00+00:00"
     },
     {
-      "title": "Kimai Valais (ven0m)",
-      "url": "https://cti.fyi/groups/ven0m.html",
-      "feed_id": "458184184062490cf0b80fdfb41bcbc1",
-      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
-      "detail": "Threat Syndicate: ven0m Claimed Victim: Kimai Valais Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#kimai-valais Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Hotel Central GmbH (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "b225a148b6a5ea40341552f0a729f904",
+      "date": "Sun, 20 Dec 2026 09:05:32 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: Hotel Central GmbH Date Discovered: 2026-12-20 09:05:32.918624 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#hotel-central-gmbh Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T21:09:30+00:00"
+      "published": "2026-12-20T09:05:32+00:00"
     },
     {
-      "title": "Valais State Employee Union (ven0m)",
-      "url": "https://cti.fyi/groups/ven0m.html",
-      "feed_id": "e5ca2e42a8e6cdaea3c1f373a09e5215",
-      "date": "Sat, 19 Dec 2026 21:09:30 +0000",
-      "detail": "Threat Syndicate: ven0m Claimed Victim: Valais State Employee Union Date Discovered: 2026-12-19 21:09:30.238318 Post URL: http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/#valais-state-employee-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "TWPD Law (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "792a63d0a0fb1983e966dbb5083c747f",
+      "date": "Sun, 20 Dec 2026 08:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: TWPD Law Date Published: 2026-12-20 08:00:00 Date Updated (Revisited): 2026-12-20 12:09:09 Date Discovered: 2026-12-14 21:08:34.798707 Post URL: https://2027-dataleaks.at/leak/twpd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-19T21:09:30+00:00"
+      "published": "2026-12-20T08:00:00+00:00"
     }
   ],
   "sources": [
@@ -245,7 +245,7 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 50,
+      "recent": 24,
       "shown": 5,
       "undated": 0
     },
