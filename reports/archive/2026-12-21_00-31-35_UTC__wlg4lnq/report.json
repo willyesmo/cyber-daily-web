@@ -1,0 +1,194 @@
+{
+  "generated": "2026-12-21T00:31:35.959478+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "date": "Sun, 20 Dec 2026 10:26:44 -0500",
+      "detail": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-20T15:26:44+00:00"
+    },
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "feed_id": "https://www.securityweek.com/?p=51600",
+      "date": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "detail": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-20T11:00:00+00:00"
+    },
+    {
+      "title": "Brady By shiba",
+      "url": "https://www.ransomlook.io//group/shiba",
+      "feed_id": "f269f1aae79ceb1f5983a5f25eb19d90ed53ab7573707adee30e1f0b0122a11b",
+      "date": "Sun, 20 Dec 2026 03:08:12 GMT",
+      "detail": "Manufacturing - United States of America Brady Corporation, founded in 1914 and headquartered in Milwaukee, manufactures and supplies identification solutions, specialty materials, and workplace safety products globally. The company operates through two main segments: Identification Solutions and Workplace Safety. The Identification Solutions segment provides safety signs, pipe markers, labeling systems, spill control products, lockout/tagout devices, printing systems for product identification, and hand-held printers for wire identification. Their product line includes name tags, badges, access control software, patient tracking wristbands, and custom wristbands for entertainment venues. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-20T03:08:12+00:00"
+    },
+    {
+      "title": "Somerset Academy of Las Vegas, Las Vegas, Nevada (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "8e5ac9f6b75d5500be928cd628597934",
+      "date": "Sun, 20 Dec 2026 22:03:22 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: Somerset Academy of Las Vegas, Las Vegas, Nevada Date Discovered: 2026-12-20 22:03:22.691088 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#somerset-academy-of-las-vegas-las-vegas-nevada Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T22:03:22+00:00"
+    },
+    {
+      "title": "QSR24h (Wallstreet)",
+      "url": "https://cti.fyi/groups/Wallstreet.html",
+      "feed_id": "40155fa27072c4d102a0a830e22b08ea",
+      "date": "Sun, 20 Dec 2026 19:06:22 +0000",
+      "detail": "Threat Syndicate: Wallstreet Claimed Victim: QSR24h Date Discovered: 2026-12-20 19:06:22.821345 Post URL: http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/#qsr24h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T19:06:22+00:00"
+    },
+    {
+      "title": "Nan Jen Natural Gas Co., Ltd (Wallstreet)",
+      "url": "https://cti.fyi/groups/Wallstreet.html",
+      "feed_id": "007846e64d7c114b0da7f2305c0a44a4",
+      "date": "Sun, 20 Dec 2026 19:06:22 +0000",
+      "detail": "Threat Syndicate: Wallstreet Claimed Victim: Nan Jen Natural Gas Co., Ltd Date Discovered: 2026-12-20 19:06:22.821345 Post URL: http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/#nan-jen-natural-gas-co---ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T19:06:22+00:00"
+    },
+    {
+      "title": "Neptune Marine (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "928cf90ade42002639ab3f037784893a",
+      "date": "Sun, 20 Dec 2026 14:05:05 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: Neptune Marine Date Discovered: 2026-12-20 14:05:05.911566 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#neptune-marine Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T14:05:05+00:00"
+    },
+    {
+      "title": "First Community Credit Union (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "cacbeb7d9040c8a9c548fe5e99f6f70a",
+      "date": "Sun, 20 Dec 2026 14:05:05 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: First Community Credit Union Date Discovered: 2026-12-20 14:05:05.911566 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#first-community-credit-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-20T14:05:05+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 17,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}

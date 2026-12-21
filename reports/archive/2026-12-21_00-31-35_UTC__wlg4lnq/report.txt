@@ -1,0 +1,68 @@
+CYBER DAILY — 2026-12-21 00:31 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+8 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Hacker sentenced for Russian-backed attacks on U.S. energy sector
+BleepingComputer | Research / advisory | 2026-12-20T15:26:44+00:00
+A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/
+
+Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm
+SecurityWeek | Research / advisory | 2026-12-20T11:00:00+00:00
+CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/
+
+Brady By shiba
+RansomLook | Ransomware claim / observation | 2026-12-20T03:08:12+00:00
+Manufacturing - United States of America Brady Corporation, founded in 1914 and headquartered in Milwaukee, manufactures and supplies identification solutions, specialty materials, and workplace safety products globally. The company operates through two main segments: Identification Solutions and Workplace Safety. The Identification Solutions segment provides safety signs, pipe markers, labeling systems, spill control products, lockout/tagout devices, printing systems for product identification, and hand-held printers for wire identification. Their product line includes name tags, badges, access control software, patient tracking wristbands, and custom wristbands for entertainment venues. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/shiba
+
+Somerset Academy of Las Vegas, Las Vegas, Nevada (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T22:03:22+00:00
+Threat Syndicate: rhysida Claimed Victim: Somerset Academy of Las Vegas, Las Vegas, Nevada Date Discovered: 2026-12-20 22:03:22.691088 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#somerset-academy-of-las-vegas-las-vegas-nevada Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/rhysida.html
+
+QSR24h (Wallstreet)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T19:06:22+00:00
+Threat Syndicate: Wallstreet Claimed Victim: QSR24h Date Discovered: 2026-12-20 19:06:22.821345 Post URL: http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/#qsr24h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Wallstreet.html
+
+Nan Jen Natural Gas Co., Ltd (Wallstreet)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T19:06:22+00:00
+Threat Syndicate: Wallstreet Claimed Victim: Nan Jen Natural Gas Co., Ltd Date Discovered: 2026-12-20 19:06:22.821345 Post URL: http://4dwiv37h7hhuhjpvtn72hme4ylcv3qoe65arfc6mbweal7als6ma7pyd.onion/#nan-jen-natural-gas-co---ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Wallstreet.html
+
+Neptune Marine (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T14:05:05+00:00
+Threat Syndicate: rhysida Claimed Victim: Neptune Marine Date Discovered: 2026-12-20 14:05:05.911566 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#neptune-marine Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/rhysida.html
+
+First Community Credit Union (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-20T14:05:05+00:00
+Threat Syndicate: rhysida Claimed Victim: First Community Credit Union Date Discovered: 2026-12-20 14:05:05.911566 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#first-community-credit-union Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/rhysida.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=1; shown=1; undated excluded=0
+SecurityWeek: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=1; shown=1; undated excluded=0
+CTI.fyi: OK; recent=17; shown=5; undated excluded=0
