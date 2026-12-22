@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-21T21:11:10.581003+00:00",
+  "generated": "2026-12-22T02:45:29.912525+00:00",
   "hours": 24,
   "items": [
+    {
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "feed_id": "https://isc.sans.edu/diary/rss/33646",
+      "date": "Tue, 22 Dec 2026 02:00:02 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-22T02:00:02+00:00"
+    },
     {
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
       "url": "https://isc.sans.edu/diary/rss/33644",
@@ -12,17 +23,6 @@
       "kind": "Research / advisory",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-21T12:07:47+00:00"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "feed_id": "https://isc.sans.edu/diary/rss/33642",
-      "date": "Mon, 21 Dec 2026 02:05:17 GMT",
-      "detail": "",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-21T02:05:17+00:00"
     },
     {
       "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
@@ -36,6 +36,17 @@
       "published": "2026-12-21T16:48:41+00:00"
     },
     {
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=192372",
+      "date": "Mon, 21 Dec 2026 22:15:05 +0000",
+      "detail": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-21T22:15:05+00:00"
+    },
+    {
       "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
       "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
       "feed_id": "https://kasperskycontenthub.com/securelist/?p=122372",
@@ -47,7 +58,18 @@
       "published": "2026-12-21T10:00:34+00:00"
     },
     {
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "date": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "detail": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T23:00:16+00:00"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "feed_id": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "date": "Mon, 21 Dec 2026 16:02:55 -0500",
@@ -89,17 +111,6 @@
       "kind": "Research / advisory",
       "source": "BleepingComputer",
       "published": "2026-12-21T15:26:55+00:00"
-    },
-    {
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "date": "Mon, 21 Dec 2026 10:01:11 -0500",
-      "detail": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-21T15:01:11+00:00"
     },
     {
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
@@ -157,59 +168,103 @@
       "published": "2026-12-21T11:17:50+00:00"
     },
     {
-      "title": "ClaimLion Law By rhysida",
-      "url": "https://www.ransomlook.io//group/rhysida",
-      "feed_id": "6e92f48badcbc303293416f6d2e0a12d615915ce5a83be125a7557f02c4def63",
-      "date": "Mon, 21 Dec 2026 20:19:02 GMT",
-      "detail": "ClaimLion Law 3,897,652 files 2.9 TB70,117 clients (name, address, date of birth, phone, e-mail, creditor, status).36,917 e-mail addresses, 117,218 phone numbers, 64,525 postal codes.1,206 national insurance numbers and 885 annual salaries.Scans of passports, driving licences and proof-of-address documents (POI packs).Bank statements covering 6-12 years (2,319 files, 81.4 GB).129,227 bank responses with amounts; 44,579 'full and final settlement' letters.369.6 GB of employee mail, including the owner's personal mailbox (17.9 GB).Internal correspondence: 136,388 e-mails, 153 addresses, 63 of them have a signature with a job title (CEO, Head of Litigation, Legal Director, Head of Issuance).The owner's personal documents: photos, medical papers, fines, family. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Seneca Insurance By inc ransom",
+      "url": "https://www.ransomlook.io//group/inc%20ransom",
+      "feed_id": "8d9714ea24cca9d5fbd14932d677f889c6411ce714889caa7180a807288a2dcf",
+      "date": "Tue, 22 Dec 2026 02:19:34 GMT",
+      "detail": "Seneca Insurance Company, Inc. (\u0441\u0430\u0439\u0442 senecainsurance.com) - this is an American insurance company that specializes in commercial property and liability insurance for complex and non-standard business risks. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-21T20:19:02+00:00"
+      "published": "2026-12-22T02:19:34+00:00"
     },
     {
-      "title": "Huber-Recht By space bears",
+      "title": "ITS InfoCom By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "3732dd900fd1b0552e72dbe01a70e7a1ed2bd170f6b4d19e823392fbc262775b",
+      "date": "Tue, 22 Dec 2026 00:20:35 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-22T00:20:35+00:00"
+    },
+    {
+      "title": "Ravi Autos Sundar (Pvt) Ltd By space bears",
       "url": "https://www.ransomlook.io//group/space%20bears",
-      "feed_id": "68504c6937218900ed16abfd40eaca45db5b698577f41f98468e2671e29cd13d",
-      "date": "Mon, 21 Dec 2026 19:18:54 GMT",
-      "detail": "Huber & Collegen is a law firm located in Dinkelsb\u00fchl (Germany), on the border between Bavaria and Baden-W\u00fcrttemberg, founded in 1996. The firm specializes in providing comprehensive legal services, particularly in the areas of commercial and corporate law, construction and architectural law, as well as equine law.- Client personal information- Client matters- Financial documents https://www.huber-recht.com/ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "1f3a33c2b551cd461f5e4e99992d007ca6ce6afe311d74a04e9f4946cb25efa3",
+      "date": "Mon, 21 Dec 2026 23:19:08 GMT",
+      "detail": "Lahore-based automotive components manufacturer \u2014 high-pressure aluminium die casting, plastic injection moulding, machining and metalizing. Tier 1 supplier to Indus Motor Company and Yamaha Motor Pakistan; same entity runs the OKLA electric scooter brand.~500 GB from the company's file server. Finance, costing, tax and audit files; board and strategy material; HR records and employee photos; import/export paperwork; die casting drawings and QC data; IT and sales data. Split by division (2W two-wheelers, 4W four-wheelers) plus a folder for AYMETALS. https://ravisundar.com/ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-21T19:18:54+00:00"
+      "published": "2026-12-21T23:19:08+00:00"
     },
     {
-      "title": "opisresearch.com By 2027 dataleaks",
-      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
-      "feed_id": "1f13b3438be0d2f72f2b8d2e8b002402d142e2714a9f1e48d0cfa06c22f42234",
-      "date": "Mon, 21 Dec 2026 19:18:24 GMT",
-      "detail": "15,619 files expose the administration behind OPIS clinical trials. Study-access records identify investigators and staff, their contact details and their rights to activate accounts, manage data and sign eCRF or eSAE records. Protocol approvals, training sign-offs and tailored confidentiality agreements carry named signers and audit trails. Study dashboards and management discussions add workload, coding, invoicing and milestone concerns. This is the machinery around the trials: who holds study roles, who approves their work and where operational problems sit. Sponsors and sites now have internal responsibilities, access assignments and study-management issues exposed outside the environment built to control them. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Pioneer Drive Baptist Church By dark project",
+      "url": "https://www.ransomlook.io//group/dark%20project",
+      "feed_id": "cd4092855171ced11699cb203fee5c3165aa9f4224f731a7f5c66e441d827cd3",
+      "date": "Mon, 21 Dec 2026 23:18:43 GMT",
+      "detail": "The Pioneer Drive Baptist Church fell victim to a cyberattack, resulting in the theft of more than 65 GB of data and over 35,000 files containing confidential information, personal documents, and internal information Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-21T19:18:24+00:00"
+      "published": "2026-12-21T23:18:43+00:00"
     },
     {
-      "title": "pacificradiology.com By 2027 dataleaks",
-      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
-      "feed_id": "5f537d0b5ed3020674c133303d83d4958fc3853de480a5fbda4e93455cef90cf",
-      "date": "Mon, 21 Dec 2026 19:18:23 GMT",
-      "detail": "9,741 files expose patients\u2019 identities and imaging pathways. Appointment and cancellation records contain names, birth dates, NHI identifiers, phone numbers, examination requirements and scheduling requests, including breast-imaging and injection procedures. A Healthlink workflow guide carries a shared-service login for patient identity lookup. Payroll amendments, corporate card material, supplier contracts and staff contact records add operational exposure around those patients. This is not a procedures-count story. Individual patients\u2019 health identifiers, contact details and imaging needs are visible outside the radiology group, alongside the credentials and administrative records used to manage their care. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Premier Care Dental Management & Dental 365 By dark project",
+      "url": "https://www.ransomlook.io//group/dark%20project",
+      "feed_id": "98ea887ec2a66582aae522a871ac41590a8c5f2cc0bbdbf1e71b234fac9a43b5",
+      "date": "Mon, 21 Dec 2026 23:18:42 GMT",
+      "detail": "As a result of the attack on Premier Care Dental Management and Dental 365, more than 348 GB of confidential data was stolen. This data includes more than 600,000 files containing medical records and doctors\u2019 reports, personal information about the organization\u2019s clients and employees, and banking and other financial data. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-21T19:18:23+00:00"
+      "published": "2026-12-21T23:18:42+00:00"
     },
     {
-      "title": "polo.works By 2027 dataleaks",
-      "url": "https://www.ransomlook.io//group/2027%20dataleaks",
-      "feed_id": "40c5d5cda6205fc25d7c1f62eb90fdc0f409a9ab203cf7f4c653b438d405a948",
-      "date": "Mon, 21 Dec 2026 19:18:22 GMT",
-      "detail": "3,932 files expose the financial machinery behind PoloWorks and its clients. Payment logs link insurers, suppliers, invoices, policy references, values, approvers and clearing records. Bank signatories and account instructions identify who could direct money and where it should go. Insurance-syndicate tax statements and actuarial opinions add reserves, premiums, claims and adjustment analysis. Committee papers and governance planning reveal who oversees those operations. Clients\u2019 treasury activity, tax positions and banking relationships are exposed together. For an insurance and investment group, that puts payment integrity, confidential advice and the judgment of senior decision-makers into public view. Countdown: 238h left Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "Tennsco LLC (Global Secret Group)",
+      "url": "https://cti.fyi/groups/Global Secret Group.html",
+      "feed_id": "7170dddd46d3370293a645c06dfdc017",
+      "date": "Mon, 21 Dec 2026 22:06:17 +0000",
+      "detail": "Threat Syndicate: Global Secret Group Claimed Victim: Tennsco LLC Date Discovered: 2026-12-21 22:06:17.297700 Post URL: http://o5lsqyar7ox25z734k6zaxt2vf7bsyi4q5rturi5iyxzqo3ica7bjsad.onion/project/53sZezj8fDfuzfwr Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-21T19:18:22+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-12-21T22:06:17+00:00"
+    },
+    {
+      "title": "Ravi Autos Sundar (Pvt) Ltd (spacebears)",
+      "url": "https://cti.fyi/groups/spacebears.html",
+      "feed_id": "c1742873b56e67d04c047fc78b507822",
+      "date": "Mon, 21 Dec 2026 22:04:22 +0000",
+      "detail": "Threat Syndicate: spacebears Claimed Victim: Ravi Autos Sundar (Pvt) Ltd Date Discovered: 2026-12-21 22:04:22.567900 Post URL: http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/100/ravi-autos-sundar-pvt-ltd Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-21T22:04:22+00:00"
+    },
+    {
+      "title": "Pioneer Drive Baptist Church (Dark Project)",
+      "url": "https://cti.fyi/groups/Dark Project.html",
+      "feed_id": "54fd41ae561d33d4773650cef31ada94",
+      "date": "Mon, 21 Dec 2026 21:42:06 +0000",
+      "detail": "Threat Syndicate: Dark Project Claimed Victim: Pioneer Drive Baptist Church Date Published: 2026-12-21 21:42:06 Date Discovered: 2026-12-21 22:06:41.755233 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=pioneer-drive-baptist-church Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-21T21:42:06+00:00"
+    },
+    {
+      "title": "Premier Care Dental Management & Dental 365 (Dark Project)",
+      "url": "https://cti.fyi/groups/Dark Project.html",
+      "feed_id": "a44a214f35b98b5ca64c599eb0159653",
+      "date": "Mon, 21 Dec 2026 21:19:57 +0000",
+      "detail": "Threat Syndicate: Dark Project Claimed Victim: Premier Care Dental Management & Dental 365 Date Published: 2026-12-21 21:19:57 Date Discovered: 2026-12-21 22:06:41.755233 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=premier-care-dental-management-dental-365 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-21T21:19:57+00:00"
     },
     {
       "title": "PEACE, Inc. (Global Secret Group)",
@@ -221,50 +276,6 @@
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
       "published": "2026-12-21T21:04:28+00:00"
-    },
-    {
-      "title": "Totowa Public Schools (Dark Project)",
-      "url": "https://cti.fyi/groups/Dark Project.html",
-      "feed_id": "bf8851c3db78549f2fe2fa0e6ca69e6a",
-      "date": "Mon, 21 Dec 2026 20:46:11 +0000",
-      "detail": "Threat Syndicate: Dark Project Claimed Victim: Totowa Public Schools Date Published: 2026-12-21 20:46:11 Date Discovered: 2026-12-21 21:04:55.568655 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=totowa-public-schools Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-21T20:46:11+00:00"
-    },
-    {
-      "title": "Casa Pacifica (Dark Project)",
-      "url": "https://cti.fyi/groups/Dark Project.html",
-      "feed_id": "4264800150059cddcea19379a6c15b72",
-      "date": "Mon, 21 Dec 2026 20:36:03 +0000",
-      "detail": "Threat Syndicate: Dark Project Claimed Victim: Casa Pacifica Date Published: 2026-12-21 20:36:03 Date Discovered: 2026-12-21 21:04:55.568655 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=casa-pacifica Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-21T20:36:03+00:00"
-    },
-    {
-      "title": "AHCC (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "2301d3a4cdcf80acc68534087140f2da",
-      "date": "Mon, 21 Dec 2026 20:07:17 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: AHCC Date Discovered: 2026-12-21 20:07:17.549375 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af1c91ef5049d2bf0c2ff0d Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-21T20:07:17+00:00"
-    },
-    {
-      "title": "Spring Run Golf Club (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "f55f029860a82a7771a26cccaa5baff3",
-      "date": "Mon, 21 Dec 2026 20:07:17 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: Spring Run Golf Club Date Discovered: 2026-12-21 20:07:17.549375 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af33674f5049d2bf0de1f13 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-21T20:07:17+00:00"
     }
   ],
   "sources": [
@@ -313,8 +324,8 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
@@ -341,7 +352,7 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 8,
+      "recent": 9,
       "shown": 5,
       "undated": 0
     },
@@ -355,14 +366,14 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 46,
+      "recent": 48,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 37,
+      "recent": 34,
       "shown": 5,
       "undated": 0
     }
