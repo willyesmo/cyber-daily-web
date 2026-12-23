@@ -1,7 +1,55 @@
-CYBER DAILY — 2026-12-23 10:31 UTC
+CYBER DAILY — 2026-12-23 19:10 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-28 entries selected. Feed excerpts, not full-article or AI analysis.
+31 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-23T00:00:00+00:00
+Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-156442
+Fabricante: Quantum
+Producto: CatDV
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-26
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156442
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442
+
+CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-23T00:00:00+00:00
+Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-156441
+Fabricante: Quantum
+Producto: CatDV
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-26
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156441
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441
+
+CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-23T00:00:00+00:00
+Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-125615
+Fabricante: Six Apart
+Producto: Movable Type
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-26
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615
+
+CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-23T00:00:00+00:00
+Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-144980
+Fabricante: Six Apart
+Producto: Movable Type
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-26
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980
 
 CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability
 CISA KEV | Known exploitation / catalog addition | 2026-12-22T00:00:00+00:00
@@ -14,18 +62,6 @@ Fecha límite indicada por CISA: 2026-12-25
 Uso conocido en ransomware: Unknown
 Notas de CISA: https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442
-
-CVE-2026-145459: Apple iOS and iPadOS SQL Injection Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-22T00:00:00+00:00
-Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2026-145459
-Fabricante: Apple
-Producto: iOS and iPadOS
-Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-25
-Uso conocido en ransomware: Unknown
-Notas de CISA: https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459
 
 Wireshark's Process Metadata Capture, (Wed, Dec 23rd)
 SANS Internet Storm Center | Research / advisory | 2026-12-23T08:24:03+00:00
@@ -63,35 +99,47 @@ Introduction On 23 July 2026, the Verus-Ethereum bridge lost millions of dollars
 CVEs: Not stated in feed
 https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/
 
-Man pleads guilty to laundering crypto stolen in $190 million heist
-BleepingComputer | Research / advisory | 2026-12-23T08:30:49+00:00
-A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]
+W3C resets all account passwords after hackers breach its systems
+BleepingComputer | Research / advisory | 2026-12-23T18:33:14+00:00
+The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/
+https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
 
-Insurance giant Sompo warns of breach exposing 27.6 million records
-BleepingComputer | Research / advisory | 2026-12-22T22:32:06+00:00
-Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]
+DigiCert, Barnes & Noble sites compromised to steal credit cards
+BleepingComputer | Research / advisory | 2026-12-23T17:40:49+00:00
+Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
+https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
 
-Hackers breach Microsoft Cloud Partner environments at Dicker Data
-BleepingComputer | Research / advisory | 2026-12-22T21:25:12+00:00
-Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]
+InfraTrust warns of exploited network device flaws, AI-powered attacks
+BleepingComputer | Research / advisory | 2026-12-23T15:00:10+00:00
+Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
 
-German police investigate teen behind AI-built Prime Market drug platform
-BleepingComputer | Research / advisory | 2026-12-22T18:50:58+00:00
-German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]
+Game marketplace itch.io discloses data breach affecting early users
+BleepingComputer | Research / advisory | 2026-12-23T13:54:39+00:00
+Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/
+https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/
 
-Vercel removes 9,100 malicious AI skills stealing Windows credentials
-BleepingComputer | Research / advisory | 2026-12-22T16:32:08+00:00
-Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
+Financial services giant Voya discloses data breach affecting advisors
+BleepingComputer | Research / advisory | 2026-12-23T10:40:05+00:00
+American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/
+
+AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe
+SecurityWeek | Research / advisory | 2026-12-23T13:49:52+00:00
+The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/
+
+Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk
+SecurityWeek | Research / advisory | 2026-12-23T11:49:58+00:00
+Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/
 
 CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day
 SecurityWeek | Research / advisory | 2026-12-23T09:22:29+00:00
@@ -111,80 +159,68 @@ The cybersecurity firm has patched three HX appliance flaws, but it’s unclear 
 CVEs: Not stated in feed
 https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
 
-Hackers Accessed Data of 26.5 Million Yazio Users
-SecurityWeek | Research / advisory | 2026-12-22T16:33:51+00:00
-Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .
+Guangdong Nanfeng Group By vexy
+RansomLook | Ransomware claim / observation | 2026-12-23T18:19:51+00:00
+Nanfeng Group is a privately owned diversified conglomerate based in Dongguan, China, founded in 1995. The company primarily focuses on real estate development, construction, and property management, with additional business activities in environmental protection, passenger transportation, shipping, and building materials. The group operates through more than 20 subsidiaries across various industries. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/
+https://www.ransomlook.io//group/vexy
 
-Game Over: Continue?
-SecurityWeek | Research / advisory | 2026-12-22T14:30:00+00:00
-Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .
+Sunset Ripples Wedding By vexy
+RansomLook | Ransomware claim / observation | 2026-12-23T18:19:50+00:00
+A small, privately operated photography business based in Yeongdeungpo-gu, Seoul, South Korea, specializing in wedding photography, wedding snap photography, and portrait studio services. The company operates two photography brands from the same location, offering professional photo shoots, studio portraits, and wedding album production. Its services are presented through its website, sunset-ripples-wedding.com. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/game-over-continue/
+https://www.ransomlook.io//group/vexy
 
-Collins Law By qilin
-RansomLook | Ransomware claim / observation | 2026-12-23T09:19:52+00:00
-Law Firms & Legal Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Unknown - France By vexy
+RansomLook | Ransomware claim / observation | 2026-12-23T18:19:48+00:00
+Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/qilin
+https://www.ransomlook.io//group/vexy
 
-Bridgeway, Inc. Data Breach By hyflock
-RansomLook | Ransomware claim / observation | 2026-12-23T06:19:53+00:00
-Bridgeway, Inc. (Galesburg, IL) is a behavioral health, medical, and social services provider offering mental health, behavioral health, housing (FHA), and residential services in Illinois. Over 500 GB of data was obtained; below are the high-value files (Medical PHI + Core Financial Data) 1. **gbfs-behavioralhealth.zip 868MB** — — Behavioral health department data, including patient PHI, treatment records, and diagnoses. Medical data; highest sensitivity level. 2. **gbfs-humanresources.zip 14.38 GB** —— Latest (12-18) HR data, including employee PII (SSN, payroll, FMLA medical leave, performance reviews). Extremely high value. 3. **backup-sql.zip 13.71GB** —— SQL database backup; core business databases (may include underlying databases for HRMS, finance, and medical records). 4. **gbfs-financials.zip 412MB** —— Finance department data, including financial statements, payroll, and budgets. 5. **cerner-reports.zip 730MB** — Cerner EHR medical reports, containing PHI. 6. **quicken-old-backup.zip 37.06GB** — Quicken financial data (2021), containing company bank accounts and transaction records. 7. **lorim-pst.zip 5.22GB** —— Lori M’s Outlook email archive, containing emails, contacts, and potentially sensitive communications and attachments. 8. **fha-backup.zip 2.47GB** —— FHA housing program backup, containing client/resident PII and housing subsidy records. 9. **hrms-data.zip 117MB** —— Sage HRMS data, including employee records. 10. **backup-fas.zip 111MB** —— FAS (Fixed Assets/Finance) data. 11. **backup-mip.zip 105MB** —— MIP data. 12. **vcenter-2025-03-24.zip 2.41GB** —— vCenter backup, including virtualization environment configuration and virtual machine inventory. 13. **gbfs-records.zip 28MB** —— Records Department. 14. **ts2-reports.zip 730MB** —— Reports. 15. **hrms-knowledgesync.zip 13MB** —— HRMS knowledge synchronization. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Unknown - Netherlands By vexy
+RansomLook | Ransomware claim / observation | 2026-12-23T18:19:47+00:00
+Data that is not linked or affiliated with any company, organization, or entity. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/hyflock
+https://www.ransomlook.io//group/vexy
 
-MDFlow Systems By spirals
-RansomLook | Ransomware claim / observation | 2026-12-23T05:19:10+00:00
-MDFlow systems empower healthcare providers, payers and care partners to work and communicate more efficiently and collaboratively. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Allied Moulded Products By global secret group
+RansomLook | Ransomware claim / observation | 2026-12-23T18:19:23+00:00
+Country: Bryan, Ohio, 43506, US | Website: www.alliedmoulded.com | Revenue: $66 Million | Industry: Manufacturing, Building Materials, Plastic & Packing, Conteyners | Employees: 201-500 | Properties: 546 GB (1,326,175 Files, 625,502 Folders) Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/spirals
+https://www.ransomlook.io//group/global%20secret%20group
 
-Miriam Minas Mercedes Benz By the gentlemen
-RansomLook | Ransomware claim / observation | 2026-12-23T00:48:32+00:00
-miriam.com.br Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando Roberto dos Reis Lavouras has been president since 1996, alongside directors Claudio and Sergio Lavouras, Valmir Fernandes do Amaral and João Roberto de Vasconcellos. Net revenue reached R$283.2m in 2025, down from R$336.6m in 2024, with net profit of R$6.5m, equity of R$105.2m and total assets of R$142.9m. About 69 people work there, and the branch network includes a unit in Duque de Caxias. The dealer holds ISO 9001 certification, Mercedes-Benz StarClass recognition and runs the Academy Mercedes-Benz training platform, while also selling parts, tires, maintenance plans and consortium quotas. Mobi-Rio bought bus components from it in September 2026. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/the%20gentlemen
-
-IML Group By the gentlemen
-RansomLook | Ransomware claim / observation | 2026-12-23T00:48:31+00:00
-imlgroup.co.uk 250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75–100% of the holding company I M L Group Ltd, registered in 1989 and renamed from I M L Group plc in 2016; Susan Jago sits on the board, Dan Jago runs Inavate and Bryan Jago leads business development. The portfolio spans ten titles in four sectors: Inavate, HiddenWires, Premises & Facilities Management, Hazardex, Electronic Product Design & Test, Control Engineering Europe, Food Processing and DPA. Events include the Inavation Awards, the PFM Awards and Hazardex Live, alongside webinars and digital advertising. Industrial Media Ltd reported net assets of £1.4m, cash of £158k and 35 employees for the year to March 2025, and IML Group Asia operates from Singapore. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/the%20gentlemen
-
-DVA International GmbH (aurora)
-CTI.fyi | Ransomware claim / observation | 2026-12-23T10:05:34+00:00
-Threat Syndicate: aurora Claimed Victim: DVA International GmbH Date Discovered: 2026-12-23 10:05:34.523211 Post URL: http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/dva-international-gmbh-a00ce202 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/aurora.html
-
-BI Management GmbH (aurora)
-CTI.fyi | Ransomware claim / observation | 2026-12-23T10:05:34+00:00
-Threat Syndicate: aurora Claimed Victim: BI Management GmbH Date Discovered: 2026-12-23 10:05:34.523211 Post URL: http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/bi-management-gmbh-fe66d7d7 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/aurora.html
-
-Chesterfield Township Police Department (rhysida)
-CTI.fyi | Ransomware claim / observation | 2026-12-23T10:04:22+00:00
-Threat Syndicate: rhysida Claimed Victim: Chesterfield Township Police Department Date Discovered: 2026-12-23 10:04:22.344743 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#chesterfield-township-police-department Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/rhysida.html
-
-Stillman Law Office (interlock)
-CTI.fyi | Ransomware claim / observation | 2026-12-23T10:02:52+00:00
-Threat Syndicate: interlock Claimed Victim: Stillman Law Office Date Discovered: 2026-12-23 10:02:52.871333 Post URL: http://ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/leaks.php#stillman-law-office Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+ATICO-Fakhreldin Group (interlock)
+CTI.fyi | Ransomware claim / observation | 2026-12-23T19:03:34+00:00
+Threat Syndicate: interlock Claimed Victim: ATICO-Fakhreldin Group Date Discovered: 2026-12-23 19:03:34.489798 Post URL: http://ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/leaks.php#atico-fakhreldin-group Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
 https://cti.fyi/groups/interlock.html
 
-Wolfsdorf Rosenthal (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-23T07:00:00+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: Wolfsdorf Rosenthal Date Published: 2026-12-23 07:00:00 Date Updated (Revisited): 2026-12-23 10:09:57 Date Discovered: 2026-12-11 00:09:23.723249 Post URL: https://2027-dataleaks.at/leak/wolfsdorf Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Intersnack Group (Ivy Glimmer)
+CTI.fyi | Ransomware claim / observation | 2026-12-23T18:09:49+00:00
+Threat Syndicate: Ivy Glimmer Claimed Victim: Intersnack Group Date Discovered: 2026-12-23 18:09:49.954756 Post URL: http://pondkdvgg3hphaoebns45c3w3rwwet3we2efetn3sijeshuvnr3rkrqd.onion/#intersnack-group Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/Ivy Glimmer.html
+
+Affinitiv (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-23T17:08:08+00:00
+Threat Syndicate: N0n Claimed Victim: Affinitiv Date Discovered: 2026-12-23 17:08:08.524390 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#affinitiv Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+Babyshop (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-23T17:08:08+00:00
+Threat Syndicate: N0n Claimed Victim: Babyshop Date Discovered: 2026-12-23 17:08:08.524390 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#babyshop Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
+
+Scienture Holdings, Inc. (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-23T17:08:08+00:00
+Threat Syndicate: N0n Claimed Victim: Scienture Holdings, Inc. Date Discovered: 2026-12-23 17:08:08.524390 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#scienture-holdings-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/N0n.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=2; shown=2; undated excluded=0
+CISA KEV: OK; recent=6; shown=5; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
 SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
@@ -194,7 +230,7 @@ Unit 42: OK; recent=1; shown=1; undated excluded=0
 Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=8; shown=5; undated excluded=0
-SecurityWeek: OK; recent=10; shown=5; undated excluded=0
-RansomLook: OK; recent=47; shown=5; undated excluded=0
-CTI.fyi: OK; recent=33; shown=5; undated excluded=0
+BleepingComputer: OK; recent=9; shown=5; undated excluded=0
+SecurityWeek: OK; recent=5; shown=5; undated excluded=0
+RansomLook: OK; recent=28; shown=5; undated excluded=0
+CTI.fyi: OK; recent=38; shown=5; undated excluded=0
