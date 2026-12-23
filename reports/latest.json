@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T19:29:05.464669+00:00",
+  "generated": "2026-12-23T01:29:49.293562+00:00",
   "hours": 24,
   "items": [
     {
@@ -72,15 +72,15 @@
       "published": "2026-12-22T02:00:00+00:00"
     },
     {
-      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
-      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-      "feed_id": "https://unit42.paloaltonetworks.com/?p=192372",
-      "date": "Mon, 21 Dec 2026 22:15:05 +0000",
-      "detail": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=192474",
+      "date": "Tue, 22 Dec 2026 23:00:48 +0000",
+      "detail": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "Unit 42",
-      "published": "2026-12-21T22:15:05+00:00"
+      "published": "2026-12-22T23:00:48+00:00"
     },
     {
       "title": "How I taught a fly to detect vishing emails",
@@ -92,6 +92,28 @@
       "kind": "Research / advisory",
       "source": "Securelist",
       "published": "2026-12-22T08:00:17+00:00"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "date": "Tue, 22 Dec 2026 17:32:06 -0500",
+      "detail": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T22:32:06+00:00"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "date": "Tue, 22 Dec 2026 16:25:12 -0500",
+      "detail": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T21:25:12+00:00"
     },
     {
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -125,28 +147,6 @@
       "kind": "Research / advisory",
       "source": "BleepingComputer",
       "published": "2026-12-22T15:36:47+00:00"
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "date": "Tue, 22 Dec 2026 07:17:34 -0500",
-      "detail": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-22T12:17:34+00:00"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "date": "Tue, 22 Dec 2026 06:11:31 -0500",
-      "detail": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-22T11:11:31+00:00"
     },
     {
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
@@ -204,114 +204,114 @@
       "published": "2026-12-22T12:26:58+00:00"
     },
     {
-      "title": "Reinova S.p.A. By climax",
-      "url": "https://www.ransomlook.io//group/climax",
-      "feed_id": "ed460fd3123cc471d50616a31d975d999c16a1fbc14519caa0654d32a937f5a7",
-      "date": "Tue, 22 Dec 2026 19:18:46 GMT",
-      "detail": "Sector: Manufacturing | Website: https://www.reinova.tech/ | 537,778 files \u00b7 564 GB | Status: Paused Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Miriam Minas Mercedes Benz By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "e2483e04ce583e6aaa1e5ed0a9e9ae9509c909107f9a77b00d78ddc14eb37dcc",
+      "date": "Wed, 23 Dec 2026 00:48:32 GMT",
+      "detail": "miriam.com.br Miriam Minas Rio Autom\u00f3veis e M\u00e1quinas S/A, an acronym for Minas Rio Autom\u00f3veis e M\u00e1quinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando Roberto dos Reis Lavouras has been president since 1996, alongside directors Claudio and Sergio Lavouras, Valmir Fernandes do Amaral and Jo\u00e3o Roberto de Vasconcellos. Net revenue reached R$283.2m in 2025, down from R$336.6m in 2024, with net profit of R$6.5m, equity of R$105.2m and total assets of R$142.9m. About 69 people work there, and the branch network includes a unit in Duque de Caxias. The dealer holds ISO 9001 certification, Mercedes-Benz StarClass recognition and runs the Academy Mercedes-Benz training platform, while also selling parts, tires, maintenance plans and consortium quotas. Mobi-Rio bought bus components from it in September 2026. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-22T19:18:46+00:00"
+      "published": "2026-12-23T00:48:32+00:00"
     },
     {
-      "title": "RCO Services By play",
-      "url": "https://www.ransomlook.io//group/play",
-      "feed_id": "b0b9cc4304b3714c93e5caa5d49ed4aa2a12c9f1d720e183d0df72d9e5722d6a",
-      "date": "Tue, 22 Dec 2026 18:18:55 GMT",
-      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "IML Group By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "30fd7116414c6eb1061adca6f0673c02c10ce908e8ae9fd9846b538129c75403",
+      "date": "Wed, 23 Dec 2026 00:48:31 GMT",
+      "detail": "imlgroup.co.uk 250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75\u2013100% of the holding company I M L Group Ltd, registered in 1989 and renamed from I M L Group plc in 2016; Susan Jago sits on the board, Dan Jago runs Inavate and Bryan Jago leads business development. The portfolio spans ten titles in four sectors: Inavate, HiddenWires, Premises & Facilities Management, Hazardex, Electronic Product Design & Test, Control Engineering Europe, Food Processing and DPA. Events include the Inavation Awards, the PFM Awards and Hazardex Live, alongside webinars and digital advertising. Industrial Media Ltd reported net assets of \u00a31.4m, cash of \u00a3158k and 35 employees for the year to March 2025, and IML Group Asia operates from Singapore. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-22T18:18:55+00:00"
+      "published": "2026-12-23T00:48:31+00:00"
     },
     {
-      "title": "HE Profilcenter By play",
-      "url": "https://www.ransomlook.io//group/play",
-      "feed_id": "d894bccd60a01f4f8c6bc115a085d56e487f96b16bc979ebf3518f022290b073",
-      "date": "Tue, 22 Dec 2026 18:18:54 GMT",
-      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "New Tech Global By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "b46317e0da9d7bd2b7262a1c7af3cef4d7ef4f045502bf16214cd976da63ca1d",
+      "date": "Wed, 23 Dec 2026 00:48:30 GMT",
+      "detail": "airswift.com ntglobal.com New Tech Global, founded in Houston by Larry Cress in 1998, grew from New Tech Engineering into a five-unit energy services group: Ventures, Rig Personnel, Auburn Energy Management, Environmental and Staffing. In September 2026 Airswift, backed by Gemspring Capital, bought the Ventures, Rig Personnel and Auburn units for an undisclosed sum, lifting its US contractor base by about 30%. Auburn now trades as Auburn Energy Management, an Airswift company, and NTG CFO Roger Koeppe, sales VP David Rodriguez, operations VP Nick Andrews and Mark Malone moved over. Keith Grimes, CEO since 2022, stays with the remaining Staffing and Environmental units, with US offices in Houston, Fort Worth, Midland, Denver, Canonsburg and Oklahoma City. Earlier deals included the Sierra Hamilton merger in 2020 and Crescent Consulting in 2024. The contractor network exceeds 44,000 people under more than 350 master service agreements. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-22T18:18:54+00:00"
+      "published": "2026-12-23T00:48:30+00:00"
     },
     {
-      "title": "Oralhome By play",
-      "url": "https://www.ransomlook.io//group/play",
-      "feed_id": "8ffe1d5dded467e520a8a3e946ed1e756867113ec25ddf23ce2631bc36d3c9c6",
-      "date": "Tue, 22 Dec 2026 18:18:53 GMT",
-      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "BInfinite By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "7cdf89955d35b4573534abb66d00c11e42c3edb709d73332d87063df3be98c35",
+      "date": "Wed, 23 Dec 2026 00:48:28 GMT",
+      "detail": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A consortium led by 7-Eleven Malaysia bought 85% in May 2025 for RM2.55m: 7-Eleven 30%, ASX-listed Xamble Group 19%, Commerce.Asia 16%, with Sorb Ventures and Swee Ing holding 15% and 5%. Kevin Wong, CEO since November 2024, relaunched the platform in February 2026 as a data-led loyalty ecosystem with about 4.5 million members and more than 1,200 merchant outlets, including Caltex, Starbucks, Krispy Kreme and Kenny Rogers Roasters. BInfinite Biz, a self-service loyalty tool for SMEs, starts at RM350 a month per outlet. Xamble's 2025 accounts put BLoyalty revenue near A$1.6m with net liabilities of A$1.6m. The team counts roughly 26 people, and BPoints earned at RM1 per point expire after 36 months. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-22T18:18:53+00:00"
+      "published": "2026-12-23T00:48:28+00:00"
     },
     {
-      "title": "Kangra Coal By eclipse",
-      "url": "https://www.ransomlook.io//group/eclipse",
-      "feed_id": "35b942f63c32a7e084857a5d7bc5441a68bcd163760ab25b251031b75df593de",
-      "date": "Tue, 22 Dec 2026 18:18:31 GMT",
-      "detail": "Kangra's washabilities allows it to produce, a range of thermal coal products for both international and domestic customers. The majority of Kangra's coal is exported through Richards Bay Coal Terminal for power producers. Kangra's consistent quality and secure production have made it a highly sought-after supplier to key international markets. Kangra's location, being close to Richards Bay, positions it well for both exports and to service the local South African markets. Kangra holds a 1.94% interest in Richards Bay Coal Terminal -the world's second-largest coal export terminal -which allows it to export over 1.6 million tons of coal per annum. At its peak, Kangra, which was acquired from Madrid-listed energy company Naturgy in 2018, produced over 2 million tonnes per annum. The remaining life of the current mine inclusive of the new developments is over 20 years. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Neurologie Psychiatrie By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "588c37cb6907c3b3247da22ca52689d3f6508951f65041f424e56cb98f0dcb94",
+      "date": "Wed, 23 Dec 2026 00:48:27 GMT",
+      "detail": "neurologie-psychiatrie-velbert.de Neurologie & Psychiatrie Gemeinschaftspraxis, the Velbert Berufsaus\u00fcbungsgemeinschaft of Siquet, Vocke and Huhn-Doll at Blumenstra\u00dfe 3, treats neurological and psychiatric patients under KV Nordrhein. The team comprises Dominik Siquet, who holds the traffic-medicine qualification, Dr. Jana-Isabel Huhn-Doll, a migraine researcher trained at Essen, Dr. Sebastian Vocke, who adds psychiatry, psychotherapy and pain therapy, and employed neurologist Anneli Jehkul. Diagnostics cover EEG, EMG, nerve conduction, VEP, SSEP, AEP, ultrasound and memory testing, with MRI handled through radiology partners. Neurology lists migraine, MS, Parkinson's, epilepsy, stroke and polyneuropathy; psychiatry covers twenty disorders from depression and psychosis to ADHD and addiction. Opening hours run Monday to Thursday 8\u201313 and 14\u201318, Friday 8\u201313, with an emergency slot for existing patients at 9\u201310. A 321 MED phone assistant. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-22T18:18:31+00:00"
+      "published": "2026-12-23T00:48:27+00:00"
     },
     {
-      "title": "The Northwest Group, LLC (Global Secret Group)",
-      "url": "https://cti.fyi/groups/Global Secret Group.html",
-      "feed_id": "c5191aab4d4e0eb7a54386f7a257818a",
-      "date": "Tue, 22 Dec 2026 19:05:05 +0000",
-      "detail": "Threat Syndicate: Global Secret Group Claimed Victim: The Northwest Group, LLC Date Discovered: 2026-12-22 19:05:05.585713 Post URL: http://o5lsqyar7ox25z734k6zaxt2vf7bsyi4q5rturi5iyxzqo3ica7bjsad.onion/project/rAh3R3e8SffUq8ej Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Protective Life (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "1871700362e9807bd817cb2e69e7d19e",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Protective Life Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#protective-life Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-22T19:05:05+00:00"
+      "published": "2026-12-22T23:09:16+00:00"
     },
     {
-      "title": "Blauer (Global Secret Group)",
-      "url": "https://cti.fyi/groups/Global Secret Group.html",
-      "feed_id": "aafc315dad9d756b51bfc5bb5505777f",
-      "date": "Tue, 22 Dec 2026 19:05:05 +0000",
-      "detail": "Threat Syndicate: Global Secret Group Claimed Victim: Blauer Date Discovered: 2026-12-22 19:05:05.585713 Post URL: http://o5lsqyar7ox25z734k6zaxt2vf7bsyi4q5rturi5iyxzqo3ica7bjsad.onion/project/mtJPa9vUhcDHUKLn Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "MeUndies (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "4211735eafb6796da35379c7ba221f71",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: MeUndies Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#meundies Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-22T19:05:05+00:00"
+      "published": "2026-12-22T23:09:16+00:00"
     },
     {
-      "title": "Pollak Food & Medical Distributors (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "f3a81f1ac2a9ed2499974ce8dbdd6aed",
-      "date": "Tue, 22 Dec 2026 18:07:48 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: Pollak Food & Medical Distributors Date Discovered: 2026-12-22 18:07:48.777724 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af6f5b4f5049d2bf04bd7c0 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "CommonSpirit Health (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "5c4c2dd29a5f9891575dfab30374d449",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: CommonSpirit Health Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#commonspirit-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-22T18:07:48+00:00"
+      "published": "2026-12-22T23:09:16+00:00"
     },
     {
-      "title": "JBAConsulting (JBA Group) (Whitearmor)",
-      "url": "https://cti.fyi/groups/Whitearmor.html",
-      "feed_id": "399ed71c18402e79b816e50b3e6e6775",
-      "date": "Tue, 22 Dec 2026 18:06:01 +0000",
-      "detail": "Threat Syndicate: Whitearmor Claimed Victim: JBAConsulting (JBA Group) Date Published: 2026-12-22 18:06:01 Date Discovered: 2026-12-22 19:06:59.369829 Post URL: http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion/post/jbaconsulting-jba-group Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Saia (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "d9bb407e005eed3f6abdb6ae248d724e",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Saia Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#saia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-22T18:06:01+00:00"
+      "published": "2026-12-22T23:09:16+00:00"
     },
     {
-      "title": "Dragasur C.A (Aoqin)",
-      "url": "https://cti.fyi/groups/Aoqin.html",
-      "feed_id": "63044577e4ef52cd5f2a2def21048a15",
-      "date": "Tue, 22 Dec 2026 14:08:07 +0000",
-      "detail": "Threat Syndicate: Aoqin Claimed Victim: Dragasur C.A Date Discovered: 2026-12-22 14:08:07.578632 Post URL: http://aoqinwwrizxbrwm3qb6l4jzgujgmcetp4jaug7fqylbf3xcwqwzvbuid.onion/#client-6af951e3328520c24a0dccc9 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Keep (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "47e9eb4e55935c92c6b08bbba4d9ffc2",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Keep Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#keep Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-22T14:08:07+00:00"
+      "published": "2026-12-22T23:09:16+00:00"
     }
   ],
   "sources": [
@@ -402,14 +402,14 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 47,
+      "recent": 50,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 31,
+      "recent": 38,
       "shown": 5,
       "undated": 0
     }

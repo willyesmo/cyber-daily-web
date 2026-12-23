@@ -1,0 +1,417 @@
+{
+  "generated": "2026-12-23T01:29:49.293562+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+      "date": "2026-12-22",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "ServiceNow",
+        "Producto": "ServiceNow AI Platform",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-25",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-145459: Apple iOS and iPadOS SQL Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
+      "date": "2026-12-22",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Apple",
+        "Producto": "iOS and iPadOS",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2026-12-25",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "feed_id": "https://isc.sans.edu/diary/rss/33648",
+      "date": "Tue, 22 Dec 2026 06:48:16 GMT",
+      "detail": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more time to prepare, due to the Christmas break that started in Belgium. Many articles still mention the old date. On a laptop, changing the DNS server takes ten seconds. On a thermostat, it may be impossible. I live in Belgium, so I had a look at my own network and found two IoT devices that rely on 1.1.1.1.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-22T06:48:16+00:00"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "feed_id": "https://isc.sans.edu/diary/rss/33646",
+      "date": "Tue, 22 Dec 2026 02:00:02 GMT",
+      "detail": "",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-22T02:00:02+00:00"
+    },
+    {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "feed_id": "https://www.microsoft.com/en-us/security/blog/?p=151557",
+      "date": "Tue, 22 Dec 2026 02:00:00 +0000",
+      "detail": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue multiple objectives simultaneously at unprecedented pace. Last week we shared insight into a specific ARTEX attack pattern and guidance for customers . This week, we share new insights into ARTEX-related activity and highlight how new capabilities in Microsoft Perception , alongside existing protections in Microsoft Defender , can help security teams identify exploitable weaknesses, uncover evidence of compromise, and take targeted action to address attacker persistence at machine speed. What we\u2019re seeing Microsoft Threat Intelligence continues to observe both nation-state actors and cybercriminals using ARTEX and other AOFs to accelerate malicious activity. While these actors vary in technical sophistication, AOFs enable attackers to operate at greater scale, and can lower the barrier to entry for less-sophisticated threat actors. Between October 1, 2026, and December 21, 2026, analysis of internet-facing infrastructure identified 12,551 publicly accessible hosts potentially associated with ARTEX and its variants across 71 countries. These observations reflect the geographic distribution of potentially ARTEX-related hosting infrastructure, not the number of attacks, affected organizations, or the geographic origin of threat actors. Figure 1. Geographic distribution of observed ARTEX-related hosting infrastructure, October 1, 2026 through December 21, 2026. Source: Microsoft Threat Intelligence. Microsoft has also observed threat actors using AOFs to rapidly adapt their operations. In a software supply chain attack investigated in early December , Microsoft observed actors repeatedly revise and redistribute credential-collection scripts over a short period. The attack affected a large number of devices across many organizations. Microsoft assesses that an AOF may have been used in the operation, possibly a derivative of ARTEX. While these frameworks can enable more complex attacks, the underlying techniques are often familiar to defenders. Repeated execution and adaptation can generate observable patterns of activity that help security teams detect and investigate potential compromise, even as individual indicators of compromise (IOCs) change. Microsoft\u2019s existing protections can help customers respond to this activity through attack disruption in certain supported scenarios. As threat actors accelerate their operations, security teams need to quickly answer three critical questions: Am I exposed? Have I been compromised? How do I eradicate the attacker and keep them out? New capabilities to strengthen defenses against AI-powered attacks Starting December 22, 2026, we\u2019re expanding Microsoft Perception with new playbooks, agents, and automation capabilities in preview to help security teams strengthen defenses against ARTEX and other AI-powered attacks. Here\u2019s what\u2019s new at a glance, with detailed guidance on putting these capabilities to work below. Reduce exposure and strengthen defenses Validate and address exploitable web application weaknesses : Two new playbooks, Run web pen test and Protect web app , use the Web App Pen Test Agent to connect AI-powered pen testing with targeted risk reduction to help reduce opportunities for initial access. Proactively hunt for threats and disrupt active attacks Determine organizational impact : The new Hunt for a threat playbook and Threat Hunting Agent uncover evidence of ARTEX-related activity by connecting threat intelligence with organizational security telemetry. Accelerate investigation, remediation, and recovery Reduce time between detection and investigation : New automatic triggers for the Triage alert and Investigate attack playbooks initiate workflows as supported alerts and incidents emerge. Accelerate incident remediation and reduce risk of reintrusion : The new Remediate incident playbook and Incident Remediation Agent help accelerate targeted, evidence-backed remediation, starting with service principal compromise. Eligible Microsoft 365 E7 and E5 customers new to Perception can put these capabilities to work through the Perception trial , subject to eligibility and offer terms. Putting new capabilities to work against AI-powered attacks 1. Validate and address exploitable web application weaknesses Microsoft has observed attackers using ARTEX and other agentic offensive frameworks to target vulnerabilities in certain ASP.NET and IIS deployments. For security teams, identifying vulnerable applications is only the first step. Understanding whether weaknesses are exploitable in deployed applications and which protective actions to prioritize is critical to reducing opportunities for initial access. Two playbooks in Microsoft Perception help security teams validate and address these risks through AI-powered penetration testing: Run web pen test : Identify and validate potentially exploitable vulnerabilities in authorized live web applications. The Web App Pen Test Agent provides evidence-backed findings, severity assessments, and remediation recommendations, helping security teams distinguish potential weaknesses from demonstrated exploitability. Teams can also use findings from codename MDASH to assess whether suspected code weaknesses are exploitable in deployed applications. Protect web app : Coordinate the Web App Pen Test Agent and Web App Risk Reduction Agent to translate validated vulnerabilities into targeted remediation plans. The playbook recommends targeted mitigations and longer-term remediation, such as approval-based execution of supported Azure Front Door Web Application Firewall (WAF) policy changes that can be executed upon customer approval to help protect applications while underlying vulnerabilities are addressed. Security teams define authorized testing boundaries and retain visibility into activity and approval over remediation actions. For organizations facing threats like ARTEX, connecting exploitability validation with targeted risk reduction can help prioritize the application weaknesses that present demonstrated risk and reduce opportunities for attackers to gain initial access. Figure 2. The Protect web app playbook in Microsoft Perception coordinates AI-powered penetration testing and prioritized remediation recommendations to help security teams identify and address exploitable web application vulnerabilities. 2. Determine organizational impact Attackers using agentic offensive frameworks can rapidly adapt their infrastructure, tools, and IOCs. Hunting for known indicators alone may miss related malicious activity. Security teams also need to investigate the underlying patterns of attacker behavior to determine whether their organization has been impacted. The new Hunt for a threat playbook coordinates the Threat Intelligence Agent and the new Threat Hunting Agent to help turn threat intelligence into an evidence-backed assessment of organizational impact. Starting with a threat intelligence article on ARTEX, the Threat Intelligence Agent identifies relevant threat actors, IOCs, and tactics, techniques, and procedures (TTPs). The Threat Hunting Agent translates this intelligence into targeted hunts across the organization\u2019s available security telemetry, correlating findings to identify activity consistent with the campaign. Consider Storm-3358, a financially motivated threat cluster using ARTEX to target financial-sector organizations. Rather than searching only for known malicious IP addresses, the playbook investigates behaviors across multiple stages of the campaign, including reconnaissance, exploitation of internet-facing applications, credential attacks, and potential data exfiltration. This can help security teams identify activity consistent with the campaign even when attackers rotate their infrastructure. The playbook delivers an impact assessment that distinguishes between four outcomes: Impacted : Evidence indicates that the organization has been impacted by the threat. Suspected : Observed activity suggests potential impact that warrants further investigation. No evidence of impact : Available telemetry does not reveal evidence of impact Insufficient information : Available evidence or telemetry is insufficient to determine impact. Security teams also receive a campaign match score, actionable findings, supporting hunting queries, confidence rationale, and identified telemetry gaps. This can provide visibility into how closely observed activity aligns with the ARTEX-related campaign and where further investigation is needed. Each agent is designed to operate under its own identity with least-privilege permissions, reports its progress, and maintain a record of its activity for review. Analysts can reproduce hunting queries, validate findings, and extend investigations using the supporting evidence. With this assessment and connecting global threat context with organizational telemetry, security teams can move from awareness of ARTEX-related activity to understanding its potential impact on their own environment, focusing investigation and response efforts on the available evidence. Figure 3. The Hunt for a threat playbook in Microsoft Perception coordinates threat intelligence and targeted threat hunting to help security teams uncover evidence of ARTEX-related activity and assess organizational impact. 3. Reduce time between detection and investigation As attackers use frameworks like ARTEX to accelerate and adapt their operations, delays between detection and investigation create opportunities for further compromise. Security teams need to rapidly assess suspicious activity, establish how far an attack has progressed, and determine which response actions to prioritize. Automatic triggers in Microsoft Perception help reduce these delays by initiating triage and investigation workflows as supported alerts and incidents emerge: Triage alert : Automatically assess suspicious activity, such as alerts associated with ASP.NET and IIS vulnerability exploitation. The Triage Agent provides evidence-backed conclusions, identifies potential false positives, and helps responders prioritize activity that warrants further investigation. Investigate attack : Automatically initiate incident investigations based on configured automation rules. For incidents involving potential ARTEX-related activity, the Attack Investigation Agent can correlate evidence across available security signals, to help reconstruct the attack timeline, identify affected assets, assesses the scope of compromise, and recommend response action for analyst review. Security teams can configure automation to align with their operational requirements while maintaining visibility into agent activity and investigation findings. By helping reduce the time between detection and investigation, security teams can work to keep pace with AI-powered attacks, understand the extent of compromise, and focus analyst expertise on critical containment and remediation decisions. Figure 4. Automatic triggers for the Investigate attack playbook in Microsoft Perception help security teams reduce the time between detection and investigation by automatically initiating workflows as new incidents emerge. 4. Accelerate incident remediation and reduce risk of reintrusion Uncovering evidence of ARTEX-related activity and establishing the scope of compromise are critical steps in response. However, containing an attack does not necessarily eliminate an attacker\u2019s access. Compromised credentials, unauthorized permissions, role assignments, and malicious application registrations can provide persistent footholds that enable attackers to regain access. The new Remediate incident playbook, powered by the new Incident Remediation Agent, extends this security workflow from investigation to targeted remediation, starting with service principal compromise. If an investigation into an ARTEX-enabled attack reveals compromised service principals, security teams need to address unauthorized access to applications and organizational resources without unnecessarily disrupting legitimate business operations. Starting with the incident in Microsoft Defender, the playbook helps security teams: Analyze compromise : Examine incident evidence associated with compromised service principals to inform remediation. Prioritize remediation : Translate findings into targeted, evidence-backed recommendations to address compromised application identities. Accelerate response : Prepare supported remediation actions for execution upon approval, helping reduce the time between identifying compromise and taking action. Security teams retain control over changes to their environment while the agent automates the time-intensive work of analyzing incident evidence and developing targeted remediation recommendations. Together, the new Hunt for a threat and Remediate incident playbooks help security teams move from determining whether ARTEX has impacted their organization to investigating and addressing confirmed compromise. Combined with proactive security testing and automated investigation, these capabilities can help defenders reduce opportunities for initial access, accelerate response, and reduce the risk of reintrusion. Figure 5. The Remediate incident playbook in Microsoft Perception helps security teams address ARTEX-related service principal compromise through targeted, evidence-backed remediation recommendations to help address attacker persistence and reduce the risk of reintrusion. What customers should do and how Microsoft Perception and Defender can help Defending against ARTEX and other agentic offensive frameworks calls for security teams to continuously work to reduce exploitable weaknesses, hunt for evidence of compromise, disrupt active attacks, and address persistent attacker access. The recommendations below bring together the new capabilities introduced above with existing Microsoft Perception playbooks and Microsoft Defender protections, organized as a single workflow from exposure to recovery. For detailed protection and mitigation guidance, refer to our December 11, 2026 blog . 1. Reduce exposure and strengthen defenses Turn threat intelligence into protection : Run the Protect against a threat playbook using ARTEX threat intelligence to assess exposure, develop targeted detections, and prioritize protective actions. Prioritize remediation based on risk : Run the Plan for posture remediation playbook to prioritize vulnerabilities and other exposures targeted by threats like ARTEX across cloud and on-premises assets. Uncover potential paths to compromise : Run the Identify attack paths and Assess identity risks playbooks to identify how attackers could reach critical assets following initial compromise. Investigate risky identities with Microsoft Entra. Validate and reduce web application risk : Run the Run web pen test and Protect web app playbooks to validate exploitable weaknesses in internet-facing applications and prioritize protective actions. Protect vulnerable assets before patches are applied : Run the Reduce exposure risk playbook to identify vulnerable assets and prioritize patching alongside targeted protections through vulnerability shielding . 2. Proactively hunt for threats and disrupt active attacks Determine organizational impact : Run the new Hunt for a threat playbook, using threat intelligence on ARTEX or other emerging threats to help identify potential IOCs and campaign-specific attacker behaviors. Disrupt attacks in progress : Ensure Microsoft Defender\u2019s built-in attack disruption capability is on by default to automatically detect and contain active attacks through targeted containment actions on affected assets. 3. Accelerate investigation, remediation, and recovery Prioritize threats requiring attention : Run the Triage alert playbook to assess alerts associated with ARTEX and ASP.NET and IIS vulnerability exploitation, help identify potential false positives, and help focus responders on credible threats. Determine the scope of compromise : Run Investigate attack playbook to help reconstruct attack timelines, identify affected assets, and guide response. Reduce time between detection and investigation : Configure automatic triggers for the Triage alert and Investigate attack playbooks to initiate workflows as supported alerts and incidents emerge. Remediate compromise and reduce risk of reintrusion : Run the new Remediate incident playbook, to help accelerate targeted, evidence-backed remediation, starting with service principal compromise. Take action to defend against AI-powered attacks Apply patches and mitigations . Apply security updates as soon as possible, prioritizing actively exploited vulnerabilities and implementing recommended mitigations where immediate patching is not possible. Strengthen fundamentals to mitigate future risk . Modernize authentication, improve app and account hygiene, and manage and secure endpoints. Guidance for each of these areas and actions you can take is available at https://aka.ms/securenow . Act on the latest threat intelligence . Stay informed of emerging threats and translate intelligence into targeted protection, detection, and response actions. Put agentic security to work with Microsoft Perception . Use ready-to-use playbooks with coordinated agents to strengthen defenses against AI-powered attacks, directly within Microsoft Defender. Eligible Microsoft 365 E7 and E5 commercial customers new to Perception can get a 30-day trial with up to $6,000 USD in usage when they sign up by January 31, 2027.* Activate the trial today . Agentic offensive frameworks like ARTEX have changed how fast attackers can move, but not the fundamentals of what they need to succeed. They still need a way in, often leave patterns behind, and still depend on access that defenders can disrupt. That is where security teams can focus their defense. Pairing global threat intelligence with agents that test, hunt, investigate, and remediate alongside analysts helps close the gap between knowing about a threat and acting on it. We\u2019ll keep sharing what we learn about ARTEX and the broader agentic threat landscape as it evolves, to help defenders stay a step ahead. *Qualifying customers can activate their trial through MCA-E, Enterprise Agreement, CSP, and Web Direct channels. The 30-day trial period begins when you set up Perception under the trial offer. If usage exceeds $6,000 USD during the 30-day trial period, the additional usage will be charged to your selected pay-as-you-go or AI Flex plan at the applicable rates. After the 30-day trial period ends, all additional usage will be charged to your selected plan at the applicable rates. Sign up requires security administrator access to the Microsoft Defender portal, and URBAC enabled. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Microsoft Security",
+      "published": "2026-12-22T02:00:00+00:00"
+    },
+    {
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=192474",
+      "date": "Tue, 22 Dec 2026 23:00:48 +0000",
+      "detail": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-22T23:00:48+00:00"
+    },
+    {
+      "title": "How I taught a fly to detect vishing emails",
+      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "feed_id": "https://kasperskycontenthub.com/securelist/?p=122441",
+      "date": "Tue, 22 Dec 2026 08:00:17 +0000",
+      "detail": "Introduction In September 2026, Google Research published a report presenting the outcome of nearly a decade of work: the complete connectome of the Drosophila fruit fly. A connectome is a comprehensive map of neural connections that describes the number of neurons and synapses, as well as the structure of this network. It\u2019s essentially a wiring diagram of the brain, but it doesn\u2019t describe neuron physiology or modulation, so the study shouldn\u2019t be treated as a manual on how a fly\u2019s brain works. Even so, it didn\u2019t take long before the fruit fly was taught to play DOOM and Super Mario 64, and even to bet on the stock market . As a spam analysis expert, I was primarily interested in whether a fruit fly\u2019s brain could help categorize email threats. I\u2019ll skip ahead and answer that question right away: yes, it can, but with certain caveats. In this post, I\u2019ll explain how I used a fly\u2019s connectome to detect vishing, and why this isn\u2019t the most effective way to protect email. Fly vs. toad To run an experiment like this, we first need to define a dataset. One of the fruit fly\u2019s predators in the food chain is the toad. So I decided to train the Drosophila connectome on TOAD attacks. TOAD (telephone-oriented attack delivery) combines social engineering and phishing techniques, where cybercriminals use various communication channels to get the victim to make a phone call. Let\u2019s look at an email attack as an example. The attacker sends the victim an email that\u2019s styled as a notification from some service and contains a phone number. The user is asked to call this number to resolve an issue: claim a refund, cancel an order, renew a subscription, or the like. During the call, the attacker may trick the victim into giving away their bank card details or persuade them to install software on their device that turns out to be malicious. TOAD attacks are a form of vishing that often relies on mass phishing emails as its delivery vector, which means samples regularly end up in our spam traps. As a result, we\u2019ve collected a corpus large enough to build a dataset. Sample TOAD email Training Essentially, a connectome can be viewed as a recurrent neural network (RNN), which means that the experiment in training a fly\u2019s brain can be treated as a machine learning task. RNNs are often trained using standard backpropagation through time (BPTT). This approach updates the RNN\u2019s preset parameters, including weights, to adjust its computations. However, implementing this algorithm for a small experiment would be too costly and time-consuming, so I decided to try reservoir computing instead. With this approach, the network, that is, the Drosophila connectome, remains fixed, and only one of its components is trained: the readout layer. A simple example can show the advantage of this approach. Imagine we\u2019re standing by a small pond and throwing stones into it. When a stone hits the water, waves spread across the surface of the pond. The heavier the stone, the bigger the wave. We throw the stones in a certain rhythm, so the waves overlap and form a pattern. Let\u2019s place several water level sensors around the edges of the pond and give the whole system a logical rule: if a sensor reading is above a certain threshold, the stones are being thrown frequently. So, we know nothing about the pond itself, but we\u2019ve learned to read its state from the movement of the waves. Returning to our experiment, let\u2019s map these concepts: the pond in this example is the network of connectome neurons, the stones are words from emails, the waves are the state of the network, the sensors are readout neurons (more on them later), and the rule is logistic regression. When we train an entire RNN, we dig up the pond again every time: we know its size, shape, and depth, and we put up barriers so that the waves spread the way we need them to. As already mentioned, this approach is quite complex and time-consuming, so to save resources, I decided to train only a part of the system rather than all of it, and reservoir computing was perfect for this. Time to assemble the dataset, code the decision logic, and run the model! ML model The Drosophila connectome consists of 166,691 neurons . Of these, I used only the mushroom body, the structure in the fly\u2019s brain that\u2019s responsible for associative learning. It\u2019s worth noting that the connectome itself doesn\u2019t specify cell types. They\u2019re listed in a separate annotation table in the FlyWire database , which contains descriptions of connectome elements and datasets of neurons and synapses. Using this table, I selected three classes of neurons: Name Count Description Kenyon cells 5,177 Sensory information processing cells; in our case, the primary input MBON 96 Mushroom body output neurons DAN 331 Dopaminergic neurons, the training signal The plan was simple: to replicate the fly\u2019s actual learning circuit. It works as follows. First, olfactory information reaches the Kenyon cells (KCs) from the projection neurons (PNs) of the antennal lobe. These are the main relay neurons of the insect olfactory system, which pass information about odors to the mushroom body. Each KC collects input from a small random set of these neurons. A regulatory mechanism involving APL (anterior paired lateral) neurons then kicks in: it triggers global inhibition that leaves only a few percent of the cells active. The result is a sparse stimulus code, meaning only a small fraction of all neurons respond to each individual signal. During learning, dopaminergic neurons (DANs) modulate KC\u2192MBON synapses, that is, change their strength. As a result, MBON activity comes to encode the valence of the stimulus, which influences whether the fly chooses to approach an object or avoid it. That\u2019s how a fly learns. We replicated the architecture of this circuit using 5,604 neurons instead of 167,000. Information enters through the Kenyon cells: we input synthetic patterns that mimic signals from olfactory projection neurons. KCs transform input signals into a high-dimensional sparse code with many individual features that make it possible to tell stimuli apart. The output is read from the MBONs. However, the learning mechanism differs from the one described above: the synaptic weights remain fixed, and the network itself forms a reservoir where the computations are performed. Only the readout layer, which takes its data from the MBONs, is trained. Initial result To evaluate the model\u2019s performance, we can define two key questions. The first question is a practical one: does a connectome-based classifier produce more accurate results than the classical approach? As a baseline for comparing the outputs, I used TF-IDF (term frequency\u2013inverse document frequency) with logistic regression. TF-IDF is a statistical measure of how significant a particular word is relative to all words in a text. The second question is far more interesting: do we really need a fly\u2019s brain, or is a random graph with the same characteristics enough to solve our task? To answer this question, I added a control model: the same network, but with the connection targets randomly shuffled. It retains all the parameters of the connectome-based model: the number of neurons and synapses, the weight distribution, and the share of inhibitory connections. The only change is what\u2019s connected to what. Initial results were disappointing. Accuracy comparison of three models, first stage ( download ) The classifier\u2019s accuracy didn\u2019t even reach 0.7, while TF-IDF scored above 0.9. More interestingly still, the randomly rewired graph performed better than the connectome model. Now let\u2019s compare the time it takes to check a single message: the connectome is hundreds of times slower than TF-IDF. Time needed to check one email, three models, ms, first stage ( download ) A dismal result. But is it really all that bad? What\u2019s the problem? The first version of the model performed poorly for two reasons: Narrow MBON bottleneck . Instead of thousands of features, as with TF-IDF, we get only 192 (96*2). A fly doesn\u2019t need any more than that: \u201cdanger or treat\u201d can be encoded in a few bits, but text classification is a slightly more complex task. Long email texts . The reservoir has a fading memory: a word\u2019s contribution decreases roughly geometrically with each subsequent word, and after 20 or 30 words, it becomes negligible in the overall score. For an email of several hundred words, this means that the final score reflects only the nature of the email\u2019s ending, while averaging across the entire sequence blurs individual computations: for example, the beginning of the email can no longer be discerned. I solved the first problem by adding Kenyon cells to the readout layer. Previously, KCs were only responsible for the sparse representation of input data, but now they also help generate features for the classifier. This gave the model 10,546 features instead of 192 (5,177 KC*2 + 96 MBON*2), which significantly increased detection granularity. Another option was to increase the number of MBONs. However, by doing so, we would have strayed from the original goal of the experiment. Our model would then no longer resemble a real neural map of a fly, since the number of MBONs in the Drosophila connectome is limited. To solve the second problem, I added windows with mean and max aggregation. Let me explain the windowing approach in more detail. Solution: windows The reservoir reads the email text word by word, and we can calculate how its memory fades using the exponential moving average (EMA) formula. In our context, this is also the difference equation for a discrete-time leaky integrator : x(t) = (1\u2212a) * x(t\u22121) + a * tanh(W\u00b7x(t\u22121) + W_in\u00b7u(t) + b) where a is the leak rate, t is the current step, and t\u20131 is the previous step. The tanh term is the state update equation of an RNN, in our case an echo state network (ESN), that is, a network with fixed weights. By repeatedly applying tanh at each step, the network performs a sequence of nonlinear transformations over time, accumulating the input history in its state. The typical range for the leak rate is approximately 0.1\u20130.5, so we can use the middle value of 0.3 for our calculations. Let\u2019s take one neuron and use f(t) to denote what the input value dictates to it at step t (the tanh in the formula). For simplicity, we\u2019ll count each word as one time step. This gives us the following formula: new state = 0.7 * old state + 0.3 * f(input value) Then the decay coefficient for the first word is calculated as follows: If f(1) = 1.0, then x(1) = 0.7 * 0 + 0.3 * 1.0 = 0.300 For the second word: f(2) = 0.5; x(2) = 0.7 * 0.300 + 0.3 * 0.5 = 0.210 + 0.150 = 0.360 For the third: f(3) = \u22120.8; x(3) = 0.7 * 0.360 + 0.3 * (\u22120.8) = 0.252 \u2212 0.240 = 0.012 For the fourth: f(4) = 0.0; x(4) = 0.7 * 0.012 + 0.3 * 0 = 0.008 With each subsequent step, the first word\u2019s contribution is multiplied by 0.7. The initial contribution of 0.300 drops to 0.210 (70% of the original) at the second step and to 0.147 (49%) at the third. By the twentieth word, it\u2019s just 0.00034. The general form of the decay formula can be written as follows: x(t) = 0.3 * [ f(t) + 0.7*f(t\u22121) + 0.49*f(t\u22122) + 0.343*f(t\u22123) + \u2026 ] In a real check, we need to calculate two time steps per word, that is, multiply not by 0.7 but by 0.49 (0.7 * (0.7 * x) = 0.49 * x). After ten steps, the weight of the first word will already be less than 0.1% of the original, and after twenty, it\u2019ll be negligible. By the end of the calculations, only the bottom of the email will carry any real weight \u2013 and that most likely contains a signature and other boilerplate. We could try the opposite and take only the beginning of the email. However, this approach won\u2019t work either: that snippet would only capture a greeting like \u201cHello Dear How are you?\u201d, which is irrelevant to the experiment. To solve this problem, I started using windows: I split the email into partially overlapping fragments and ran these windows through the reservoir separately. For small windows, decay isn\u2019t critical: with this approach, the first word in a short segment still carries real weight. Each window outputs its own features ( f(t) ), which we then analyze using two metrics: Mean. If an email looks like business correspondence, the average score across all windows won\u2019t raise any suspicion either. Because the text is divided into smaller parts, the mean value helps assess the overall character of the document. Maximum across windows. For each feature, we take its highest value across all windows. The maximum answers the question: \u201cIs there at least one place in the email that raises suspicion?\u201d If four windows are fragments of an email with text about paying for purchases, and the fifth says \u201ccall this number to cancel a $100,000 transaction\u201d, the mean will smooth this out, but the maximum will preserve it. This way, we get twice as many results, which answer two different questions: \u201cWhat\u2019s the overall nature of the text?\u201d and \u201cDoes it contain signs of vishing?\u201d Final result After all the changes and experiments, it finally paid off: the model\u2019s accuracy reached 0.94! That\u2019s on par with the TF-IDF approach and better than the control model with shuffled \u201cwiring\u201d. Accuracy comparison of three models, second stage\u0435 ( download ) However, accuracy alone isn\u2019t enough to judge how effective an algorithm is. The optimized model did start producing good results, but we should also consider criteria such as model training time and the time needed to check one email. Time needed to train three models, s, second stage ( download ) Time needed to check one email, three models, ms, second stage ( download ) Given the unconventional nature of our experiment, training time isn\u2019t that critical and it can lag behind that of the traditional TF-IDF approach. Check time, however, is crucial when it comes to detecting TOAD attacks, and this is where our model underperforms. In practice, at a scale of hundreds of thousands of emails, a scanning speed orders of magnitude slower than modern methods falls short of what\u2019s required for email threat detection. We could keep experimenting and fine-tuning the algorithm. But we\u2019ve already achieved what we set out to do in this experiment. Given how difficult the model is to implement and the fact that it can\u2019t be used in production, there\u2019s little point in optimizing it further. Conclusion It\u2019s easy to see why the fruit fly connectome got so much attention: it\u2019s not every day that you get to run a computational model of a fly\u2019s brain to play DOOM instead of chasing the fly around the kitchen with a dishcloth. But the results aren\u2019t ready for production yet \u2013 specialized tasks still call for purpose-built methods. To protect against email-borne vishing lures, we recommend an effective email security solution like Kaspersky Security for Mail Server \u2013 instead of a fruit fly brain.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Securelist",
+      "published": "2026-12-22T08:00:17+00:00"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "date": "Tue, 22 Dec 2026 17:32:06 -0500",
+      "detail": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T22:32:06+00:00"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "date": "Tue, 22 Dec 2026 16:25:12 -0500",
+      "detail": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T21:25:12+00:00"
+    },
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "feed_id": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "date": "Tue, 22 Dec 2026 13:50:58 -0500",
+      "detail": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T18:50:58+00:00"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "date": "Tue, 22 Dec 2026 11:32:08 -0500",
+      "detail": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T16:32:08+00:00"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "date": "Tue, 22 Dec 2026 10:36:47 -0500",
+      "detail": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T15:36:47+00:00"
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "feed_id": "https://www.securityweek.com/?p=51664",
+      "date": "Tue, 22 Dec 2026 16:33:51 +0000",
+      "detail": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T16:33:51+00:00"
+    },
+    {
+      "title": "Game Over: Continue?",
+      "url": "https://www.securityweek.com/game-over-continue/",
+      "feed_id": "https://www.securityweek.com/?p=51661",
+      "date": "Tue, 22 Dec 2026 14:30:00 +0000",
+      "detail": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T14:30:00+00:00"
+    },
+    {
+      "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "feed_id": "https://www.securityweek.com/?p=51659",
+      "date": "Tue, 22 Dec 2026 13:47:29 +0000",
+      "detail": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T13:47:29+00:00"
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "feed_id": "https://www.securityweek.com/?p=51656",
+      "date": "Tue, 22 Dec 2026 13:33:46 +0000",
+      "detail": "The wave of cyberattacks most notably wrought havoc at Australia\u2019s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T13:33:46+00:00"
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "feed_id": "https://www.securityweek.com/?p=51654",
+      "date": "Tue, 22 Dec 2026 12:26:58 +0000",
+      "detail": "A leaked copy of Nestle\u2019s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T12:26:58+00:00"
+    },
+    {
+      "title": "Miriam Minas Mercedes Benz By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "e2483e04ce583e6aaa1e5ed0a9e9ae9509c909107f9a77b00d78ddc14eb37dcc",
+      "date": "Wed, 23 Dec 2026 00:48:32 GMT",
+      "detail": "miriam.com.br Miriam Minas Rio Autom\u00f3veis e M\u00e1quinas S/A, an acronym for Minas Rio Autom\u00f3veis e M\u00e1quinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando Roberto dos Reis Lavouras has been president since 1996, alongside directors Claudio and Sergio Lavouras, Valmir Fernandes do Amaral and Jo\u00e3o Roberto de Vasconcellos. Net revenue reached R$283.2m in 2025, down from R$336.6m in 2024, with net profit of R$6.5m, equity of R$105.2m and total assets of R$142.9m. About 69 people work there, and the branch network includes a unit in Duque de Caxias. The dealer holds ISO 9001 certification, Mercedes-Benz StarClass recognition and runs the Academy Mercedes-Benz training platform, while also selling parts, tires, maintenance plans and consortium quotas. Mobi-Rio bought bus components from it in September 2026. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-23T00:48:32+00:00"
+    },
+    {
+      "title": "IML Group By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "30fd7116414c6eb1061adca6f0673c02c10ce908e8ae9fd9846b538129c75403",
+      "date": "Wed, 23 Dec 2026 00:48:31 GMT",
+      "detail": "imlgroup.co.uk 250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75\u2013100% of the holding company I M L Group Ltd, registered in 1989 and renamed from I M L Group plc in 2016; Susan Jago sits on the board, Dan Jago runs Inavate and Bryan Jago leads business development. The portfolio spans ten titles in four sectors: Inavate, HiddenWires, Premises & Facilities Management, Hazardex, Electronic Product Design & Test, Control Engineering Europe, Food Processing and DPA. Events include the Inavation Awards, the PFM Awards and Hazardex Live, alongside webinars and digital advertising. Industrial Media Ltd reported net assets of \u00a31.4m, cash of \u00a3158k and 35 employees for the year to March 2025, and IML Group Asia operates from Singapore. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-23T00:48:31+00:00"
+    },
+    {
+      "title": "New Tech Global By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "b46317e0da9d7bd2b7262a1c7af3cef4d7ef4f045502bf16214cd976da63ca1d",
+      "date": "Wed, 23 Dec 2026 00:48:30 GMT",
+      "detail": "airswift.com ntglobal.com New Tech Global, founded in Houston by Larry Cress in 1998, grew from New Tech Engineering into a five-unit energy services group: Ventures, Rig Personnel, Auburn Energy Management, Environmental and Staffing. In September 2026 Airswift, backed by Gemspring Capital, bought the Ventures, Rig Personnel and Auburn units for an undisclosed sum, lifting its US contractor base by about 30%. Auburn now trades as Auburn Energy Management, an Airswift company, and NTG CFO Roger Koeppe, sales VP David Rodriguez, operations VP Nick Andrews and Mark Malone moved over. Keith Grimes, CEO since 2022, stays with the remaining Staffing and Environmental units, with US offices in Houston, Fort Worth, Midland, Denver, Canonsburg and Oklahoma City. Earlier deals included the Sierra Hamilton merger in 2020 and Crescent Consulting in 2024. The contractor network exceeds 44,000 people under more than 350 master service agreements. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-23T00:48:30+00:00"
+    },
+    {
+      "title": "BInfinite By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "7cdf89955d35b4573534abb66d00c11e42c3edb709d73332d87063df3be98c35",
+      "date": "Wed, 23 Dec 2026 00:48:28 GMT",
+      "detail": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A consortium led by 7-Eleven Malaysia bought 85% in May 2025 for RM2.55m: 7-Eleven 30%, ASX-listed Xamble Group 19%, Commerce.Asia 16%, with Sorb Ventures and Swee Ing holding 15% and 5%. Kevin Wong, CEO since November 2024, relaunched the platform in February 2026 as a data-led loyalty ecosystem with about 4.5 million members and more than 1,200 merchant outlets, including Caltex, Starbucks, Krispy Kreme and Kenny Rogers Roasters. BInfinite Biz, a self-service loyalty tool for SMEs, starts at RM350 a month per outlet. Xamble's 2025 accounts put BLoyalty revenue near A$1.6m with net liabilities of A$1.6m. The team counts roughly 26 people, and BPoints earned at RM1 per point expire after 36 months. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-23T00:48:28+00:00"
+    },
+    {
+      "title": "Neurologie Psychiatrie By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "588c37cb6907c3b3247da22ca52689d3f6508951f65041f424e56cb98f0dcb94",
+      "date": "Wed, 23 Dec 2026 00:48:27 GMT",
+      "detail": "neurologie-psychiatrie-velbert.de Neurologie & Psychiatrie Gemeinschaftspraxis, the Velbert Berufsaus\u00fcbungsgemeinschaft of Siquet, Vocke and Huhn-Doll at Blumenstra\u00dfe 3, treats neurological and psychiatric patients under KV Nordrhein. The team comprises Dominik Siquet, who holds the traffic-medicine qualification, Dr. Jana-Isabel Huhn-Doll, a migraine researcher trained at Essen, Dr. Sebastian Vocke, who adds psychiatry, psychotherapy and pain therapy, and employed neurologist Anneli Jehkul. Diagnostics cover EEG, EMG, nerve conduction, VEP, SSEP, AEP, ultrasound and memory testing, with MRI handled through radiology partners. Neurology lists migraine, MS, Parkinson's, epilepsy, stroke and polyneuropathy; psychiatry covers twenty disorders from depression and psychosis to ADHD and addiction. Opening hours run Monday to Thursday 8\u201313 and 14\u201318, Friday 8\u201313, with an emergency slot for existing patients at 9\u201310. A 321 MED phone assistant. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-23T00:48:27+00:00"
+    },
+    {
+      "title": "Protective Life (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "1871700362e9807bd817cb2e69e7d19e",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Protective Life Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#protective-life Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-22T23:09:16+00:00"
+    },
+    {
+      "title": "MeUndies (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "4211735eafb6796da35379c7ba221f71",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: MeUndies Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#meundies Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-22T23:09:16+00:00"
+    },
+    {
+      "title": "CommonSpirit Health (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "5c4c2dd29a5f9891575dfab30374d449",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: CommonSpirit Health Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#commonspirit-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-22T23:09:16+00:00"
+    },
+    {
+      "title": "Saia (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "d9bb407e005eed3f6abdb6ae248d724e",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Saia Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#saia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-22T23:09:16+00:00"
+    },
+    {
+      "title": "Keep (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "47e9eb4e55935c92c6b08bbba4d9ffc2",
+      "date": "Tue, 22 Dec 2026 23:09:16 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Keep Date Discovered: 2026-12-22 23:09:16.931790 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#keep Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-22T23:09:16+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 9,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 10,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 50,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 38,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
