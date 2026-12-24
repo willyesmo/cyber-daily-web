@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T10:43:43.343311+00:00",
+  "generated": "2026-12-24T19:00:00.799920+00:00",
   "hours": 24,
   "items": [
     {
@@ -108,6 +108,39 @@
       "published": "2026-12-24T08:00:08+00:00"
     },
     {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "detail": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T14:00:43+00:00"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "detail": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T13:02:50+00:00"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "date": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "detail": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T10:50:25+00:00"
+    },
+    {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "feed_id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
@@ -130,37 +163,37 @@
       "published": "2026-12-23T20:56:29+00:00"
     },
     {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "date": "Wed, 23 Dec 2026 15:19:22 -0500",
-      "detail": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "feed_id": "https://www.securityweek.com/?p=51715",
+      "date": "Thu, 24 Dec 2026 12:34:14 +0000",
+      "detail": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T20:19:22+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-24T12:34:14+00:00"
     },
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "date": "Wed, 23 Dec 2026 13:33:14 -0500",
-      "detail": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "feed_id": "https://www.securityweek.com/?p=51713",
+      "date": "Thu, 24 Dec 2026 12:25:47 +0000",
+      "detail": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T18:33:14+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-24T12:25:47+00:00"
     },
     {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "date": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "detail": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "feed_id": "https://www.securityweek.com/?p=51711",
+      "date": "Thu, 24 Dec 2026 12:19:04 +0000",
+      "detail": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T17:40:49+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-24T12:19:04+00:00"
     },
     {
       "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
@@ -185,125 +218,114 @@
       "published": "2026-12-24T06:29:15+00:00"
     },
     {
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "feed_id": "https://www.securityweek.com/?p=51700",
-      "date": "Wed, 23 Dec 2026 13:49:52 +0000",
-      "detail": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-23T13:49:52+00:00"
-    },
-    {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "feed_id": "https://www.securityweek.com/?p=51697",
-      "date": "Wed, 23 Dec 2026 11:49:58 +0000",
-      "detail": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-23T11:49:58+00:00"
-    },
-    {
-      "title": "Lancer Insurance By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "75e9d66f1be9347a57741269668cacfa2309311ee8df6e89df7efc2a317fa91e",
-      "date": "Thu, 24 Dec 2026 04:19:25 GMT",
-      "detail": "2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "SouthGobi Resources By the gentlemen",
+      "url": "https://www.ransomlook.io//group/the%20gentlemen",
+      "feed_id": "0a952575b48024fbe6d4d51dcedf3811cdb4302cdf92a46e443b9f1a2a9dd935",
+      "date": "Thu, 24 Dec 2026 16:24:20 GMT",
+      "detail": "southgobi.com Revenue $791.1 million SouthGobi Resources (HKEX: 1878, TSXV: SGQ), incorporated in British Columbia and headquartered, mines semi-soft coking coal at Ovoot Tolgoi in Mongolia's South Gobi, 45 km from the Ceke border crossing. Nine-month 2026 revenue rose 45% to $619.2m, with a Q3 operating profit of $47.9m and net profit of $19.7m on 3.27 Mt sold at $72.9 per tonne. The December 2026 technical report lifted proven and probable reserves 49% to 122.9 Mt, but the faster 22 Mt-a-year plan cuts mine life to 6.4 years, ending in 2032. The balance sheet shows a $208.3m asset deficiency and a $322.3m working-capital deficit, and management warns of material doubt over going concern, relying on coal prices and support from the largest shareholder's affiliate. Fund holds 23% and the $250m convertible debenture, whose interest deferral to August 2027 shareholders approved on 17 December 2026. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T04:19:25+00:00"
+      "published": "2026-12-24T16:24:20+00:00"
     },
     {
-      "title": "Department of Environmental Protection By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "a8bfc60907101dfb3b98c0d8bcac5a54f844f8ae72899276ed51b0d813e53b3a",
-      "date": "Thu, 24 Dec 2026 04:19:24 GMT",
-      "detail": "3 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "R... By leakeddata",
+      "url": "https://www.ransomlook.io//group/leakeddata",
+      "feed_id": "86a4d93b715fa008ea29c4c6fd38a5964d5a3ada899ccd9a7dfef2de22b8bfe9",
+      "date": "Thu, 24 Dec 2026 16:19:17 GMT",
+      "detail": "To be announced... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T04:19:24+00:00"
+      "published": "2026-12-24T16:19:17+00:00"
     },
     {
-      "title": "CNC Catastrophe & National Claims By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "e4ac23df0e7078f84d8b6f1b441977d0ba326aa166021ff68fac905cdb990dae",
-      "date": "Thu, 24 Dec 2026 03:18:42 GMT",
-      "detail": "2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Access Health Louisiana By booba team",
+      "url": "https://www.ransomlook.io//group/booba%20team",
+      "feed_id": "de99ba3a4dde7e788b802370b125a8048bf724d4cb469c5374eef41868601b45",
+      "date": "Thu, 24 Dec 2026 16:19:08 GMT",
+      "detail": "Hospitals and Health Care Website: accesshealthla.org Stolen data: 95 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T03:18:42+00:00"
+      "published": "2026-12-24T16:19:08+00:00"
     },
     {
-      "title": "COMPEX By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "5ac390903771b335d82064a30057aad971755e65814d6b032047174b2375f89e",
-      "date": "Thu, 24 Dec 2026 03:18:40 GMT",
-      "detail": "2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Los Angeles Homeless Services Authority By booba team",
+      "url": "https://www.ransomlook.io//group/booba%20team",
+      "feed_id": "70aabf60f2b7d6b91b87ae2a46a41a55e8eed19e71a697c1fd9574e156f6a2af",
+      "date": "Thu, 24 Dec 2026 16:19:07 GMT",
+      "detail": "Government Administration Website: lahsa.org Stolen data: 326 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T03:18:40+00:00"
+      "published": "2026-12-24T16:19:07+00:00"
     },
     {
-      "title": "MCMC By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "541f19e8063539eff0f036ceaadf66d6270c0f28322fd752e7de7d984370d032",
-      "date": "Thu, 24 Dec 2026 03:18:39 GMT",
-      "detail": "2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Eye Associates By booba team",
+      "url": "https://www.ransomlook.io//group/booba%20team",
+      "feed_id": "c737743c5ceac5079b601f31c1118a9577ac74fe8d559d22185aaa0a7670d5d8",
+      "date": "Thu, 24 Dec 2026 16:19:06 GMT",
+      "detail": "Hospitals and Health Care Website: eye-assoc.com Stolen data: 8 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T03:18:39+00:00"
+      "published": "2026-12-24T16:19:06+00:00"
     },
     {
-      "title": "Emaar Properties P.J.S.C. www.emaar.ae (OBSOFT)",
-      "url": "https://cti.fyi/groups/OBSOFT.html",
-      "feed_id": "d1c09af1e6cfc947f92c81ba4fe242d3",
-      "date": "Thu, 24 Dec 2026 09:00:00 +0000",
-      "detail": "Threat Syndicate: OBSOFT Claimed Victim: Emaar Properties P.J.S.C. www.emaar.ae Date Published: 2026-12-24 09:00:00 Date Updated (Revisited): 2026-12-24 09:06:49 Date Discovered: 2026-12-10 09:07:52.426040 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/njwhoeqjvklzqtfqbnkhkdxytmkmju Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Conduent Incorporated (Falcon)",
+      "url": "https://cti.fyi/groups/Falcon.html",
+      "feed_id": "9b5575e094068e5ab0117bfe544c02d7",
+      "date": "Thu, 24 Dec 2026 18:06:31 +0000",
+      "detail": "Threat Syndicate: Falcon Claimed Victim: Conduent Incorporated Date Discovered: 2026-12-24 18:06:31.734420 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#conduent-incorporated Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-24T09:00:00+00:00"
+      "published": "2026-12-24T18:06:31+00:00"
     },
     {
-      "title": "Swanson, Martin & Bell (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "675801a8c195979349b6c7d8e5ec278d",
-      "date": "Thu, 24 Dec 2026 09:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: Swanson, Martin & Bell Date Published: 2026-12-24 09:00:00 Date Discovered: 2026-12-14 21:08:34.798707 Post URL: https://2027-dataleaks.at/leak/smbtrials Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "DeQueen Public School (interlock)",
+      "url": "https://cti.fyi/groups/interlock.html",
+      "feed_id": "0d09791a973ade051c97372f4a0d9e64",
+      "date": "Thu, 24 Dec 2026 18:05:59 +0000",
+      "detail": "Threat Syndicate: interlock Claimed Victim: DeQueen Public School Date Discovered: 2026-12-24 18:05:59.187817 Post URL: http://ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/leaks.php#dequeen-public-school Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-24T09:00:00+00:00"
+      "published": "2026-12-24T18:05:59+00:00"
     },
     {
-      "title": "Company #10 (OBSOFT)",
-      "url": "https://cti.fyi/groups/OBSOFT.html",
-      "feed_id": "8b306d32143e66e962c198e638b48a0d",
-      "date": "Thu, 24 Dec 2026 08:31:00 +0000",
-      "detail": "Threat Syndicate: OBSOFT Claimed Victim: Company #10 Date Published: 2026-12-24 08:31:00 Date Discovered: 2026-12-24 09:06:49.545893 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/rckzuspeydzjmgpdhrdabwqthcoxii Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Morgan Lewis (Paradox)",
+      "url": "https://cti.fyi/groups/Paradox.html",
+      "feed_id": "d365a5dcdba4e18a29ee2a2377690365",
+      "date": "Thu, 24 Dec 2026 17:06:49 +0000",
+      "detail": "Threat Syndicate: Paradox Claimed Victim: Morgan Lewis Date Discovered: 2026-12-24 17:06:49.857031 Post URL: http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/post/afj9dqgu Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-24T08:31:00+00:00"
+      "published": "2026-12-24T17:06:49+00:00"
     },
     {
-      "title": "synlab.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "c0ae38133afb314b4e0286e7d3a6521e",
-      "date": "Thu, 24 Dec 2026 07:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: synlab.com Date Published: 2026-12-24 07:00:00 Date Updated (Revisited): 2026-12-24 10:07:44 Date Discovered: 2026-12-14 18:09:18.775676 Post URL: https://2027-dataleaks.at/leak/synlab Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Navient (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "1b54b854bb40dde78db877f645954fe4",
+      "date": "Thu, 24 Dec 2026 16:06:25 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Navient Date Discovered: 2026-12-24 16:06:25.434485 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#navient Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-24T07:00:00+00:00"
+      "published": "2026-12-24T16:06:25+00:00"
+    },
+    {
+      "title": "Intermountain Health (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "f7438b052216d811babc1d6e86305c25",
+      "date": "Thu, 24 Dec 2026 16:06:25 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Intermountain Health Date Discovered: 2026-12-24 16:06:25.434485 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#intermountain-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-24T16:06:25+00:00"
     }
   ],
   "sources": [
@@ -380,29 +402,29 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 7,
+      "recent": 6,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 4,
-      "shown": 4,
+      "recent": 5,
+      "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 50,
+      "recent": 43,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 4,
-      "shown": 4,
+      "recent": 8,
+      "shown": 5,
       "undated": 0
     }
   ]

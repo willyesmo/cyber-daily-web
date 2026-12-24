@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-24 10:43 UTC
+CYBER DAILY — 2026-12-24 19:00 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-25 entries selected. Feed excerpts, not full-article or AI analysis.
+27 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
@@ -69,6 +69,24 @@ In vulnerability management, you want the most complete software inventory you c
 CVEs: CVE-2025-21204
 https://securelist.com/operation-system-vulnerability-management/122477/
 
+KFC Japan warns of data breach affecting up to 17.45 million customers
+BleepingComputer | Research / advisory | 2026-12-24T14:00:43+00:00
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+
+PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+BleepingComputer | Research / advisory | 2026-12-24T13:02:50+00:00
+Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+
+Microsoft shares mitigations for unpatched Windows SMB flaw
+BleepingComputer | Research / advisory | 2026-12-24T10:50:25+00:00
+Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
+
 MongoDB warns of critical flaw enabling admin password resets
 BleepingComputer | Research / advisory | 2026-12-24T09:49:51+00:00
 MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
@@ -81,23 +99,23 @@ Casio confirmed that a data breach at its third-party service provider Yotpo exp
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
 
-Australian agencies pause online services over holidays to thwart hackers
-BleepingComputer | Research / advisory | 2026-12-23T20:19:22+00:00
-Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]
+CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+SecurityWeek | Research / advisory | 2026-12-24T12:34:14+00:00
+The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/
+https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
 
-W3C resets all account passwords after hackers breach its systems
-BleepingComputer | Research / advisory | 2026-12-23T18:33:14+00:00
-The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]
+Three Movable Type Vulnerabilities Exploited in Attacks
+SecurityWeek | Research / advisory | 2026-12-24T12:25:47+00:00
+The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
+https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
 
-DigiCert, Barnes & Noble sites compromised to steal credit cards
-BleepingComputer | Research / advisory | 2026-12-23T17:40:49+00:00
-Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]
+ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+SecurityWeek | Research / advisory | 2026-12-24T12:19:04+00:00
+A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
 
 Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal
 SecurityWeek | Research / advisory | 2026-12-24T08:59:53+00:00
@@ -111,71 +129,65 @@ Open source maintainers have patched roughly a quarter of the 85,000-plus report
 CVEs: Not stated in feed
 https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/
 
-AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe
-SecurityWeek | Research / advisory | 2026-12-23T13:49:52+00:00
-The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .
+SouthGobi Resources By the gentlemen
+RansomLook | Ransomware claim / observation | 2026-12-24T16:24:20+00:00
+southgobi.com Revenue $791.1 million SouthGobi Resources (HKEX: 1878, TSXV: SGQ), incorporated in British Columbia and headquartered, mines semi-soft coking coal at Ovoot Tolgoi in Mongolia's South Gobi, 45 km from the Ceke border crossing. Nine-month 2026 revenue rose 45% to $619.2m, with a Q3 operating profit of $47.9m and net profit of $19.7m on 3.27 Mt sold at $72.9 per tonne. The December 2026 technical report lifted proven and probable reserves 49% to 122.9 Mt, but the faster 22 Mt-a-year plan cuts mine life to 6.4 years, ending in 2032. The balance sheet shows a $208.3m asset deficiency and a $322.3m working-capital deficit, and management warns of material doubt over going concern, relying on coal prices and support from the largest shareholder's affiliate. Fund holds 23% and the $250m convertible debenture, whose interest deferral to August 2027 shareholders approved on 17 December 2026. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/
+https://www.ransomlook.io//group/the%20gentlemen
 
-Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk
-SecurityWeek | Research / advisory | 2026-12-23T11:49:58+00:00
-Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .
+R... By leakeddata
+RansomLook | Ransomware claim / observation | 2026-12-24T16:19:17+00:00
+To be announced... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/
+https://www.ransomlook.io//group/leakeddata
 
-Lancer Insurance By everest
-RansomLook | Ransomware claim / observation | 2026-12-24T04:19:25+00:00
-2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Access Health Louisiana By booba team
+RansomLook | Ransomware claim / observation | 2026-12-24T16:19:08+00:00
+Hospitals and Health Care Website: accesshealthla.org Stolen data: 95 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/everest
+https://www.ransomlook.io//group/booba%20team
 
-Department of Environmental Protection By everest
-RansomLook | Ransomware claim / observation | 2026-12-24T04:19:24+00:00
-3 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Los Angeles Homeless Services Authority By booba team
+RansomLook | Ransomware claim / observation | 2026-12-24T16:19:07+00:00
+Government Administration Website: lahsa.org Stolen data: 326 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/everest
+https://www.ransomlook.io//group/booba%20team
 
-CNC Catastrophe & National Claims By everest
-RansomLook | Ransomware claim / observation | 2026-12-24T03:18:42+00:00
-2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Eye Associates By booba team
+RansomLook | Ransomware claim / observation | 2026-12-24T16:19:06+00:00
+Hospitals and Health Care Website: eye-assoc.com Stolen data: 8 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/everest
+https://www.ransomlook.io//group/booba%20team
 
-COMPEX By everest
-RansomLook | Ransomware claim / observation | 2026-12-24T03:18:40+00:00
-2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Conduent Incorporated (Falcon)
+CTI.fyi | Ransomware claim / observation | 2026-12-24T18:06:31+00:00
+Threat Syndicate: Falcon Claimed Victim: Conduent Incorporated Date Discovered: 2026-12-24 18:06:31.734420 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#conduent-incorporated Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/everest
+https://cti.fyi/groups/Falcon.html
 
-MCMC By everest
-RansomLook | Ransomware claim / observation | 2026-12-24T03:18:39+00:00
-2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+DeQueen Public School (interlock)
+CTI.fyi | Ransomware claim / observation | 2026-12-24T18:05:59+00:00
+Threat Syndicate: interlock Claimed Victim: DeQueen Public School Date Discovered: 2026-12-24 18:05:59.187817 Post URL: http://ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/leaks.php#dequeen-public-school Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/everest
+https://cti.fyi/groups/interlock.html
 
-Emaar Properties P.J.S.C. www.emaar.ae (OBSOFT)
-CTI.fyi | Ransomware claim / observation | 2026-12-24T09:00:00+00:00
-Threat Syndicate: OBSOFT Claimed Victim: Emaar Properties P.J.S.C. www.emaar.ae Date Published: 2026-12-24 09:00:00 Date Updated (Revisited): 2026-12-24 09:06:49 Date Discovered: 2026-12-10 09:07:52.426040 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/njwhoeqjvklzqtfqbnkhkdxytmkmju Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Morgan Lewis (Paradox)
+CTI.fyi | Ransomware claim / observation | 2026-12-24T17:06:49+00:00
+Threat Syndicate: Paradox Claimed Victim: Morgan Lewis Date Discovered: 2026-12-24 17:06:49.857031 Post URL: http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/post/afj9dqgu Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/OBSOFT.html
+https://cti.fyi/groups/Paradox.html
 
-Swanson, Martin & Bell (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-24T09:00:00+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: Swanson, Martin & Bell Date Published: 2026-12-24 09:00:00 Date Discovered: 2026-12-14 21:08:34.798707 Post URL: https://2027-dataleaks.at/leak/smbtrials Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Navient (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-24T16:06:25+00:00
+Threat Syndicate: Redwire Claimed Victim: Navient Date Discovered: 2026-12-24 16:06:25.434485 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#navient Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/Redwire.html
 
-Company #10 (OBSOFT)
-CTI.fyi | Ransomware claim / observation | 2026-12-24T08:31:00+00:00
-Threat Syndicate: OBSOFT Claimed Victim: Company #10 Date Published: 2026-12-24 08:31:00 Date Discovered: 2026-12-24 09:06:49.545893 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/rckzuspeydzjmgpdhrdabwqthcoxii Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Intermountain Health (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-24T16:06:25+00:00
+Threat Syndicate: Redwire Claimed Victim: Intermountain Health Date Discovered: 2026-12-24 16:06:25.434485 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#intermountain-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/OBSOFT.html
-
-synlab.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-24T07:00:00+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: synlab.com Date Published: 2026-12-24 07:00:00 Date Updated (Revisited): 2026-12-24 10:07:44 Date Discovered: 2026-12-14 18:09:18.775676 Post URL: https://2027-dataleaks.at/leak/synlab Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/Redwire.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=4; shown=4; undated excluded=0
@@ -188,7 +200,7 @@ Unit 42: OK; recent=1; shown=1; undated excluded=0
 Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=7; shown=5; undated excluded=0
-SecurityWeek: OK; recent=4; shown=4; undated excluded=0
-RansomLook: OK; recent=50; shown=5; undated excluded=0
-CTI.fyi: OK; recent=4; shown=4; undated excluded=0
+BleepingComputer: OK; recent=6; shown=5; undated excluded=0
+SecurityWeek: OK; recent=5; shown=5; undated excluded=0
+RansomLook: OK; recent=43; shown=5; undated excluded=0
+CTI.fyi: OK; recent=8; shown=5; undated excluded=0
