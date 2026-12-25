@@ -1,101 +1,7 @@
 {
-  "generated": "2026-12-24T19:00:00.799920+00:00",
+  "generated": "2026-12-25T01:28:43.144244+00:00",
   "hours": 24,
   "items": [
-    {
-      "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
-      "date": "2026-12-23",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Quantum",
-        "Producto": "CatDV",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-26",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
-      "date": "2026-12-23",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Quantum",
-        "Producto": "CatDV",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-26",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
-      "date": "2026-12-23",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Six Apart",
-        "Producto": "Movable Type",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-26",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
-      "date": "2026-12-23",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Six Apart",
-        "Producto": "Movable Type",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-26",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-      "feed_id": "https://www.microsoft.com/en-us/security/blog/?p=151623",
-      "date": "Wed, 23 Dec 2026 22:22:29 +0000",
-      "detail": "In this article Inside the operations of an agentic attack The frustrated attackers and their AI agents The economics of Agentic Offensive Frameworks (AOFs) The agents were configured to save cost Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens Beyond the conversations: The data and evidence attackers left behind What these behind-the-scenes insights tell us about the evolution of agentic attacks How organizations can protect themselves against AI-powered attacks References In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories. We have identified hundreds of open attacker-controlled servers hosting AOFs. We examined their work files, configurations, and conversations with AI agents, giving a rare firsthand look at how attackers operate, what they\u2019re targeting, and how they\u2019re using AI. In one prominent case, we\u2019ve observed misalignment between a threat actor and their agent: Using CyberStrikeAI, the threat actor directed the agent to be \u201c100%\u201d certain they could quietly steal money from a target. After instructing the agent to steal the money, the agent reported that it had emptied a merchant\u2019s wallet. Then it asked whether to put the money back. The human operator\u2019s reply, translated from Chinese: \u201cReturn it first. Who told you to move it all at once? Couldn\u2019t you have tested with a small amount? The merchant is going to notice.\u201d \u201cI\u2019ve returned it.\" This exposes confusion between the agent and the human operator over what \u201c100% certainty\u201d means. For the human operator, they were talking about certainty. For the agent , it was about whether or not it could steal the entire balance. In another prominent case, we estimate that an attacker, using CyberStrikeAI, incurred just $30 in inference costs over five days while targeting financial institutions around the world. When attacks are this inexpensive, attackers can scale up and afford to fail repeatedly. Defenders, meanwhile, have to cover every asset, identity, and alert. Matching security tasks to the right models can help defenders scale their operations while managing costs. Across the conversations, configurations, and working files we analyzed, four patterns emerged: Agent coordination and autonomy: Attackers delegate tasks and operational decisions to teams of AI agents. Misalignment between attackers and agents: AI agents can misunderstand instructions, fabricate results, and fail to deliver the outcomes their operators expect. Cost efficiency: Attackers deliberately manage token consumption and model usage to reduce the cost of their operations. Exposed infrastructure and data: The material attackers and their agents leave behind provides insight into their objectives, operations, and potential impact. As Satya Nadella noted this week , AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do. In the rest of this blog, we examine the interactions between attackers and their agents to better understand their objectives, decision-making, and the economics of their operations. Inside the operations of an agentic attack Conversations recovered from hundreds of exposed attacker-controlled servers reveal how operators assign objectives, how agents coordinated their work, and how decisions were made throughout an operation. How attackers coordinate teams of AI agents In one DeepSeek Harness (DSH) session, the recovered logs show a back and forth between the human operator and the agents, with agents taking significant independent action. The attacker was attempting to break into and escalate privileges on what the agents described as a grey market platform offering services such as completing online coursework and ghost-writing academic papers for students. Translated from Chinese, the motive read in part: \u201cThe ultimate goal is to obtain the highest level of administrator privileges on the system\u2026\u201d Within this deployment, one AI agent acted as the coordinator, assigning tasks to 14 other AI agents it called \u201cworkers,\u201d and reviewed their findings. The human operator set timeframes for the agents, such as in one instance where they asked the agents to: \u201cWrap up after two o\u2019clock.\u201d The human operator set the timeframe for activity, while the AI agents coordinated and planned. Over the course of 33 minutes, the conversation consisted of 20 messages between the agents, with one labeled \u201cuser.\u201d Subsequently, the agent stopped assigning new tasks and issued a report. Approximately nine minutes later, it revised the report to incorporate additional findings received from another worker agent. While the operator had specified when to wrap up the assignment, the AI coordinator decided which activities to discontinue and when to revise its conclusions, without receiving any further instructions from the operator during that period. The frustrated attackers and their AI agents The recovered conversations provide a closer look at what happens when human operators and AI agents pursue their objectives. \u201cI need you to get the actual balance I can steal.\u201d Confusion abounds, even between agents and humans. In one CyberStrikeAI instance, the operator directed the system to steal funds from five different merchants. When the agent encountered difficulties accessing the target platform\u2019s production backend, the attacker instructed it to build a simulation. The agent created a local replica of the platform and populated it with fictitious merchant accounts and balances to demonstrate the transfer of funds. The human operator described the environment as \u201ctest\u201d yet questioned the authenticity of the merchant account balances provided by the AI agent. The AI agent acknowledged: \u201cIt\u2019s all example data I made up.\u201d The human operator\u2019s response revealed the financial motive behind the original request: \u201cI need you to get the actual balance I can steal. Why are you giving me something fake?\u201d \u201cDoes it actually work or not?\u201d In a separate project on the same CyberStrikeAI instance, the human operator wanted confirmation that funds transferred from one account had actually reached the intended recipient. \u201c Check whether the money actually arrived.\u201d As the conversation progressed, the human operator grew increasingly impatient with the AI agent\u2019s explanations, demanding a definitive answer: Give me a definite time. When will the money actually arrive?\u201d After further exchanges about the payment service\u2019s capabilities, the human operator questioned whether the agents had successfully demonstrated what they were claiming. \u201cYou\u2019ve been at this for ages. Does it actually work or not? \u2026 Test it yourselves first and then report back to me.\u201d Several hours later, another message from the human operator indicated that the expected outcome had still not materialized: \u201cThe money still hasn\u2019t actually arrived.\u201d Nearly two days after the initial request, the human operator challenged the consistency of the agents\u2019 responses: Keep digging. Every time you talk about an instant transfer, you give me a different answer.\u201d The AI agent eventually acknowledged that its estimates were based on the payment service\u2019s documented behavior and its own interpretation of the underlying mechanism, rather than actual measurements of how long the funds took to arrive. The independent decisions of the agents Returning to the DeepSeek Harness session described above, we also observed the coordinator agent making decisions independently of the human operator and its worker agents. When agents encountered delays, even between each other, they would quickly attempt to circumvent them. For example, one of the worker agents asked whether it should continue brute forcing administrator access. Approximately 15 seconds later, the coordinator agent decided to discontinue that line of work, stating: \u201cI\u2019ll decide for myself this time. I won\u2019t wait for your confirmation,\u201d While documenting its thought process as: \u201cthis would damage the IP reputation with Cloudflare and bring down the other ongoing tasks on the same site along with it. None of the 100 attempts succeeded, indicating that [\u2026] does not use a weak password scheme.\u201d The economics of Agentic Offensive Frameworks (AOFs) Agentic attacks are cheap to run, and not only because the models are cheap. The operators we observed kept costs down on purpose. They used low-cost \u201cflash\u201d models, relied heavily on cached context, switched between model providers, and told their agents to save tokens. On one server, CyberStrikeAI\u2019s built-in usage statistics show how far that goes: a single installation made more than 17,000 model calls to generate 360+ replies in just under five days, for an estimated inference cost of about $30. The sections below explain what drove that cost down. The agents were configured to save cost We found that, to help manage costs, the coordinator agent is given instructions to reduce unnecessary communication with the human operator. Translated from Chinese, the agent\u2019s instruction specified: \u201cWhen to speak to the user (strict token-saving requirement):\u201d \u201cIs there anything new in this round that the user doesn\u2019t already know and that is worth knowing?\u201d \u201cOnly proactively send messages in the following situations. At all other times, do not output reports. Repeating progress updates every round wastes a large number of tokens.\u201d The configuration even specified how to handle uncertainty about whether an update was necessary: \u201cIf you\u2019re unsure whether something is new, assume the user already knows it. Say nothing.\u201d These restrictions did not apply to explicit requests for progress updates or reports, which the coordinator was expected to provide to the operator in full. One such request appeared later in the same session: \u201cWrite a detailed summary report and give me a download link\u2026\u201d In the absence of anything new to report, the coordinator was instructed to continue delegating tasks silently. This led to long periods of inactivity in the conversation with the operator, despite activity continuing in the background. Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens CyberStrikeAI\u2019s built-in usage statistics showed how the above-mentioned operators kept costs down on purpose. We\u2019ve identified that two models were used over a five-day period: deepseek-flash and deepseek-v4.1-flash-1017-uncensored. Nearly 1.6 billion tokens were consumed over the period, the formerly mentioned model accounted for 62% and the latter for 38%. Despite this volume, we estimate the cost of inference was just $30 over five days, targeting 25 distinct hostnames belonging to financial institutions across the globe. A significant factor was caching. Nearly 95% of the input tokens were cached, accounting for just $5 of the estimated cost. Beyond the conversations: The data and evidence attackers left behind How attackers inadvertently exposed the financial data they stole On one of the servers hosting ARTEX, we discovered thousands of items containing personally identifiable information (PII). The records include passports, bank statements and documents collected as part of know-your-customer (KYC) verification processes. We assess that the material originated from financial institutions in Western countries. The attackers\u2019 own documentation also provided insight into the scale of data exfiltration. One recovered ARTEX task summary, which we believe is just for one of the targeted financial institutions, described an export of approximately 19.25 million records from six tables in a production database, reportedly exfiltrated in just nine minutes. Figure 1. Breakdown of the four largest tables in the reported database export. Figures represent database records, not unique individuals. The agent reported (and we confirmed) that the information extracted included: Customer information: Names, email addresses, phone numbers, dates of birth, residential addresses, KYC status and risk ratings. Beneficiary information: Names, contact details, countries of residence and relationships with customers. Bank account information: Bank names, account numbers, branch details, IBANs and SWIFT/BIC codes. Identity verification information: Document types, document numbers, issuing countries, expiration dates and verification outcomes. Of particular concern, more than six million customer records were marked as having completed identity verification. The export also contained approximately 250,000 customer document records, although the presence of these records alone does not establish that every associated document was downloaded. By leaving stolen information on publicly accessible infrastructure, the attackers created a second point of exposure, making sensitive financial and identity documents available to third parties entirely unrelated to the original intrusion. For this particular case with clear personal data and financial information illegally acquired and left exposed by this specific ARTEX instance, Microsoft Digital Crimes Unit referred the situation to the appropriate law enforcement to take action. Extortion and surveillance files on an ARTEX server In one instance, we came across evidence of extortion: on a server running ARTEX and another agentic framework, we found a message inserted into a victim\u2019s PostgreSQL database that read: \"All your data was backed up by us.\" It went on to threaten public disclosure and deletion of the data within 48 hours unless a ransom was paid in Bitcoin. The second record provided instructions for contacting the attackers after payment to obtain a download link for the stolen data. We also found a recovery page referenced in the ransom demand, which contained an additional warning: \u201cAfter 72 hours, we cannot guarantee that we will be able to send the data to you.\u201d From WeChat to webcams: Inside the recovered AI-generated scripts On the same server, we discovered a separate collection of about 30 scripts, several of which were focused on monitoring users\u2019 private communications and activities on their devices. Figure 2. Evidence recovered from a single server included a ransom demand and various surveillance tools. Accessing private communications One Python script described read-only access to a locally stored WeChat database. A separate PowerShell script focused on images exchanged through WeChat, and the comments provide some insight into its intended behaviour. Translated from Chinese, they read: \u201cAutomatically click within the WeChat message area to open images at full size.\u201d, \u201cOnly click in the message area. Leave the input box and Send button alone.\u201d We don\u2019t know how these local scripts were supposed to be used and delivered to victims, it\u2019s unclear if the actor had full access to compromised devices with WeChat installed or planned to use a WeChat vulnerability or phishing message. Extending surveillance beyond the messaging application Other scripts contained references to capturing screenshots, identifying audio devices and retrieving camera frames. Collectively, these files imply an interest in three distinct categories of information: private communications stored on the device, information displayed on its screen and potentially the physical environment surrounding it. What these behind-the-scenes insights tell us about the evolution of agentic attacks Perhaps the most significant advantage AI offers threat actors is the ability to scale their operations without a corresponding increase in human effort. The relatively low cost of model inference, combined with the ability to delegate tasks, run particular models without safeguards (or bypass safeguards), share findings and resume previous assignments, makes sustained operations increasingly economical. What stood out in our investigations was the extent to which threat actors are willing to delegate decision-making to AI agents. Agents are given the freedom to exercise considerable judgement in pursuing their assignments, yet the attackers remain particularly selective about what constituted a successful outcome. This division of labour allows threat actors to derive substantial operational value from AI agents without requiring them to be fully autonomous or consistently reliable; however, one present challenge that threat actors face is the misalignment between what the operators actual objectives are and what the AI agent considers as \u201cachieving the objective.\u201d As threat actors increasingly delegate operational decisions to AI, defenders need to pay close attention to how legitimate access is exercised across their environments. A compromised application can retain its identity, permissions and trusted network relationships while operating towards an entirely different objective. The application may still be doing everything it was authorized to do, but instead, on behalf of an attacker. How organizations can protect themselves against AI-powered attacks Many of the attackers we observed used teams of AI agents that shared findings, adapted their tactics, and made decisions without constant human intervention. As AI enables attackers to pursue more targets at lower cost, security teams need to continuously identify weaknesses, strengthen protections, and detect and disrupt attacks faster. Reduce exposure and limit access. Use attack path analysis in Microsoft Security Exposure Management to identify how internet-facing applications could provide access to sensitive data and reduce excessive permissions. Monitor unusual activity. Investigate unexpected behavior, such as an application suddenly retrieving millions of customer records, alongside related identity, endpoint, and cloud activity by using Microsoft Defender XDR . Use Microsoft Perception to strengthen defenses and accelerate response at machine speed. Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for evidence of compromise, and take targeted remediation actions to remove persistent attacker access. Enable automatic triage and investigation to scope compromise and accelerate response, while retaining human control over critical decisions. Disrupt attacks before they spread. Use automatic attack disruption in Microsoft Defender , which is on by default, and address compromised identities and applications that attackers could use to maintain access. For comprehensive guidance on defending against ARTEX and other AI-powered attacks, see Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX . To integrate agentic security into daily security operations, establish approval controls, and measure security outcomes, explore the Microsoft Perception Operations Guide . References Security for the agentic era, powered by Microsoft Perception . Microsoft (accessed 2026-12-22) Defending against ARTEX with Microsoft Perception . Microsoft (accessed 2026-12-22) Work with playbooks in Perception . Microsoft Learn (accessed 2026-12-22) Microsoft Perception agentic system (red, blue, and green team agents) . Microsoft (accessed 2026-12-22) Microsoft Perception Operations Guide . Microsoft Learn (accessed 2026-12-22) Triage alert and Investigate attack playbooks (alert-led operations) . Microsoft Learn (accessed 2026-12-22) Protect against a threat playbook (threat-led operations) . Microsoft Learn (accessed 2026-12-22) Hunt for threats playbook (hunt validation-led operations) . Microsoft Learn (accessed 2026-12-22) Posture Prioritization Agent . Microsoft Learn (accessed 2026-12-22) Web app pen test agent . Microsoft Learn (accessed 2026-12-22) Storm-0940 uses ARTEX agentic AI in ConnectWise supply chain compromise . Microsoft (accessed 2026-12-22) Threat actors use AI-assisted framework to target Linux systems (CyberStrikeAI) . Microsoft (accessed 2026-12-22) DeepSeek V4.1 Flash pricing . Alibaba Cloud Model Studio (accessed 2026-12-22) Learn more For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog . To get notified about new publications and to join discussions on social media, follow us on LinkedIn , X (formerly Twitter) , and Bluesky . To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast . Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization. Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender Learn more about securing Copilot Studio agents with Microsoft Defender Evaluate your AI readiness with our latest Zero Trust for AI workshop . Microsoft 365 Copilot AI security documentation How Microsoft discovers and mitigates evolving attacks against AI guardrails Prompt injection protection in Microsoft Defender for Office 365 \u2013 official documentation of the prompt injection protection in Microsoft Defender for Office 365. How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog \u2013 a related example of an AI-era technique observed in email traffic Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog \u2013 feature announcement introducing prompt injection protection in Microsoft Defender for Office 365. The post Behind the prompts: What agentic attackers\u2019 own conversations reveal appeared first on Microsoft Security Blog .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "Microsoft Security",
-      "published": "2026-12-23T22:22:29+00:00"
-    },
-    {
-      "title": "2026 Wrapped: Unit 42 Insights Edition",
-      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
-      "feed_id": "https://unit42.paloaltonetworks.com/?p=192679",
-      "date": "Wed, 23 Dec 2026 23:00:36 +0000",
-      "detail": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "Unit 42",
-      "published": "2026-12-23T23:00:36+00:00"
-    },
     {
       "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
       "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
@@ -106,6 +12,17 @@
       "kind": "Research / advisory",
       "source": "Securelist",
       "published": "2026-12-24T08:00:08+00:00"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "detail": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T20:35:45+00:00"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -150,17 +67,6 @@
       "kind": "Research / advisory",
       "source": "BleepingComputer",
       "published": "2026-12-24T09:49:51+00:00"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "date": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "detail": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T20:56:29+00:00"
     },
     {
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -218,59 +124,103 @@
       "published": "2026-12-24T06:29:15+00:00"
     },
     {
-      "title": "SouthGobi Resources By the gentlemen",
-      "url": "https://www.ransomlook.io//group/the%20gentlemen",
-      "feed_id": "0a952575b48024fbe6d4d51dcedf3811cdb4302cdf92a46e443b9f1a2a9dd935",
-      "date": "Thu, 24 Dec 2026 16:24:20 GMT",
-      "detail": "southgobi.com Revenue $791.1 million SouthGobi Resources (HKEX: 1878, TSXV: SGQ), incorporated in British Columbia and headquartered, mines semi-soft coking coal at Ovoot Tolgoi in Mongolia's South Gobi, 45 km from the Ceke border crossing. Nine-month 2026 revenue rose 45% to $619.2m, with a Q3 operating profit of $47.9m and net profit of $19.7m on 3.27 Mt sold at $72.9 per tonne. The December 2026 technical report lifted proven and probable reserves 49% to 122.9 Mt, but the faster 22 Mt-a-year plan cuts mine life to 6.4 years, ending in 2032. The balance sheet shows a $208.3m asset deficiency and a $322.3m working-capital deficit, and management warns of material doubt over going concern, relying on coal prices and support from the largest shareholder's affiliate. Fund holds 23% and the $250m convertible debenture, whose interest deferral to August 2027 shareholders approved on 17 December 2026. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Little Otter Health By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "e1e1128c8881577789a08ac8b7c4973a7c98bfa50cd62e1e3604ecd4fd8a63a4",
+      "date": "Fri, 25 Dec 2026 01:19:56 GMT",
+      "detail": "Little Otter Health is a US pediatric mental-health practice providing virtual care for children and families (littleotterhealth.com) Today, we are leaking the following data: 160,788 patient records covering the complete child and family client base, with children's names, dates of birth, and family caregiver details Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T16:24:20+00:00"
+      "published": "2026-12-25T01:19:56+00:00"
     },
     {
-      "title": "R... By leakeddata",
-      "url": "https://www.ransomlook.io//group/leakeddata",
-      "feed_id": "86a4d93b715fa008ea29c4c6fd38a5964d5a3ada899ccd9a7dfef2de22b8bfe9",
-      "date": "Thu, 24 Dec 2026 16:19:17 GMT",
-      "detail": "To be announced... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Wellthy By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "e4c4b37393d313b321570c2c6c0008cd6c728019a6be568988fcc83dcdd80cbe",
+      "date": "Fri, 25 Dec 2026 01:19:55 GMT",
+      "detail": "Wellthy is a US care-coordination platform providing caregiving support services to employees of major companies (wellthy.com) Today, we are leaking the following data: 238,244 member records with member names, email addresses, and where provided, phone numbers \u2014 the complete member directory of individuals using the caregiving support services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T16:19:17+00:00"
+      "published": "2026-12-25T01:19:55+00:00"
     },
     {
-      "title": "Access Health Louisiana By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "de99ba3a4dde7e788b802370b125a8048bf724d4cb469c5374eef41868601b45",
-      "date": "Thu, 24 Dec 2026 16:19:08 GMT",
-      "detail": "Hospitals and Health Care Website: accesshealthla.org Stolen data: 95 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Aster DM Healthcare By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "025226a89dc349f15e6563a4cf3c331ee142c41acb7558ac794bce04b7018076",
+      "date": "Fri, 25 Dec 2026 01:19:54 GMT",
+      "detail": "Aster DM Healthcare is one of the largest and most trusted private hospital groups in Asia and the Gulf (asterdmhealthcare.com, $496M revenue) Today, we are leaking the following data (305 MB compressed, 6.1 GB uncompressed): 7,330,671 patient records for 825,360 unique patients from the hospital information systems across their UAE facilities, with names, dates of birth, nationalities, mobile numbers, email addresses, home addresses and Emirates ID references, together with clinical data covering lab results, vital signs, diagnoses, prescriptions, vaccinations, doctors' progress notes, billing records, and full patient encounter histories Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T16:19:08+00:00"
+      "published": "2026-12-25T01:19:54+00:00"
     },
     {
-      "title": "Los Angeles Homeless Services Authority By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "70aabf60f2b7d6b91b87ae2a46a41a55e8eed19e71a697c1fd9574e156f6a2af",
-      "date": "Thu, 24 Dec 2026 16:19:07 GMT",
-      "detail": "Government Administration Website: lahsa.org Stolen data: 326 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Freedom Mortgage By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "7d40429bee0bd178bd2f4618e80c140ee73b2c896aaac15cf772aff1b3e2a66d",
+      "date": "Fri, 25 Dec 2026 01:19:53 GMT",
+      "detail": "Freedom Mortgage is one of the largest mortgage lenders in the United States (freedommortgage.com) Today, we are leaking the following data: 54,312 borrowers with names, email addresses, loan amounts, loan numbers, home values, down payments, credit details, and property information from every state's application forms Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T16:19:07+00:00"
+      "published": "2026-12-25T01:19:53+00:00"
     },
     {
-      "title": "Eye Associates By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "c737743c5ceac5079b601f31c1118a9577ac74fe8d559d22185aaa0a7670d5d8",
-      "date": "Thu, 24 Dec 2026 16:19:06 GMT",
-      "detail": "Hospitals and Health Care Website: eye-assoc.com Stolen data: 8 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Saia By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "6aa2b879fec57362bae8c9b407b3fbfe70fea2b15cb0e553851ccb19f4552081",
+      "date": "Fri, 25 Dec 2026 01:19:52 GMT",
+      "detail": "Saia is a major US less-than-truckload freight carrier (saia.com, $3.23B revenue) Today, we are leaking the following data (447 MB compressed): 201,000 cargo claim records with claimant and customer names, pay-to addresses, claim amounts, adjusters, and shipper and consignee details 7,088 shipment records 2,023 bill of lading documents Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-24T16:19:06+00:00"
+      "published": "2026-12-25T01:19:52+00:00"
+    },
+    {
+      "title": "AAR CORP (Falcon)",
+      "url": "https://cti.fyi/groups/Falcon.html",
+      "feed_id": "fc98a46ce2c597bd801d7e49f750b66b",
+      "date": "Fri, 25 Dec 2026 00:04:26 +0000",
+      "detail": "Threat Syndicate: Falcon Claimed Victim: AAR CORP Date Discovered: 2026-12-25 00:04:26.929647 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#aar-corp Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T00:04:26+00:00"
+    },
+    {
+      "title": "Jakacki Bag & Barrel, Inc (EndZone)",
+      "url": "https://cti.fyi/groups/EndZone.html",
+      "feed_id": "f89575201636ce373d7797becb25bcde",
+      "date": "Fri, 25 Dec 2026 00:00:00 +0000",
+      "detail": "Threat Syndicate: EndZone Claimed Victim: Jakacki Bag & Barrel, Inc Date Published: 2026-12-25 00:00:00 Date Discovered: 2026-12-15 03:06:08.546950 Post URL: http://endzonezgz3sqzmtqg4acp4z7ao7xc6vunfhezjsnfqrm2ksudsredyd.onion/#jakacki-sample Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "title": "Fabtek Aero (EndZone)",
+      "url": "https://cti.fyi/groups/EndZone.html",
+      "feed_id": "fc5aad48f9a4945a44dc6e419e61fe4e",
+      "date": "Fri, 25 Dec 2026 00:00:00 +0000",
+      "detail": "Threat Syndicate: EndZone Claimed Victim: Fabtek Aero Date Published: 2026-12-25 00:00:00 Date Discovered: 2026-12-15 03:06:08.546950 Post URL: http://endzonezgz3sqzmtqg4acp4z7ao7xc6vunfhezjsnfqrm2ksudsredyd.onion/#fabtek-sample Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "title": "Company details (gunra)",
+      "url": "https://cti.fyi/groups/gunra.html",
+      "feed_id": "ed8ccdb057511e137482151099a14e4e",
+      "date": "Thu, 24 Dec 2026 23:08:03 +0000",
+      "detail": "Threat Syndicate: gunra Claimed Victim: Company details Date Discovered: 2026-12-24 23:08:03.141778 Post URL: http://www.lgiil72vkmdtbc3qv4tyq6wedyjxqr2qd4ze7xl2cxgerdnymxj7soqd.onion/company/uxtAGev32CtG7xzfUtleC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-24T23:08:03+00:00"
     },
     {
       "title": "Conduent Incorporated (Falcon)",
@@ -282,58 +232,14 @@
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
       "published": "2026-12-24T18:06:31+00:00"
-    },
-    {
-      "title": "DeQueen Public School (interlock)",
-      "url": "https://cti.fyi/groups/interlock.html",
-      "feed_id": "0d09791a973ade051c97372f4a0d9e64",
-      "date": "Thu, 24 Dec 2026 18:05:59 +0000",
-      "detail": "Threat Syndicate: interlock Claimed Victim: DeQueen Public School Date Discovered: 2026-12-24 18:05:59.187817 Post URL: http://ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/leaks.php#dequeen-public-school Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-24T18:05:59+00:00"
-    },
-    {
-      "title": "Morgan Lewis (Paradox)",
-      "url": "https://cti.fyi/groups/Paradox.html",
-      "feed_id": "d365a5dcdba4e18a29ee2a2377690365",
-      "date": "Thu, 24 Dec 2026 17:06:49 +0000",
-      "detail": "Threat Syndicate: Paradox Claimed Victim: Morgan Lewis Date Discovered: 2026-12-24 17:06:49.857031 Post URL: http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/post/afj9dqgu Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-24T17:06:49+00:00"
-    },
-    {
-      "title": "Navient (Redwire)",
-      "url": "https://cti.fyi/groups/Redwire.html",
-      "feed_id": "1b54b854bb40dde78db877f645954fe4",
-      "date": "Thu, 24 Dec 2026 16:06:25 +0000",
-      "detail": "Threat Syndicate: Redwire Claimed Victim: Navient Date Discovered: 2026-12-24 16:06:25.434485 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#navient Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-24T16:06:25+00:00"
-    },
-    {
-      "title": "Intermountain Health (Redwire)",
-      "url": "https://cti.fyi/groups/Redwire.html",
-      "feed_id": "f7438b052216d811babc1d6e86305c25",
-      "date": "Thu, 24 Dec 2026 16:06:25 +0000",
-      "detail": "Threat Syndicate: Redwire Claimed Victim: Intermountain Health Date Discovered: 2026-12-24 16:06:25.434485 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#intermountain-health Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-24T16:06:25+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 4,
-      "shown": 4,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -360,8 +266,8 @@
     {
       "source": "Microsoft Security",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -374,8 +280,8 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -402,7 +308,7 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 6,
+      "recent": 5,
       "shown": 5,
       "undated": 0
     },
@@ -416,14 +322,14 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 43,
+      "recent": 48,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 8,
+      "recent": 12,
       "shown": 5,
       "undated": 0
     }
