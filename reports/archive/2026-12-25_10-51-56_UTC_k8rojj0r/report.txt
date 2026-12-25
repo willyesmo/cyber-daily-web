@@ -1,0 +1,122 @@
+CYBER DAILY — 2026-12-25 10:51 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+17 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Wireshark's Distribution Feature, (Fri, Dec 25th)
+SANS Internet Storm Center | Research / advisory | 2026-12-25T10:15:10+00:00
+Wireshark has a new, nifty feature: distribution statistics.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33654
+
+Singapore healthcare data breach impacts 1.1 million people
+BleepingComputer | Research / advisory | 2026-12-24T20:35:45+00:00
+Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+
+KFC Japan warns of data breach affecting up to 17.45 million customers
+BleepingComputer | Research / advisory | 2026-12-24T14:00:43+00:00
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+
+PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+BleepingComputer | Research / advisory | 2026-12-24T13:02:50+00:00
+Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+
+CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+SecurityWeek | Research / advisory | 2026-12-24T12:34:14+00:00
+The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+
+Three Movable Type Vulnerabilities Exploited in Attacks
+SecurityWeek | Research / advisory | 2026-12-24T12:25:47+00:00
+The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+
+ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+SecurityWeek | Research / advisory | 2026-12-24T12:19:04+00:00
+A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+
+Comcast - Sample By the cabal
+RansomLook | Ransomware claim / observation | 2026-12-25T09:19:18+00:00
+Pending Size: 422.1 MB Date: 25·XII·2026 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/the%20cabal
+
+DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad By rhysida
+RansomLook | Ransomware claim / observation | 2026-12-25T09:19:16+00:00
+DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad www.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel Ltd in Arad, a 100-room hotel with about 40 employees at 38 Yehuda Street.In November 2026 a complete copy of the group's file servers, hotel scan archive, hotel management system and database servers was taken: 181,446 files, 140.6 GB, documents dated 1989 to 2026. Folder structure, file names and dates are preserved.By type: 31,327 JPG images (21.0 GB), 18,225 Word documents, 16,632 PDF files (13.9 GB), 7,332 DOCX files, 6,617 PNG images, 3,224 AutoCAD drawings, 3,047 XLS and 2,631 XLSX spreadsheets, 1,876 DBS and 1,665 DB database files (29.8 GB), 541 video files (12.1 GB), 1,473 ZIP archives (4.5 GB) and 9 Outlook PST archives (4.9 GB).By category: the DOMAR file server holds the records of the construction and development group: incorporation documents, leases, agreements, court settlements, invoices, payroll slips, insurance policies, project files, building plans and site photographs. The Inbar Hotel archive holds 1,073 scanned documents, including rooming lists, guest-in-house reports, invoices, price lists, quotations, event orders, confirmations and the hotel's business licence. The copy also includes the Silverbyte Optima hotel management system and SQL Server databases (INBAR08, inbar12, inbar2012, inbar2013, inbardemo, Wizcomp).By source: the DOMAR file server (156,841 files, 94.5 GB); the Inbar Hotel file server (15,409 files, 11.8 GB) with the guest scan archive and the Silverbyte system; and the database server (9,196 files, 34.4 GB) with the hotel databases and old archives.The archive is published as one lot: the DOMAR file server, the Inbar Hotel scan archive, the hotel management system and the databases, no parts. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+Mantina Quarries and Mantina Concrete By inc ransom
+RansomLook | Ransomware claim / observation | 2026-12-25T09:18:53+00:00
+Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/inc%20ransom
+
+L** T**** L************** By doommageddon
+RansomLook | Ransomware claim / observation | 2026-12-25T09:18:50+00:00
+upcoming | — | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/doommageddon
+
+NEW ANNOUNCEMENT By doommageddon
+RansomLook | Ransomware claim / observation | 2026-12-25T09:18:49+00:00
+upcoming | — | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/doommageddon
+
+Cardialysis B.V. (incransom)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T09:00:00+00:00
+Threat Syndicate: incransom Claimed Victim: Cardialysis B.V. Date Published: 2026-12-25 09:00:00 Date Updated (Revisited): 2026-12-25 09:07:06 Date Discovered: 2026-12-09 06:04:47.994227 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=0589c4b5-51a7-43ef-b64a-a476b4bba037 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/incransom.html
+
+NEW ANNOUNCEMENT (Doommageddon)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T08:06:37+00:00
+Threat Syndicate: Doommageddon Claimed Victim: NEW ANNOUNCEMENT Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/new-announcement Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Doommageddon.html
+
+L** T**** L************** (Doommageddon)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T08:06:37+00:00
+Threat Syndicate: Doommageddon Claimed Victim: L** T**** L************** Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/l-t-l Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Doommageddon.html
+
+DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T08:03:25+00:00
+Threat Syndicate: rhysida Claimed Victim: DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad Date Discovered: 2026-12-25 08:03:25.362285 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#domar-construction-development-ltd-and-inbar-hotel-yehud-and Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/rhysida.html
+
+Mantina Quarries and Mantina Concrete (incransom)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T07:14:00+00:00
+Threat Syndicate: incransom Claimed Victim: Mantina Quarries and Mantina Concrete Date Published: 2026-12-25 07:14:00 Date Discovered: 2026-12-25 09:06:57.743555 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=bd9ef9fc-3f90-4361-8c6b-5c7aad600fdc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/incransom.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=3; shown=3; undated excluded=0
+SecurityWeek: OK; recent=3; shown=3; undated excluded=0
+RansomLook: OK; recent=40; shown=5; undated excluded=0
+CTI.fyi: OK; recent=13; shown=5; undated excluded=0

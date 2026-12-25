@@ -1,0 +1,293 @@
+{
+  "generated": "2026-12-25T10:51:56.383297+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "feed_id": "https://isc.sans.edu/diary/rss/33654",
+      "date": "Fri, 25 Dec 2026 10:15:10 GMT",
+      "detail": "Wireshark has a new, nifty feature: distribution statistics.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-25T10:15:10+00:00"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "detail": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T20:35:45+00:00"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "detail": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T14:00:43+00:00"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "detail": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T13:02:50+00:00"
+    },
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "feed_id": "https://www.securityweek.com/?p=51715",
+      "date": "Thu, 24 Dec 2026 12:34:14 +0000",
+      "detail": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-24T12:34:14+00:00"
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "feed_id": "https://www.securityweek.com/?p=51713",
+      "date": "Thu, 24 Dec 2026 12:25:47 +0000",
+      "detail": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-24T12:25:47+00:00"
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "feed_id": "https://www.securityweek.com/?p=51711",
+      "date": "Thu, 24 Dec 2026 12:19:04 +0000",
+      "detail": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-24T12:19:04+00:00"
+    },
+    {
+      "title": "Comcast - Sample By the cabal",
+      "url": "https://www.ransomlook.io//group/the%20cabal",
+      "feed_id": "75bbb09058ba4fabe29db7a435ade93cdea911e6cda51b35f00317fd9a3ad7f7",
+      "date": "Fri, 25 Dec 2026 09:19:18 GMT",
+      "detail": "Pending Size: 422.1 MB Date: 25\u00b7XII\u00b72026 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-25T09:19:18+00:00"
+    },
+    {
+      "title": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "ac404b50028c8baf31cfff96d53954c9ee579fa1dd65142ba4ae4ac5d9cbd414",
+      "date": "Fri, 25 Dec 2026 09:19:16 GMT",
+      "detail": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad www.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel Ltd in Arad, a 100-room hotel with about 40 employees at 38 Yehuda Street.In November 2026 a complete copy of the group's file servers, hotel scan archive, hotel management system and database servers was taken: 181,446 files, 140.6 GB, documents dated 1989 to 2026. Folder structure, file names and dates are preserved.By type: 31,327 JPG images (21.0 GB), 18,225 Word documents, 16,632 PDF files (13.9 GB), 7,332 DOCX files, 6,617 PNG images, 3,224 AutoCAD drawings, 3,047 XLS and 2,631 XLSX spreadsheets, 1,876 DBS and 1,665 DB database files (29.8 GB), 541 video files (12.1 GB), 1,473 ZIP archives (4.5 GB) and 9 Outlook PST archives (4.9 GB).By category: the DOMAR file server holds the records of the construction and development group: incorporation documents, leases, agreements, court settlements, invoices, payroll slips, insurance policies, project files, building plans and site photographs. The Inbar Hotel archive holds 1,073 scanned documents, including rooming lists, guest-in-house reports, invoices, price lists, quotations, event orders, confirmations and the hotel's business licence. The copy also includes the Silverbyte Optima hotel management system and SQL Server databases (INBAR08, inbar12, inbar2012, inbar2013, inbardemo, Wizcomp).By source: the DOMAR file server (156,841 files, 94.5 GB); the Inbar Hotel file server (15,409 files, 11.8 GB) with the guest scan archive and the Silverbyte system; and the database server (9,196 files, 34.4 GB) with the hotel databases and old archives.The archive is published as one lot: the DOMAR file server, the Inbar Hotel scan archive, the hotel management system and the databases, no parts. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-25T09:19:16+00:00"
+    },
+    {
+      "title": "Mantina Quarries and Mantina Concrete By inc ransom",
+      "url": "https://www.ransomlook.io//group/inc%20ransom",
+      "feed_id": "c29414d5c381990b2fc271f4ee0f92fa945eca4b36325dfc29747684d2b0bc2f",
+      "date": "Fri, 25 Dec 2026 09:18:53 GMT",
+      "detail": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-25T09:18:53+00:00"
+    },
+    {
+      "title": "L** T**** L************** By doommageddon",
+      "url": "https://www.ransomlook.io//group/doommageddon",
+      "feed_id": "1769cb4360de92ef2f7a0a03fdbb6a4c863beaff38bed1c6f75f54f44a67ab38",
+      "date": "Fri, 25 Dec 2026 09:18:50 GMT",
+      "detail": "upcoming | \u2014 | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-25T09:18:50+00:00"
+    },
+    {
+      "title": "NEW ANNOUNCEMENT By doommageddon",
+      "url": "https://www.ransomlook.io//group/doommageddon",
+      "feed_id": "227a36882979a64510e928198dc137f82518c984ddf12896dfe4f6976701a971",
+      "date": "Fri, 25 Dec 2026 09:18:49 GMT",
+      "detail": "upcoming | \u2014 | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-25T09:18:49+00:00"
+    },
+    {
+      "title": "Cardialysis B.V. (incransom)",
+      "url": "https://cti.fyi/groups/incransom.html",
+      "feed_id": "7a4eb2efaa6a9df70cd720e70718cce0",
+      "date": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "detail": "Threat Syndicate: incransom Claimed Victim: Cardialysis B.V. Date Published: 2026-12-25 09:00:00 Date Updated (Revisited): 2026-12-25 09:07:06 Date Discovered: 2026-12-09 06:04:47.994227 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=0589c4b5-51a7-43ef-b64a-a476b4bba037 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "title": "NEW ANNOUNCEMENT (Doommageddon)",
+      "url": "https://cti.fyi/groups/Doommageddon.html",
+      "feed_id": "2db603243de2dc969aca301471be3ce1",
+      "date": "Fri, 25 Dec 2026 08:06:37 +0000",
+      "detail": "Threat Syndicate: Doommageddon Claimed Victim: NEW ANNOUNCEMENT Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/new-announcement Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T08:06:37+00:00"
+    },
+    {
+      "title": "L** T**** L************** (Doommageddon)",
+      "url": "https://cti.fyi/groups/Doommageddon.html",
+      "feed_id": "ccabd6c2d69ce26dd53a2b24ab5ed522",
+      "date": "Fri, 25 Dec 2026 08:06:37 +0000",
+      "detail": "Threat Syndicate: Doommageddon Claimed Victim: L** T**** L************** Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/l-t-l Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T08:06:37+00:00"
+    },
+    {
+      "title": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "65e70f55d74fdd706d289659bb51f7a8",
+      "date": "Fri, 25 Dec 2026 08:03:25 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad Date Discovered: 2026-12-25 08:03:25.362285 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#domar-construction-development-ltd-and-inbar-hotel-yehud-and Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T08:03:25+00:00"
+    },
+    {
+      "title": "Mantina Quarries and Mantina Concrete (incransom)",
+      "url": "https://cti.fyi/groups/incransom.html",
+      "feed_id": "697ed23b4e9c2b13e08ba460172d07b3",
+      "date": "Fri, 25 Dec 2026 07:14:00 +0000",
+      "detail": "Threat Syndicate: incransom Claimed Victim: Mantina Quarries and Mantina Concrete Date Published: 2026-12-25 07:14:00 Date Discovered: 2026-12-25 09:06:57.743555 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=bd9ef9fc-3f90-4361-8c6b-5c7aad600fdc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-25T07:14:00+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 40,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 13,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}

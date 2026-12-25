@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-25T01:28:43.144244+00:00",
+  "generated": "2026-12-25T10:51:56.383297+00:00",
   "hours": 24,
   "items": [
     {
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "feed_id": "https://kasperskycontenthub.com/securelist/?p=122477",
-      "date": "Thu, 24 Dec 2026 08:00:08 +0000",
-      "detail": "In vulnerability management, you want the most complete software inventory you can get for the system. Different types of software, however, may call for different approaches to detection logic. In this article, we\u2019ll focus on operating systems. The operating system is the foundation of a host\u2019s software stack, so it\u2019s the logical place to start. At first glance, finding vulnerabilities in an operating system and its components looks almost trivial. For each vulnerability (or group of vulnerabilities covered by a single advisory), you need to: Pull the vendor\u2019s security advisory Identify the affected OS version Retrieve the version installed on the host Compare the two List the vulnerabilities that affect the software on the host In the case of Windows, this model nearly worked. But with minimal detection logic, we suddenly got a suspiciously huge number of identified vulnerabilities. On closer inspection, many turned out to be false positives, some came with no clear remediation guidance, and others had little to do with the host\u2019s actual state. Clearly, just parsing advisories and comparing versions wasn\u2019t enough. Detecting Windows vulnerabilities: a model that was almost simple To detect Windows vulnerabilities, we relied mainly on two data points: The product version The installed KB updates The base logic went like this: if a host ran an affected OS version and lacked at least one of the updates designed to fix the vulnerability, it was considered applicable. Our main data source was the Microsoft Security Response Center (MSRC). On paper, it all made sense. The advisory lists the product, the range of affected versions, and the update that fixes the issue. All that\u2019s left is to collect data from the host and check it against the source. But even this fairly straightforward model soon revealed quirks we had to deal with separately. Where Windows keeps track of installed KB updates The first challenge was inventorying the updates installed on the system. As it turned out, Windows has no single location that holds a complete list of updates. Depending on the update type, installation method, and system state, the information could be stored in different places. We ended up pulling data on installed KB updates from just about everywhere we could: The registry The various sources WMI draws on, such as system APIs and third-party applications The local update database and connected servers, accessed through Windows Update API COM objects Event logs and ETL files Each source only gave part of the picture. Even after combining everything, we still couldn\u2019t be sure we\u2019d caught every update on the system. Nevertheless, the combined results were good enough for real-world detection. Tracking down update data gets to the heart of a major vulnerability management problem: even accurate vulnerability data is useless if your inventory doesn\u2019t give you a precise enough picture of the system. A single KB isn\u2019t enough Cumulative updates were the next hurdle. If a vendor advisory lists a specific KB as the fix, a system missing that KB isn\u2019t necessarily vulnerable. A newer update can incorporate fixes from an earlier one. Therefore, a check like \u201cThe system must have KB1234567 installed\u201d would be incorrect. The valid logic is closer to this: The system must have KB1234567 installed or any KB update that includes the fixes from KB1234567 To make this work, you need to map each update\u2019s chain of superseding and cumulative updates. We used the Microsoft Update Catalog to map the relationships between KB updates. But this data wasn\u2019t perfect either: Some KB updates, such as KB5121576, had no description page. Some links to related updates were broken. Some pages lacked details needed for vulnerability checks, such as the software version that includes the update. Parsing the HTML pages was also too slow to run regularly. As a result, we faced uncertainty on two fronts. For one, we couldn\u2019t guarantee we\u2019d collected every single KB update from the host. For another, we couldn\u2019t always be sure we\u2019d mapped the full chain of related updates. Where the two overlap, you risk a false positive. And once that happens, there\u2019s no fixing it automatically: someone has to manually analyze the specific OS version and update chain. Additional remediation steps Building KB chains wasn\u2019t the only task that required manual analysis. Fixing some vulnerabilities takes more than installing the latest version. For example, remediating CVE-2025-21204 requires creating an inetpub folder with the appropriate permissions. To identify these cases, we used an LLM that analyzed the remediation instructions in the original security advisory and tried to determine whether they described optional risk-reduction measures or actions required to fix the vulnerability. When additional steps were mandatory, we had to manually implement a specific check for the vulnerability to make detection more comprehensive and accurate. Incomplete or inaccurate MSRC data Another challenge was that MSRC data was often incomplete or incorrect. For example: The advisory doesn\u2019t specify which version contains the fix. The advisory lists the wrong version for the fix. The advisory misspells the product name. Unfortunately, these issues are common. Microsoft occasionally corrects individual errors, but its knowledge base still contains a lot of inaccurate and incomplete information. As a result, we have to consult additional sources to find missing information and correct errors. For example, we can look up versions of operating systems and other Microsoft software, such as Microsoft Office and SQL Server, by KB number on support.microsoft.com. We can also find .NET versions on GitHub. To avoid false positives for products with different marketing version labels, such as Windows 11 22H2 and 23H2, we need to identify the earliest vulnerable version. The advisories didn\u2019t always include this information, so we built our own reference database of versions across different products. Even so, many data errors still require custom logic for individual cases, along with a multilayered filtering and alerting system to flag issues for manual resolution. How Microsoft names its products Normalizing product names was another challenge. We compiled a list of products mentioned in MSRC advisories. We expected the list to be at least reasonably consistent. In practice, different advisories sometimes used different names for the same product. Some advisories listed the edition separately, others specified the installation type or update branch, and others omitted some of those details. It was sometimes difficult to tell whether two different names referred to two different products or were simply variants for the same one. So we added a separate normalization layer between the MSRC data and our detection logic. We mapped the names from the advisories to our own product model before matching them against inventory data. Overall, the Windows ecosystem proved relatively straightforward. Even there, identifying vulnerable software versions required a combination of several independent techniques. How Kaspersky Vulnerability Management detects Windows vulnerabilities today After resolving the issues we encountered while developing the Windows detection logic, we arrived at the following workflow, presented below in simplified form: Collect the operating system version from the host Collect KB data from multiple sources Normalize the inventory data Load the MSRC data Normalize the product and update data Build chains of KB updates that fix the vulnerabilities Compare the host\u2019s OS version and installed updates against those KB chains Final logic: The host OS is vulnerable if it's running an affected version and none of the fixing KB updates are installed. Detecting vulnerabilities in Linux Our original vulnerability detection model stopped working almost as soon as we began developing the detection logic for Linux. With Windows, the mapping is straightforward: a specific OS version is vulnerable, and a specific KB update fixes it. On Linux, an OS vulnerability usually means a kernel vulnerability. The kernel is packaged, and package names and versions vary by distribution, branch, architecture, and vendor update model. So instead of this simple model: OS version \u2192 update we ended up with this: distribution \u2192 kernel package \u2192 package version \u2192 affected version range Why we didn\u2019t use BDU data for Linux Linux has no single knowledge base or update source, so we needed the most complete Linux vulnerability data source we could find. One obvious option was the Data Security Threats Database (BDU) maintained by Russia\u2019s FSTEC (Federal Service for Technical and Export Control). But its data wasn\u2019t precise enough to automatically detect vulnerable Linux systems. The main problem with the BDU was that it did not accurately specify affected versions. A BDU advisory might list a specific Ubuntu version as vulnerable. But the vendor\u2019s original advisory showed that only certain versions of specific kernel packages were affected. Consider BDU:2015-12128 , which lists Ubuntu 15.10 as an affected version. That wording is nearly useless for VM detection. It doesn\u2019t answer the key questions: Which package is vulnerable? Which version contains the fix What should we recommend to users? Does the vulnerability affect the specific kernel running on that system? Recommending that someone \u201cupgrade to a different version of Ubuntu\u201d doesn\u2019t solve the problem either. Similar entries can also appear for current releases of the distribution. The vulnerability affects a specific kernel, not the operating system as a whole, so it\u2019s the kernel that needs updating. Therefore, we can use this data as a reference, but not as a ready-made basis for automated detection. For similar reasons, we decided not to use BDU as a source for several other operating systems. Still, the BDU remains valuable to us because it provides the most comprehensive information on Russian software. What we count as a Linux vulnerability Before we get into how vulnerability detection works, we need to agree on the terminology. In Kaspersky VM , we define a Linux OS vulnerability as a vulnerability in its main kernel. A system may also contain other vulnerable packages, including older installed kernels. We use our standard vulnerable software detection process for those packages. When checking the operating system for vulnerabilities, we look at: The name of the main kernel package The installed version of that package This is the pair we match against kernel vulnerability data. To make that match, we needed the vendor\u2019s list of vulnerable packages and the affected version ranges. Open Vulnerability and Assessment Language (OVAL) met that need. Most Linux vendors publish their vulnerability data in this format. OVAL: ready-to-use detection logic from vendors By the time we began developing Linux detection logic, we already had experience with OVAL: we had previously used it to build a module for checking regulatory compliance in Kaspersky Vulnerability Management. OVAL seemed like the most suitable format for vulnerability data for several reasons. First, the distribution vendor publishes the data directly. Second, OVAL doesn\u2019t just describe the vulnerability. It provides ready-to-use detection logic in the form of: Definitions Tests Objects States Version comparisons Additional applicability conditions Third, we were familiar with the standard and its data model. The next steps seemed straightforward: take the OVAL data, extract the package name and vulnerable version range, normalize the data, and use it in our engine. But once again, we found that a shared standard doesn\u2019t guarantee a uniform approach. One standard, many implementations At the time of writing, we supported OVAL data sources for several ecosystems and distributions: RED OS ALT Linux Astra Linux CentOS Debian Ubuntu Red Hat Enterprise Linux (RHEL) Oracle Linux openSUSE SUSE Linux Enterprise Server (SLES) Rocky Linux ROSA Linux On paper, they all follow the same standard. In practice, though, we had to develop separate static-analysis logic for almost every data source. OVAL is extensible. Vendors can add their own fields and tags, and they often do. Vendors differ in how they represent even relatively standard data like CVSS scores. The situation is a little better when it comes to detecting vulnerabilities in installed packages: vendors use the relevant OVAL elements \u2013 definitions (rules), tests (conditions), objects, and states (object states) \u2013 as intended, and these elements vary only slightly. Even so, vendors still differ in how they structure rules, specify conditions, and use additional attributes. We ended up with a shared framework and a set of vendor-specific handlers instead of a single universal parser. Main problem: OVAL is designed to be executed OVAL is a language for describing checks intended to run directly on the target system. Kaspersky VM works differently: it separates data collection from vulnerability detection. A lightweight inventory scanner runs on the host. It quickly collects the system information it needs and sends that relatively small amount of data to the server. The server handles the more complex processing and stores the vulnerability database: host inventory + normalized vulnerability database = detection result This approach keeps the load on endpoints low, reduces the amount of data sent, and lets us update the detection logic centrally. Running the full OVAL evaluation on the host would increase its workload and require us to deploy the OVAL processing logic there as well. Building our own OVAL engine would be costly. Integrating OpenSCAP, an existing technology for working with OVAL, into a commercial product from a company that specializes in information security would also bring its own technical, licensing, and certification challenges. That is why we needed static analysis of OVAL data. The challenge is that some Linux vendors define their rules for detecting vulnerable software versions in ways that make it nearly impossible to extract concrete package names through static analysis alone. Debian-based systems: where things got even more complicated The biggest problems arose not with a one operating system, but with the Debian-based ecosystem as a whole. The following posed particular challenges: Debian Ubuntu Astra Linux For RPM-based distributions, most checks were fairly straightforward: compare the package name and version on the system with the name and versions listed in the vendor\u2019s advisory. In OVAL data for Debian-based systems, kernel package names are often generated dynamically. Package not listed in OVAL In some OVAL files for Ubuntu and Debian, you can\u2019t simply open an object and read the kernel package name. Instead, the rule uses objects of the type uname_object to retrieve kernel information from the target system. It then uses variables and regular expressions to process that information and dynamically build the package name. This works as expected during normal OVAL evaluation: the engine runs the check on the system and gets the result it needs. Static analysis is different. We have to determine the following in advance, without access to the target host: Which package the rule refers to What names the package can have Which kernels the check applies to Which range of versions is considered vulnerable Sometimes we could derive the name by analyzing the regular expressions and the chain of variables. Other times, we had to research which kernels existed for a particular distribution version, then infer the package name by analogy. In some cases, we used a regular expression directly as part of the software name in our detection model. Statuses hidden in comments Vulnerability statuses added another layer of complexity when we developed detection logic for Ubuntu and Debian. In some sources, we could read the status from a structured field. In others, the statuses appeared only in a comment inside an OVAL tag. In other words, parsing the XML schema isn\u2019t always enough to interpret a check correctly. You also need to know exactly how each vendor populates the relevant fields. This is one of the clearest examples of the gap between the formal standard and the actual data. Formally, the file is valid. In practice, some of the business logic is encoded in comments, making it harder to automate the extraction and normalization of that logic. RPM-based systems can hold surprises too Detecting vulnerabilities in the RPM-based ecosystem proved easier, but it still presented challenges. One of these challenges was the modularity_label parameter. Modularity lets you maintain parallel version streams for the same package. For example, a system might not just use curl , but specifically curl from a particular module stream. This lets you install and update a specific branch independently of the latest release of the package as a whole. For vulnerability detection, this adds another dimension to consider. A non-modular package and a modular package can have similar names and versions, but they must be treated as distinct pieces of software. The version string for a modular RPM package often contains the substring .module . RPM\u2019s standard version-comparison logic may treat a modular version as newer than its non-modular counterpart. Suppose there\u2019s a security advisory for a non-modular package: curl 2.0.0 But the system has a package from a different stream installed: curl 2.0.0.module.1 If the detection logic compares only the name and version, it may conclude that the advisory applies to the installed package. But these are different streams, and each is maintained independently. A vulnerability in one stream may not exist in the other. We encountered this issue in practice, when it led to false positives. To address this issue, we had to distinguish between: Non-modular packages Modular packages Different streams of the same module There are two main ways to do this. The first is to treat each stream as a separate piece of software and encode the module in the package name, for example, with a colon. The second is to store modularity_label as a separate package attribute and use it in the detection logic. You can get the attribute from the package manager. The key is to retain it during inventory collection and normalization. We chose the first approach. How we detect vulnerabilities on Linux today After analyzing and resolving the issues we encountered while developing the detection logic, we arrived at the following Linux workflow, shown here in simplified form: Collect all packages installed on the system Separately identify the name and version of the main kernel package Normalize the inventory data Download vulnerability data from the vendor in OVAL format Extract or reconstruct the package names Determine the ranges of vulnerable versions Account for distribution- and package manager-specific differences Normalize the detection database Check the main kernel package against the version range Final logic: If the main kernel package matches the package specified in the detection rule and its version falls within the vulnerable range, the host OS is vulnerable. Conclusion Detecting vulnerabilities may seem straightforward: get the vendor advisory, collect system data, and compare it with the information in the advisory. In practice, each of these three steps can be tricky. Different sources use different data models. Vendors interpret the same standard differently. Product names aren\u2019t normalized. Update chains are incomplete. Linux package names may be computed dynamically. Important status information sometimes appears in comments. Standard version comparisons can produce incorrect results if they don\u2019t account for package streams. Our main takeaway: vulnerability data isn\u2019t ready to use as-is for writing detection rules. You need to examine, verify, and normalize the data before turning it into rules that determine whether a vulnerability applies. A security advisory parser on its own solves only a small part of the problem. Most of the work comes next: reconciling data from different sources, accounting for differences between ecosystems, and handling exceptions you can\u2019t anticipate. Ultimately, detection quality depends not on how many sources the system uses but on how well it interprets the data they contain.",
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "feed_id": "https://isc.sans.edu/diary/rss/33654",
+      "date": "Fri, 25 Dec 2026 10:15:10 GMT",
+      "detail": "Wireshark has a new, nifty feature: distribution statistics.",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "Securelist",
-      "published": "2026-12-24T08:00:08+00:00"
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-25T10:15:10+00:00"
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -47,28 +47,6 @@
       "published": "2026-12-24T13:02:50+00:00"
     },
     {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "date": "Thu, 24 Dec 2026 05:50:25 -0500",
-      "detail": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-24T10:50:25+00:00"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "date": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "detail": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-24T09:49:51+00:00"
-    },
-    {
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
       "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
       "feed_id": "https://www.securityweek.com/?p=51715",
@@ -102,136 +80,114 @@
       "published": "2026-12-24T12:19:04+00:00"
     },
     {
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "feed_id": "https://www.securityweek.com/?p=51704",
-      "date": "Thu, 24 Dec 2026 08:59:53 +0000",
-      "detail": "The acquisition will bring Terra\u2019s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-24T08:59:53+00:00"
-    },
-    {
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
-      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "feed_id": "https://www.securityweek.com/?p=51702",
-      "date": "Thu, 24 Dec 2026 06:29:15 +0000",
-      "detail": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic\u2019s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-24T06:29:15+00:00"
-    },
-    {
-      "title": "Little Otter Health By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "e1e1128c8881577789a08ac8b7c4973a7c98bfa50cd62e1e3604ecd4fd8a63a4",
-      "date": "Fri, 25 Dec 2026 01:19:56 GMT",
-      "detail": "Little Otter Health is a US pediatric mental-health practice providing virtual care for children and families (littleotterhealth.com) Today, we are leaking the following data: 160,788 patient records covering the complete child and family client base, with children's names, dates of birth, and family caregiver details Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Comcast - Sample By the cabal",
+      "url": "https://www.ransomlook.io//group/the%20cabal",
+      "feed_id": "75bbb09058ba4fabe29db7a435ade93cdea911e6cda51b35f00317fd9a3ad7f7",
+      "date": "Fri, 25 Dec 2026 09:19:18 GMT",
+      "detail": "Pending Size: 422.1 MB Date: 25\u00b7XII\u00b72026 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T01:19:56+00:00"
+      "published": "2026-12-25T09:19:18+00:00"
     },
     {
-      "title": "Wellthy By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "e4c4b37393d313b321570c2c6c0008cd6c728019a6be568988fcc83dcdd80cbe",
-      "date": "Fri, 25 Dec 2026 01:19:55 GMT",
-      "detail": "Wellthy is a US care-coordination platform providing caregiving support services to employees of major companies (wellthy.com) Today, we are leaking the following data: 238,244 member records with member names, email addresses, and where provided, phone numbers \u2014 the complete member directory of individuals using the caregiving support services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "ac404b50028c8baf31cfff96d53954c9ee579fa1dd65142ba4ae4ac5d9cbd414",
+      "date": "Fri, 25 Dec 2026 09:19:16 GMT",
+      "detail": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad www.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel Ltd in Arad, a 100-room hotel with about 40 employees at 38 Yehuda Street.In November 2026 a complete copy of the group's file servers, hotel scan archive, hotel management system and database servers was taken: 181,446 files, 140.6 GB, documents dated 1989 to 2026. Folder structure, file names and dates are preserved.By type: 31,327 JPG images (21.0 GB), 18,225 Word documents, 16,632 PDF files (13.9 GB), 7,332 DOCX files, 6,617 PNG images, 3,224 AutoCAD drawings, 3,047 XLS and 2,631 XLSX spreadsheets, 1,876 DBS and 1,665 DB database files (29.8 GB), 541 video files (12.1 GB), 1,473 ZIP archives (4.5 GB) and 9 Outlook PST archives (4.9 GB).By category: the DOMAR file server holds the records of the construction and development group: incorporation documents, leases, agreements, court settlements, invoices, payroll slips, insurance policies, project files, building plans and site photographs. The Inbar Hotel archive holds 1,073 scanned documents, including rooming lists, guest-in-house reports, invoices, price lists, quotations, event orders, confirmations and the hotel's business licence. The copy also includes the Silverbyte Optima hotel management system and SQL Server databases (INBAR08, inbar12, inbar2012, inbar2013, inbardemo, Wizcomp).By source: the DOMAR file server (156,841 files, 94.5 GB); the Inbar Hotel file server (15,409 files, 11.8 GB) with the guest scan archive and the Silverbyte system; and the database server (9,196 files, 34.4 GB) with the hotel databases and old archives.The archive is published as one lot: the DOMAR file server, the Inbar Hotel scan archive, the hotel management system and the databases, no parts. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T01:19:55+00:00"
+      "published": "2026-12-25T09:19:16+00:00"
     },
     {
-      "title": "Aster DM Healthcare By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "025226a89dc349f15e6563a4cf3c331ee142c41acb7558ac794bce04b7018076",
-      "date": "Fri, 25 Dec 2026 01:19:54 GMT",
-      "detail": "Aster DM Healthcare is one of the largest and most trusted private hospital groups in Asia and the Gulf (asterdmhealthcare.com, $496M revenue) Today, we are leaking the following data (305 MB compressed, 6.1 GB uncompressed): 7,330,671 patient records for 825,360 unique patients from the hospital information systems across their UAE facilities, with names, dates of birth, nationalities, mobile numbers, email addresses, home addresses and Emirates ID references, together with clinical data covering lab results, vital signs, diagnoses, prescriptions, vaccinations, doctors' progress notes, billing records, and full patient encounter histories Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Mantina Quarries and Mantina Concrete By inc ransom",
+      "url": "https://www.ransomlook.io//group/inc%20ransom",
+      "feed_id": "c29414d5c381990b2fc271f4ee0f92fa945eca4b36325dfc29747684d2b0bc2f",
+      "date": "Fri, 25 Dec 2026 09:18:53 GMT",
+      "detail": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T01:19:54+00:00"
+      "published": "2026-12-25T09:18:53+00:00"
     },
     {
-      "title": "Freedom Mortgage By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "7d40429bee0bd178bd2f4618e80c140ee73b2c896aaac15cf772aff1b3e2a66d",
-      "date": "Fri, 25 Dec 2026 01:19:53 GMT",
-      "detail": "Freedom Mortgage is one of the largest mortgage lenders in the United States (freedommortgage.com) Today, we are leaking the following data: 54,312 borrowers with names, email addresses, loan amounts, loan numbers, home values, down payments, credit details, and property information from every state's application forms Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "L** T**** L************** By doommageddon",
+      "url": "https://www.ransomlook.io//group/doommageddon",
+      "feed_id": "1769cb4360de92ef2f7a0a03fdbb6a4c863beaff38bed1c6f75f54f44a67ab38",
+      "date": "Fri, 25 Dec 2026 09:18:50 GMT",
+      "detail": "upcoming | \u2014 | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T01:19:53+00:00"
+      "published": "2026-12-25T09:18:50+00:00"
     },
     {
-      "title": "Saia By redwire",
-      "url": "https://www.ransomlook.io//group/redwire",
-      "feed_id": "6aa2b879fec57362bae8c9b407b3fbfe70fea2b15cb0e553851ccb19f4552081",
-      "date": "Fri, 25 Dec 2026 01:19:52 GMT",
-      "detail": "Saia is a major US less-than-truckload freight carrier (saia.com, $3.23B revenue) Today, we are leaking the following data (447 MB compressed): 201,000 cargo claim records with claimant and customer names, pay-to addresses, claim amounts, adjusters, and shipper and consignee details 7,088 shipment records 2,023 bill of lading documents Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "NEW ANNOUNCEMENT By doommageddon",
+      "url": "https://www.ransomlook.io//group/doommageddon",
+      "feed_id": "227a36882979a64510e928198dc137f82518c984ddf12896dfe4f6976701a971",
+      "date": "Fri, 25 Dec 2026 09:18:49 GMT",
+      "detail": "upcoming | \u2014 | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T01:19:52+00:00"
+      "published": "2026-12-25T09:18:49+00:00"
     },
     {
-      "title": "AAR CORP (Falcon)",
-      "url": "https://cti.fyi/groups/Falcon.html",
-      "feed_id": "fc98a46ce2c597bd801d7e49f750b66b",
-      "date": "Fri, 25 Dec 2026 00:04:26 +0000",
-      "detail": "Threat Syndicate: Falcon Claimed Victim: AAR CORP Date Discovered: 2026-12-25 00:04:26.929647 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#aar-corp Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Cardialysis B.V. (incransom)",
+      "url": "https://cti.fyi/groups/incransom.html",
+      "feed_id": "7a4eb2efaa6a9df70cd720e70718cce0",
+      "date": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "detail": "Threat Syndicate: incransom Claimed Victim: Cardialysis B.V. Date Published: 2026-12-25 09:00:00 Date Updated (Revisited): 2026-12-25 09:07:06 Date Discovered: 2026-12-09 06:04:47.994227 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=0589c4b5-51a7-43ef-b64a-a476b4bba037 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-25T00:04:26+00:00"
+      "published": "2026-12-25T09:00:00+00:00"
     },
     {
-      "title": "Jakacki Bag & Barrel, Inc (EndZone)",
-      "url": "https://cti.fyi/groups/EndZone.html",
-      "feed_id": "f89575201636ce373d7797becb25bcde",
-      "date": "Fri, 25 Dec 2026 00:00:00 +0000",
-      "detail": "Threat Syndicate: EndZone Claimed Victim: Jakacki Bag & Barrel, Inc Date Published: 2026-12-25 00:00:00 Date Discovered: 2026-12-15 03:06:08.546950 Post URL: http://endzonezgz3sqzmtqg4acp4z7ao7xc6vunfhezjsnfqrm2ksudsredyd.onion/#jakacki-sample Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "NEW ANNOUNCEMENT (Doommageddon)",
+      "url": "https://cti.fyi/groups/Doommageddon.html",
+      "feed_id": "2db603243de2dc969aca301471be3ce1",
+      "date": "Fri, 25 Dec 2026 08:06:37 +0000",
+      "detail": "Threat Syndicate: Doommageddon Claimed Victim: NEW ANNOUNCEMENT Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/new-announcement Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-25T00:00:00+00:00"
+      "published": "2026-12-25T08:06:37+00:00"
     },
     {
-      "title": "Fabtek Aero (EndZone)",
-      "url": "https://cti.fyi/groups/EndZone.html",
-      "feed_id": "fc5aad48f9a4945a44dc6e419e61fe4e",
-      "date": "Fri, 25 Dec 2026 00:00:00 +0000",
-      "detail": "Threat Syndicate: EndZone Claimed Victim: Fabtek Aero Date Published: 2026-12-25 00:00:00 Date Discovered: 2026-12-15 03:06:08.546950 Post URL: http://endzonezgz3sqzmtqg4acp4z7ao7xc6vunfhezjsnfqrm2ksudsredyd.onion/#fabtek-sample Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "L** T**** L************** (Doommageddon)",
+      "url": "https://cti.fyi/groups/Doommageddon.html",
+      "feed_id": "ccabd6c2d69ce26dd53a2b24ab5ed522",
+      "date": "Fri, 25 Dec 2026 08:06:37 +0000",
+      "detail": "Threat Syndicate: Doommageddon Claimed Victim: L** T**** L************** Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/l-t-l Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-25T00:00:00+00:00"
+      "published": "2026-12-25T08:06:37+00:00"
     },
     {
-      "title": "Company details (gunra)",
-      "url": "https://cti.fyi/groups/gunra.html",
-      "feed_id": "ed8ccdb057511e137482151099a14e4e",
-      "date": "Thu, 24 Dec 2026 23:08:03 +0000",
-      "detail": "Threat Syndicate: gunra Claimed Victim: Company details Date Discovered: 2026-12-24 23:08:03.141778 Post URL: http://www.lgiil72vkmdtbc3qv4tyq6wedyjxqr2qd4ze7xl2cxgerdnymxj7soqd.onion/company/uxtAGev32CtG7xzfUtleC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "65e70f55d74fdd706d289659bb51f7a8",
+      "date": "Fri, 25 Dec 2026 08:03:25 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad Date Discovered: 2026-12-25 08:03:25.362285 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#domar-construction-development-ltd-and-inbar-hotel-yehud-and Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-24T23:08:03+00:00"
+      "published": "2026-12-25T08:03:25+00:00"
     },
     {
-      "title": "Conduent Incorporated (Falcon)",
-      "url": "https://cti.fyi/groups/Falcon.html",
-      "feed_id": "9b5575e094068e5ab0117bfe544c02d7",
-      "date": "Thu, 24 Dec 2026 18:06:31 +0000",
-      "detail": "Threat Syndicate: Falcon Claimed Victim: Conduent Incorporated Date Discovered: 2026-12-24 18:06:31.734420 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#conduent-incorporated Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Mantina Quarries and Mantina Concrete (incransom)",
+      "url": "https://cti.fyi/groups/incransom.html",
+      "feed_id": "697ed23b4e9c2b13e08ba460172d07b3",
+      "date": "Fri, 25 Dec 2026 07:14:00 +0000",
+      "detail": "Threat Syndicate: incransom Claimed Victim: Mantina Quarries and Mantina Concrete Date Published: 2026-12-25 07:14:00 Date Discovered: 2026-12-25 09:06:57.743555 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=bd9ef9fc-3f90-4361-8c6b-5c7aad600fdc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-24T18:06:31+00:00"
+      "published": "2026-12-25T07:14:00+00:00"
     }
   ],
   "sources": [
@@ -252,8 +208,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 1,
+      "shown": 1,
       "undated": 0
     },
     {
@@ -287,8 +243,8 @@
     {
       "source": "Securelist",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -308,28 +264,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 5,
-      "shown": 5,
+      "recent": 3,
+      "shown": 3,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 5,
-      "shown": 5,
+      "recent": 3,
+      "shown": 3,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 48,
+      "recent": 40,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 12,
+      "recent": 13,
       "shown": 5,
       "undated": 0
     }
