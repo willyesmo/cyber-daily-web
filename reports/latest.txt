@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-25 10:51 UTC
+CYBER DAILY — 2026-12-25 18:52 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-17 entries selected. Feed excerpts, not full-article or AI analysis.
+14 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 Wireshark's Distribution Feature, (Fri, Dec 25th)
@@ -9,71 +9,71 @@ Wireshark has a new, nifty feature: distribution statistics.
 CVEs: Not stated in feed
 https://isc.sans.edu/diary/rss/33654
 
+Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+BleepingComputer | Research / advisory | 2026-12-25T15:21:32+00:00
+Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+
 Singapore healthcare data breach impacts 1.1 million people
 BleepingComputer | Research / advisory | 2026-12-24T20:35:45+00:00
 Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
 CVEs: Not stated in feed
 https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
 
-KFC Japan warns of data breach affecting up to 17.45 million customers
-BleepingComputer | Research / advisory | 2026-12-24T14:00:43+00:00
-KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
+In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
+SecurityWeek | Research / advisory | 2026-12-25T12:33:46+00:00
+Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
 
-PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
-BleepingComputer | Research / advisory | 2026-12-24T13:02:50+00:00
-Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
+NORDSTROM By x corp
+RansomLook | Ransomware claim / observation | 2026-12-25T18:32:30+00:00
+Nordstrom is a USA based luxury department store that failed to contact us. From the data we extracted it contains 63GB of unreleased clothing lines, staffing sheets and what they labelled "critical data". Also includes their partnership agreements. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+https://www.ransomlook.io//group/x%20corp
 
-CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
-SecurityWeek | Research / advisory | 2026-12-24T12:34:14+00:00
-The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .
+AMERICAN EQUITY By x corp
+RansomLook | Ransomware claim / observation | 2026-12-25T18:32:29+00:00
+American Equity is a life insurance company. They refused to contact us after a lack of security which resulted in this breach. In the files it includes mostly financial data but also comes with some of their source code research. Only 3.9GB but will still ruin their reputation. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+https://www.ransomlook.io//group/x%20corp
 
-Three Movable Type Vulnerabilities Exploited in Attacks
-SecurityWeek | Research / advisory | 2026-12-24T12:25:47+00:00
-The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .
+OUTREACH AI By x corp
+RansomLook | Ransomware claim / observation | 2026-12-25T18:32:28+00:00
+Outreach AI is an AI for revenue teams that failed to contact us. This contains 37GB of live videos of source code being edited, source code itself, AMEX reports, group reporting, user data and long lists of names and numbers from salesforce. Reputation ruined for not sending a simple message. Pay or be displayed. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+https://www.ransomlook.io//group/x%20corp
 
-ScyllaDB Cloud Breach Exposes Customer Data and Source Code
-SecurityWeek | Research / advisory | 2026-12-24T12:19:04+00:00
-A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
+RAYUS By x corp
+RansomLook | Ransomware claim / observation | 2026-12-25T18:32:27+00:00
+Rayus provides scanning technology to help diagnose patients and failed to contact us. The data we took includes 24GB scans, lists of clients injury's with their names, numbers and emails attached, many images of scans and what profit they make from their clients. Pay or be displayed, their team is clearly stupid to not contact us, this is devastating for their reputation. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+https://www.ransomlook.io//group/x%20corp
 
-Comcast - Sample By the cabal
-RansomLook | Ransomware claim / observation | 2026-12-25T09:19:18+00:00
-Pending Size: 422.1 MB Date: 25·XII·2026 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+VIZIENT INC By x corp
+RansomLook | Ransomware claim / observation | 2026-12-25T18:32:26+00:00
+Vizient Inc is a corporation that serves over 5,000 not-for-profit health system members and their affiliates, they failed to contact us. It includes 12.3GB of their CEO records, hospital records, children's records, client meeting and a big database. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/the%20cabal
+https://www.ransomlook.io//group/x%20corp
 
-DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad By rhysida
-RansomLook | Ransomware claim / observation | 2026-12-25T09:19:16+00:00
-DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad www.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel Ltd in Arad, a 100-room hotel with about 40 employees at 38 Yehuda Street.In November 2026 a complete copy of the group's file servers, hotel scan archive, hotel management system and database servers was taken: 181,446 files, 140.6 GB, documents dated 1989 to 2026. Folder structure, file names and dates are preserved.By type: 31,327 JPG images (21.0 GB), 18,225 Word documents, 16,632 PDF files (13.9 GB), 7,332 DOCX files, 6,617 PNG images, 3,224 AutoCAD drawings, 3,047 XLS and 2,631 XLSX spreadsheets, 1,876 DBS and 1,665 DB database files (29.8 GB), 541 video files (12.1 GB), 1,473 ZIP archives (4.5 GB) and 9 Outlook PST archives (4.9 GB).By category: the DOMAR file server holds the records of the construction and development group: incorporation documents, leases, agreements, court settlements, invoices, payroll slips, insurance policies, project files, building plans and site photographs. The Inbar Hotel archive holds 1,073 scanned documents, including rooming lists, guest-in-house reports, invoices, price lists, quotations, event orders, confirmations and the hotel's business licence. The copy also includes the Silverbyte Optima hotel management system and SQL Server databases (INBAR08, inbar12, inbar2012, inbar2013, inbardemo, Wizcomp).By source: the DOMAR file server (156,841 files, 94.5 GB); the Inbar Hotel file server (15,409 files, 11.8 GB) with the guest scan archive and the Silverbyte system; and the database server (9,196 files, 34.4 GB) with the hotel databases and old archives.The archive is published as one lot: the DOMAR file server, the Inbar Hotel scan archive, the hotel management system and the databases, no parts. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Krypton Chemists (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T18:04:56+00:00
+Threat Syndicate: rhysida Claimed Victim: Krypton Chemists Date Discovered: 2026-12-25 18:04:56.353925 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#krypton-chemists Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
+https://cti.fyi/groups/rhysida.html
 
-Mantina Quarries and Mantina Concrete By inc ransom
-RansomLook | Ransomware claim / observation | 2026-12-25T09:18:53+00:00
-Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Publicis Groupe (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T18:01:39+00:00
+Threat Syndicate: N0n Claimed Victim: Publicis Groupe Date Discovered: 2026-12-25 18:01:39.315168 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#publicis-groupe Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/inc%20ransom
+https://cti.fyi/groups/N0n.html
 
-L** T**** L************** By doommageddon
-RansomLook | Ransomware claim / observation | 2026-12-25T09:18:50+00:00
-upcoming | — | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Ventec Life Systems (rhysida)
+CTI.fyi | Ransomware claim / observation | 2026-12-25T15:02:52+00:00
+Threat Syndicate: rhysida Claimed Victim: Ventec Life Systems Date Discovered: 2026-12-25 15:02:52.604550 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#ventec-life-systems Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/doommageddon
-
-NEW ANNOUNCEMENT By doommageddon
-RansomLook | Ransomware claim / observation | 2026-12-25T09:18:49+00:00
-upcoming | — | 0 files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://www.ransomlook.io//group/doommageddon
+https://cti.fyi/groups/rhysida.html
 
 Cardialysis B.V. (incransom)
 CTI.fyi | Ransomware claim / observation | 2026-12-25T09:00:00+00:00
@@ -87,24 +87,6 @@ Threat Syndicate: Doommageddon Claimed Victim: NEW ANNOUNCEMENT Date Discovered:
 CVEs: Not stated in feed
 https://cti.fyi/groups/Doommageddon.html
 
-L** T**** L************** (Doommageddon)
-CTI.fyi | Ransomware claim / observation | 2026-12-25T08:06:37+00:00
-Threat Syndicate: Doommageddon Claimed Victim: L** T**** L************** Date Discovered: 2026-12-25 08:06:37.523404 Post URL: http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/victim/l-t-l Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Doommageddon.html
-
-DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad (rhysida)
-CTI.fyi | Ransomware claim / observation | 2026-12-25T08:03:25+00:00
-Threat Syndicate: rhysida Claimed Victim: DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad Date Discovered: 2026-12-25 08:03:25.362285 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#domar-construction-development-ltd-and-inbar-hotel-yehud-and Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/rhysida.html
-
-Mantina Quarries and Mantina Concrete (incransom)
-CTI.fyi | Ransomware claim / observation | 2026-12-25T07:14:00+00:00
-Threat Syndicate: incransom Claimed Victim: Mantina Quarries and Mantina Concrete Date Published: 2026-12-25 07:14:00 Date Discovered: 2026-12-25 09:06:57.743555 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=bd9ef9fc-3f90-4361-8c6b-5c7aad600fdc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/incransom.html
-
 SOURCE COVERAGE
 CISA KEV: OK; recent=0; shown=0; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
@@ -116,7 +98,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=3; shown=3; undated excluded=0
-SecurityWeek: OK; recent=3; shown=3; undated excluded=0
-RansomLook: OK; recent=40; shown=5; undated excluded=0
-CTI.fyi: OK; recent=13; shown=5; undated excluded=0
+BleepingComputer: OK; recent=2; shown=2; undated excluded=0
+SecurityWeek: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=46; shown=5; undated excluded=0
+CTI.fyi: OK; recent=19; shown=5; undated excluded=0
