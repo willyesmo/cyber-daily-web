@@ -1,18 +1,7 @@
 {
-  "generated": "2026-12-26T01:24:36.686142+00:00",
+  "generated": "2026-12-26T10:22:53.915245+00:00",
   "hours": 24,
   "items": [
-    {
-      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-      "url": "https://isc.sans.edu/diary/rss/33654",
-      "feed_id": "https://isc.sans.edu/diary/rss/33654",
-      "date": "Fri, 25 Dec 2026 10:15:10 GMT",
-      "detail": "Wireshark has a new, nifty feature: distribution statistics.",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-25T10:15:10+00:00"
-    },
     {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -36,81 +25,103 @@
       "published": "2026-12-25T12:33:46+00:00"
     },
     {
-      "title": "Walconsultant By climax",
-      "url": "https://www.ransomlook.io//group/climax",
-      "feed_id": "f6ae4a61790e983dce861475df7d883bb4bed6d74911ed2aaa4b3d151b16cfa4",
-      "date": "Sat, 26 Dec 2026 01:18:32 GMT",
-      "detail": "Sector: Construction | Website: https://walconsultant.com/ | 11,132 files \u00b7 32.80 GB Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "akgun.com.tr By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "a0032ae17e9b9fdfd53b6d9530abae58e856aa27aa91d89ee66251d95c5ded6a",
+      "date": "Sat, 26 Dec 2026 09:19:32 GMT",
+      "detail": "AKG\u00dcN provides end-to-end next-generation technologies in the fields of health, telecommunications,... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-26T01:18:32+00:00"
+      "published": "2026-12-26T09:19:32+00:00"
     },
     {
-      "title": "Ventura Securities Limited By ammit",
-      "url": "https://www.ransomlook.io//group/ammit",
-      "feed_id": "b438003aced45390f5debc85b18b7cf46b3e064fad3d38cc47fe485de296811e",
-      "date": "Fri, 25 Dec 2026 21:19:15 GMT",
-      "detail": " Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "edkmonline.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "13ee564d3c3dca06df6b6c53f7fab1737519ab6c82947415fa8249ca380c2d15",
+      "date": "Sat, 26 Dec 2026 09:19:30 GMT",
+      "detail": "DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T21:19:15+00:00"
+      "published": "2026-12-26T09:19:30+00:00"
     },
     {
-      "title": "ESMT (https://www.esmt.com.tw/en) By qilin",
-      "url": "https://www.ransomlook.io//group/qilin",
-      "feed_id": "0566a8d795d308ba2fe212f45ac396c09d4ad29bb155cf2d0448a2ed285817c7",
-      "date": "Fri, 25 Dec 2026 20:19:07 GMT",
-      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "partexstargroup.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "d9ebf9c7387dfe8f3545463e9268da24f06df8e0763fc65f671167a80c0f79eb",
+      "date": "Sat, 26 Dec 2026 09:19:29 GMT",
+      "detail": "Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T20:19:07+00:00"
+      "published": "2026-12-26T09:19:29+00:00"
     },
     {
-      "title": "Krypton Chemists By rhysida",
-      "url": "https://www.ransomlook.io//group/rhysida",
-      "feed_id": "d5858cda3092e16087f57e26bf5f756394673b49b87642141a8f56d806bcc206",
-      "date": "Fri, 25 Dec 2026 19:19:24 GMT",
-      "detail": "Krypton Chemists Sales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million text rows extracted: customers, orders, e-mail addresses, technical data. Shows who buys what and how much.Price list - 26,106 SKU, 12,908 with a price (distributor and recommended retail, e.g. RAYSTON VR 60 at EUR 52,656).Order book 2026 - 2,110 orders worth EUR 26.37 million; average order EUR 16.3 thousand; peak August 2026 at EUR 6.46 million.Accounting CORUS - legacy format, partially recovered: ledger entries and counterparties.Safety data sheets (FDS/SDS) - 192 PDFs in 20 languages, with product composition and concentration ranges, CAS numbers, UN numbers: reveals the formulation.Technical documentation - ETA certificates, application method statements, HEVEAX training (10 project videos, presentations).Labels and private-label artwork for AXTER and ALLBASE - confirms who manufactures their branded products. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "ctrg.co.mz By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "049229c298ae9422acc24a2d6720bf99e81360ae70835f4c8e9df6c785029a04",
+      "date": "Sat, 26 Dec 2026 09:19:28 GMT",
+      "detail": "CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T19:19:24+00:00"
+      "published": "2026-12-26T09:19:28+00:00"
     },
     {
-      "title": "Big Star Transportation By pear",
-      "url": "https://www.ransomlook.io//group/pear",
-      "feed_id": "e0ddb2945fb0a7f2792c11caba6621342b46c18a48d80ae31f457b83b46480b5",
-      "date": "Fri, 25 Dec 2026 19:19:21 GMT",
-      "detail": "Providing hauling, logistics and oil field transportation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "amparomercadogourmet.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "5dc5d92d26187395591d3bfbc283fbaaedce799bb6718334779331eaeb6bd6f2",
+      "date": "Sat, 26 Dec 2026 09:19:27 GMT",
+      "detail": "Amparo Mercado Gourmet es un sue\u00f1o familiar hecho realidad que naci\u00f3 hace 44 a\u00f1os. Una historia que... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-25T19:19:21+00:00"
+      "published": "2026-12-26T09:19:27+00:00"
     },
     {
-      "title": "Ventura Securities Limited (ammit)",
-      "url": "https://cti.fyi/groups/ammit.html",
-      "feed_id": "c0878de1f2fa70ead28f75828abfe84d",
-      "date": "Sat, 26 Dec 2026 00:05:48 +0000",
-      "detail": "Threat Syndicate: ammit Claimed Victim: Ventura Securities Limited Date Discovered: 2026-12-26 00:05:48.663621 Post URL: http://ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion/leak/6c21eab3-6706-48ed-be31-6a2553f6b975 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "B\u1ec7nh vi\u1ec7n \u0110a khoa Kh\u00e1nh H\u00f2a leaks (HYFLOCK)",
+      "url": "https://cti.fyi/groups/HYFLOCK.html",
+      "feed_id": "f21cb1f76b4976e2d19ede4ddaa770d6",
+      "date": "Sat, 26 Dec 2026 09:28:15 +0000",
+      "detail": "Threat Syndicate: HYFLOCK Claimed Victim: B\u1ec7nh vi\u1ec7n \u0110a khoa Kh\u00e1nh H\u00f2a leaks Date Published: 2026-12-26 09:28:15 Date Discovered: 2026-12-26 10:05:25.857885 Post URL: http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1798277295623186105_0Fly58J4 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-26T00:05:48+00:00"
+      "published": "2026-12-26T09:28:15+00:00"
     },
     {
-      "title": "Workmate + ITVis (ammit)",
-      "url": "https://cti.fyi/groups/ammit.html",
-      "feed_id": "23a7dacffcbe2e7fdd2246d8f9982f0a",
-      "date": "Sat, 26 Dec 2026 00:05:48 +0000",
-      "detail": "Threat Syndicate: ammit Claimed Victim: Workmate + ITVis Date Discovered: 2026-12-26 00:05:48.663621 Post URL: http://ammitrdsqwbiql5ac2gcvgfrliwnt5tvdlorymzhiumdhspdlkm2bgyd.onion/leak/81606be7-0f86-4b2b-8c72-475ec5a463a6 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "arkade.in (blackout)",
+      "url": "https://cti.fyi/groups/blackout.html",
+      "feed_id": "a7f1637e6970432384599e95bcec3781",
+      "date": "Sat, 26 Dec 2026 08:02:31 +0000",
+      "detail": "Threat Syndicate: blackout Claimed Victim: arkade.in Date Discovered: 2026-12-26 08:02:31.749495 Post URL: http://black3gnkizshuynieigw6ejgpblb53mpasftzd6pydqpmq2vn2xf6yd.onion/post/49a3ce53-d81d-4844-92eb-0367f1c698d8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-26T00:05:48+00:00"
+      "published": "2026-12-26T08:02:31+00:00"
+    },
+    {
+      "title": "ROLAND BERGER (Sanguis)",
+      "url": "https://cti.fyi/groups/Sanguis.html",
+      "feed_id": "e2fcff71d4edb73dd0a3a1e754b60ea6",
+      "date": "Sat, 26 Dec 2026 07:07:02 +0000",
+      "detail": "Threat Syndicate: Sanguis Claimed Victim: ROLAND BERGER Date Discovered: 2026-12-26 07:07:02.270352 Post URL: http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/rolandberger Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T07:07:02+00:00"
+    },
+    {
+      "title": "greatgray.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "116086fb708ae45c1968125e4213eba3",
+      "date": "Sat, 26 Dec 2026 07:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: greatgray.com Date Published: 2026-12-26 07:00:00 Date Updated (Revisited): 2026-12-26 10:06:36 Date Discovered: 2026-12-14 18:09:18.775676 Post URL: https://2027-dataleaks.at/leak/greatgray Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T07:00:00+00:00"
     }
   ],
   "sources": [
@@ -131,8 +142,8 @@
     {
       "source": "SANS Internet Storm Center",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -201,15 +212,15 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 49,
+      "recent": 50,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 2,
-      "shown": 2,
+      "recent": 4,
+      "shown": 4,
       "undated": 0
     }
   ]

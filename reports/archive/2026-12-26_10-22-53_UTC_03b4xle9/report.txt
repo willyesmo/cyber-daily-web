@@ -1,0 +1,86 @@
+CYBER DAILY — 2026-12-26 10:22 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+11 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+BleepingComputer | Research / advisory | 2026-12-25T15:21:32+00:00
+Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+
+In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
+SecurityWeek | Research / advisory | 2026-12-25T12:33:46+00:00
+Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+
+akgun.com.tr By lockbit5
+RansomLook | Ransomware claim / observation | 2026-12-26T09:19:32+00:00
+AKGÜN provides end-to-end next-generation technologies in the fields of health, telecommunications,... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lockbit5
+
+edkmonline.com By lockbit5
+RansomLook | Ransomware claim / observation | 2026-12-26T09:19:30+00:00
+DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lockbit5
+
+partexstargroup.com By lockbit5
+RansomLook | Ransomware claim / observation | 2026-12-26T09:19:29+00:00
+Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lockbit5
+
+ctrg.co.mz By lockbit5
+RansomLook | Ransomware claim / observation | 2026-12-26T09:19:28+00:00
+CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lockbit5
+
+amparomercadogourmet.com By lockbit5
+RansomLook | Ransomware claim / observation | 2026-12-26T09:19:27+00:00
+Amparo Mercado Gourmet es un sueño familiar hecho realidad que nació hace 44 años. Una historia que... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/lockbit5
+
+Bệnh viện Đa khoa Khánh Hòa leaks (HYFLOCK)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T09:28:15+00:00
+Threat Syndicate: HYFLOCK Claimed Victim: Bệnh viện Đa khoa Khánh Hòa leaks Date Published: 2026-12-26 09:28:15 Date Discovered: 2026-12-26 10:05:25.857885 Post URL: http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1798277295623186105_0Fly58J4 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/HYFLOCK.html
+
+arkade.in (blackout)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T08:02:31+00:00
+Threat Syndicate: blackout Claimed Victim: arkade.in Date Discovered: 2026-12-26 08:02:31.749495 Post URL: http://black3gnkizshuynieigw6ejgpblb53mpasftzd6pydqpmq2vn2xf6yd.onion/post/49a3ce53-d81d-4844-92eb-0367f1c698d8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/blackout.html
+
+ROLAND BERGER (Sanguis)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T07:07:02+00:00
+Threat Syndicate: Sanguis Claimed Victim: ROLAND BERGER Date Discovered: 2026-12-26 07:07:02.270352 Post URL: http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/rolandberger Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Sanguis.html
+
+greatgray.com (2027 Dataleaks)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T07:00:00+00:00
+Threat Syndicate: 2027 Dataleaks Claimed Victim: greatgray.com Date Published: 2026-12-26 07:00:00 Date Updated (Revisited): 2026-12-26 10:06:36 Date Discovered: 2026-12-14 18:09:18.775676 Post URL: https://2027-dataleaks.at/leak/greatgray Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/2027 Dataleaks.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=1; shown=1; undated excluded=0
+SecurityWeek: OK; recent=1; shown=1; undated excluded=0
+RansomLook: OK; recent=50; shown=5; undated excluded=0
+CTI.fyi: OK; recent=4; shown=4; undated excluded=0
