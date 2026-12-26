@@ -1,0 +1,98 @@
+CYBER DAILY — 2026-12-26 17:45 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+13 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+BleepingComputer | Research / advisory | 2026-12-26T16:49:38+00:00
+Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+
+Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+BleepingComputer | Research / advisory | 2026-12-26T15:32:34+00:00
+Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+
+Kali Linux 2026.4 released with 5 new tools, GNOME 51
+BleepingComputer | Research / advisory | 2026-12-26T14:31:40+00:00
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+
+SECO Architectural Systems By qilin
+RansomLook | Ransomware claim / observation | 2026-12-26T17:20:29+00:00
+Construction Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Heinrich Klöcker GmbH & Co. KG By qilin
+RansomLook | Ransomware claim / observation | 2026-12-26T17:20:28+00:00
+Electricity, Oil & Gas Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+JPaulJones™ By qilin
+RansomLook | Ransomware claim / observation | 2026-12-26T17:20:27+00:00
+Holding Companies & Conglomerates Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Emaar Properties P.J.S.C. By obsoft
+RansomLook | Ransomware claim / observation | 2026-12-26T17:18:22+00:00
+Website: www.emaar.ae | Status: Leak | Size: 1.34TB | Country: United Arab Emirates | Updated: Dec 24, 2026 9:00 AM UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/obsoft
+
+Company #10 By obsoft
+RansomLook | Ransomware claim / observation | 2026-12-26T17:18:21+00:00
+Status: Pending | Size: 420.86GB | Country: South Korea | Updated: Dec 24, 2026 8:31 AM UTC | Deadline: 2026-12-26T21:00:00.000Z | University Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/obsoft
+
+Lahntechnik GmbH (payload)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T17:04:01+00:00
+Threat Syndicate: payload Claimed Victim: Lahntechnik GmbH Date Discovered: 2026-12-26 17:04:01.663477 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/37e69aca-3799-40a0-a4a3-70ca16037db8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/payload.html
+
+RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH (payload)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T16:08:43+00:00
+Threat Syndicate: payload Claimed Victim: RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH Date Discovered: 2026-12-26 16:08:43.235812 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/569bcae5-c371-4879-8538-651f1c30b4bf Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/payload.html
+
+FIBONA GmbH (payload)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T16:08:43+00:00
+Threat Syndicate: payload Claimed Victim: FIBONA GmbH Date Discovered: 2026-12-26 16:08:43.235812 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/d995f5aa-a86b-4c13-8868-af0b36691c98 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/payload.html
+
+Rheem Manufacturing Company (takahashi)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T11:07:44+00:00
+Threat Syndicate: takahashi Claimed Victim: Rheem Manufacturing Company Date Discovered: 2026-12-26 11:07:44.917515 Post URL: http://h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion/v/rheem Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/takahashi.html
+
+Bệnh viện Đa khoa Khánh Hòa leaks (HYFLOCK)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T09:28:15+00:00
+Threat Syndicate: HYFLOCK Claimed Victim: Bệnh viện Đa khoa Khánh Hòa leaks Date Published: 2026-12-26 09:28:15 Date Discovered: 2026-12-26 10:05:25.857885 Post URL: http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1798277295623186105_0Fly58J4 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/HYFLOCK.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=3; shown=3; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=48; shown=5; undated excluded=0
+CTI.fyi: OK; recent=8; shown=5; undated excluded=0
