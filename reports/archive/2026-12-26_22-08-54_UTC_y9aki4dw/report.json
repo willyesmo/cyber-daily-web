@@ -1,0 +1,249 @@
+{
+  "generated": "2026-12-26T22:08:54.692280+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "date": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "detail": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T16:49:38+00:00"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "date": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "detail": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T15:32:34+00:00"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "date": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "detail": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T14:31:40+00:00"
+    },
+    {
+      "title": "Blue Cross Blue Shield of North Dakota By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "f1cead1b2adda7878dc9c4a9d4e1ac5668107d05eefb3bc699f75cf3d9b83e9b",
+      "date": "Sat, 26 Dec 2026 21:19:38 GMT",
+      "detail": "Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue) We hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+ contract and member records, and 490k+ account records covering their individual, group, and stop-loss lines, with 1k+ of the contacts carrying Social Security or tax-ID numbers. The company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for \"redwire\". Publication deadline: 2026-12-28T20:03:00Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T21:19:38+00:00"
+    },
+    {
+      "title": "Eating Recovery Center By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "ae84497bf267de7ad8cbbc068edc58535e669fc347a42c51e9a23a7fe395c8a4",
+      "date": "Sat, 26 Dec 2026 21:19:37 GMT",
+      "detail": "Eating Recovery Center is the nation's leading eating-disorder treatment network, operating more than 30 centers nationwide (eatingrecovery.com, $183M revenue) We hold 3.8M+ of their records on patients treated for eating disorders, including minors: 149k+ member plan records naming 93k+ patients, 1.4M+ coverage benefit records from inpatient to outpatient care, 1.9M+ form answers with names, dates of birth, and treatment details, and 600+ payment method records. The company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for \"redwire\". Publication deadline: 2026-12-28T20:03:00Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T21:19:37+00:00"
+    },
+    {
+      "title": "Blue KC By redwire",
+      "url": "https://www.ransomlook.io//group/redwire",
+      "feed_id": "02df449db60ae8edda3d5222a3289b7ed4e5841051b30203fd83083c863f8898",
+      "date": "Sat, 26 Dec 2026 21:19:35 GMT",
+      "detail": "Blue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue) We hold 880k+ of their records: 710k+ member records with names, dates of birth, and plan details covering every plan they offer, 680k+ of them carrying Social Security Numbers, 169k+ medical and pharmacy claims naming providers and prescription drugs, including behavioral health medications, and 6.7k+ members' home addresses and phone numbers. The company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for \"redwire\". Publication deadline: 2026-12-28T20:03:00Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T21:19:35+00:00"
+    },
+    {
+      "title": "Yonsei University By obsoft",
+      "url": "https://www.ransomlook.io//group/obsoft",
+      "feed_id": "492e7a074c1bc0921fae96915e4311d504c51e50e41234ca25765e4a74bbd100",
+      "date": "Sat, 26 Dec 2026 21:19:32 GMT",
+      "detail": "Website: www.yonsei.ac.kr | Status: Pending | Size: 420.86GB | Country: South Korea | Updated: Dec 24, 2026 8:31 AM UTC | Deadline: 2026-12-26T21:00:00.000Z | University Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T21:19:32+00:00"
+    },
+    {
+      "title": "The Standard Club By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "0ae86e383b1a78354bf53045fe8b875643bf760be07b062273f80965a299fe22",
+      "date": "Sat, 26 Dec 2026 18:19:03 GMT",
+      "detail": "Accounting Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T18:19:03+00:00"
+    },
+    {
+      "title": "Yonsei Universitywww.yonsei.ac.kr (OBSOFT)",
+      "url": "https://cti.fyi/groups/OBSOFT.html",
+      "feed_id": "48ca9f8c69ad23c9163ac8beddf1000d",
+      "date": "Sat, 26 Dec 2026 21:00:00 +0000",
+      "detail": "Threat Syndicate: OBSOFT Claimed Victim: Yonsei Universitywww.yonsei.ac.kr Date Published: 2026-12-26 21:00:00 Date Updated (Revisited): 2026-12-26 21:07:55 Date Discovered: 2026-12-24 09:06:49.545893 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/rckzuspeydzjmgpdhrdabwqthcoxii Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T21:00:00+00:00"
+    },
+    {
+      "title": "Blue KC (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "a3723276da742cee643090249fb50fdc",
+      "date": "Sat, 26 Dec 2026 20:08:32 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Blue KC Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#blue-kc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T20:08:32+00:00"
+    },
+    {
+      "title": "Eating Recovery Center (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "69c62b7dbc2fc8226464a336fdbf1d35",
+      "date": "Sat, 26 Dec 2026 20:08:32 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Eating Recovery Center Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#eating-recovery-center Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T20:08:32+00:00"
+    },
+    {
+      "title": "Blue Cross Blue Shield of North Dakota (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "51dc33dbc3a87cf5c04c3e2b844f4cbe",
+      "date": "Sat, 26 Dec 2026 20:08:32 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Blue Cross Blue Shield of North Dakota Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#blue-cross-blue-shield-of-north-dakota Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T20:08:32+00:00"
+    },
+    {
+      "title": "tangramint.com (Memory Hole)",
+      "url": "https://cti.fyi/groups/Memory Hole.html",
+      "feed_id": "685aedf88b063b978f73ac19ca952d4c",
+      "date": "Sat, 26 Dec 2026 19:06:50 +0000",
+      "detail": "Threat Syndicate: Memory Hole Claimed Victim: tangramint.com Date Discovered: 2026-12-26 19:06:50.162557 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=tangramint.com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T19:06:50+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 19,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 17,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}

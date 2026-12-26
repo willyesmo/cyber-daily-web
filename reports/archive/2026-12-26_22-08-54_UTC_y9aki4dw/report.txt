@@ -1,0 +1,98 @@
+CYBER DAILY — 2026-12-26 22:08 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+13 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+BleepingComputer | Research / advisory | 2026-12-26T16:49:38+00:00
+Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+
+Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+BleepingComputer | Research / advisory | 2026-12-26T15:32:34+00:00
+Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+
+Kali Linux 2026.4 released with 5 new tools, GNOME 51
+BleepingComputer | Research / advisory | 2026-12-26T14:31:40+00:00
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+
+Blue Cross Blue Shield of North Dakota By redwire
+RansomLook | Ransomware claim / observation | 2026-12-26T21:19:38+00:00
+Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue) We hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+ contract and member records, and 490k+ account records covering their individual, group, and stop-loss lines, with 1k+ of the contacts carrying Social Security or tax-ID numbers. The company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for "redwire". Publication deadline: 2026-12-28T20:03:00Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+Eating Recovery Center By redwire
+RansomLook | Ransomware claim / observation | 2026-12-26T21:19:37+00:00
+Eating Recovery Center is the nation's leading eating-disorder treatment network, operating more than 30 centers nationwide (eatingrecovery.com, $183M revenue) We hold 3.8M+ of their records on patients treated for eating disorders, including minors: 149k+ member plan records naming 93k+ patients, 1.4M+ coverage benefit records from inpatient to outpatient care, 1.9M+ form answers with names, dates of birth, and treatment details, and 600+ payment method records. The company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for "redwire". Publication deadline: 2026-12-28T20:03:00Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+Blue KC By redwire
+RansomLook | Ransomware claim / observation | 2026-12-26T21:19:35+00:00
+Blue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue) We hold 880k+ of their records: 710k+ member records with names, dates of birth, and plan details covering every plan they offer, 680k+ of them carrying Social Security Numbers, 169k+ medical and pharmacy claims naming providers and prescription drugs, including behavioral health medications, and 6.7k+ members' home addresses and phone numbers. The company was contacted privately and did not respond. To prevent publication, a 48-hour window remains to contact us. Contact instructions were sent by email - search your inbox and spam folder for "redwire". Publication deadline: 2026-12-28T20:03:00Z Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redwire
+
+Yonsei University By obsoft
+RansomLook | Ransomware claim / observation | 2026-12-26T21:19:32+00:00
+Website: www.yonsei.ac.kr | Status: Pending | Size: 420.86GB | Country: South Korea | Updated: Dec 24, 2026 8:31 AM UTC | Deadline: 2026-12-26T21:00:00.000Z | University Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/obsoft
+
+The Standard Club By qilin
+RansomLook | Ransomware claim / observation | 2026-12-26T18:19:03+00:00
+Accounting Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/qilin
+
+Yonsei Universitywww.yonsei.ac.kr (OBSOFT)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T21:00:00+00:00
+Threat Syndicate: OBSOFT Claimed Victim: Yonsei Universitywww.yonsei.ac.kr Date Published: 2026-12-26 21:00:00 Date Updated (Revisited): 2026-12-26 21:07:55 Date Discovered: 2026-12-24 09:06:49.545893 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/rckzuspeydzjmgpdhrdabwqthcoxii Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/OBSOFT.html
+
+Blue KC (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T20:08:32+00:00
+Threat Syndicate: Redwire Claimed Victim: Blue KC Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#blue-kc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Redwire.html
+
+Eating Recovery Center (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T20:08:32+00:00
+Threat Syndicate: Redwire Claimed Victim: Eating Recovery Center Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#eating-recovery-center Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Redwire.html
+
+Blue Cross Blue Shield of North Dakota (Redwire)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T20:08:32+00:00
+Threat Syndicate: Redwire Claimed Victim: Blue Cross Blue Shield of North Dakota Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#blue-cross-blue-shield-of-north-dakota Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Redwire.html
+
+tangramint.com (Memory Hole)
+CTI.fyi | Ransomware claim / observation | 2026-12-26T19:06:50+00:00
+Threat Syndicate: Memory Hole Claimed Victim: tangramint.com Date Discovered: 2026-12-26 19:06:50.162557 Post URL: http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion/detail.html?id=tangramint.com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Memory Hole.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=3; shown=3; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=19; shown=5; undated excluded=0
+CTI.fyi: OK; recent=17; shown=5; undated excluded=0
