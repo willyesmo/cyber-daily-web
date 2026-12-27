@@ -1,0 +1,249 @@
+{
+  "generated": "2026-12-27T06:07:27.817948+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "date": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "detail": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T16:49:38+00:00"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "date": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "detail": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T15:32:34+00:00"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "date": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "detail": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T14:31:40+00:00"
+    },
+    {
+      "title": "FIBONA GmbH By payload",
+      "url": "https://www.ransomlook.io//group/payload",
+      "feed_id": "0d676baea0909397ad6544dd9d9953085d3a359f0935b569b89011be34b8ef2b",
+      "date": "Sat, 26 Dec 2026 23:23:08 GMT",
+      "detail": "FIBONA GmbH is a German family-owned company based in Wiesbaden, founded in 1982, specializing in real estate, hospitality, and investments. The company develops and manages real estate projects, operates the L\u00c9G\u00c8RE hotel brand, and provides event management services. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T23:23:08+00:00"
+    },
+    {
+      "title": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH By payload",
+      "url": "https://www.ransomlook.io//group/payload",
+      "feed_id": "cda95abac4a901c9c673617b9609a44c09095ad22af523c75415c8f836c86888",
+      "date": "Sat, 26 Dec 2026 23:23:07 GMT",
+      "detail": "RKM-Arens Anlagenbau GmbH is a German engineering and plant construction company specializing in the design, manufacturing and installation of industrial plants, piping systems, boiler equipment and steel structures. Uhlig Wel-Cor GmbH is a German manufacturer specializing in welded and clad pipes, corrosion- and erosion-resistant coatings, and components for industrial boilers and power generation facilities. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T23:23:07+00:00"
+    },
+    {
+      "title": "Lahntechnik GmbH By payload",
+      "url": "https://www.ransomlook.io//group/payload",
+      "feed_id": "5a4cbcdc00f759aa3f340c0a276156edb0d06172bfbf37f9a19f029dfcf4e7dc",
+      "date": "Sat, 26 Dec 2026 23:23:06 GMT",
+      "detail": "Lahntechnik GmbH is a German industrial company founded in 1958 and headquartered in Nassau, Germany. It specializes in the design and manufacture of customized industrial cooling systems, chillers, and process cooling solutions. The company produces approximately 14,000 cooling systems annually, serving more than 30 industries, including automotive, metallurgy, chemical, and medical technology. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T23:23:06+00:00"
+    },
+    {
+      "title": "LyondellBasell By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "b4f87d8e368bd4d3ca54245dfda41a2c98fd48f5dc8f7c6024d958ec2c1ba44c",
+      "date": "Sat, 26 Dec 2026 22:56:56 GMT",
+      "detail": "LyondellBasell is a global chemical company that produces polymers like polyethylene and polypropylene, plus olefins and chemical intermediates. It's one of the world's largest polyolefin producers and a leading licensor of polyolefin technologies. We hold LyondellBasell's full HR document management system: 259,591 files including 31,193 PDFs, OCR'd documents, employee benefit plans, parental leave policies, Word and PowerPoint files, 196,932 images \u2014 150GB from their blob storage. Our demand is $5,000,000 in BTC, Instructions to follow by email. If you do not receive them, our contact information can be found below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T22:56:56+00:00"
+    },
+    {
+      "title": "Afirme seguros MX By exodus",
+      "url": "https://www.ransomlook.io//group/exodus",
+      "feed_id": "67243747a5d5e74031b3437505827ebf7b46f71c0cb00ec2ace58a326475a820",
+      "date": "Sat, 26 Dec 2026 22:33:42 GMT",
+      "detail": "VENTA | REMEMBER CORTEX | @Azazel_A01 | Documentos \u00b7 2026-12-19 \u00b7 1 prueba Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-26T22:33:42+00:00"
+    },
+    {
+      "title": "Rheem Manufacturing Company (takahashi)",
+      "url": "https://cti.fyi/groups/takahashi.html",
+      "feed_id": "e369a3baf445f0b1bae2cac13d6d2e01",
+      "date": "Sun, 27 Dec 2026 00:00:00 +0000",
+      "detail": "Threat Syndicate: takahashi Claimed Victim: Rheem Manufacturing Company Date Published: 2026-12-27 00:00:00 Date Discovered: 2026-12-26 11:07:44.917515 Post URL: http://h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion/v/rheem Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "title": "Yonsei Universitywww.yonsei.ac.kr (OBSOFT)",
+      "url": "https://cti.fyi/groups/OBSOFT.html",
+      "feed_id": "48ca9f8c69ad23c9163ac8beddf1000d",
+      "date": "Sat, 26 Dec 2026 21:00:00 +0000",
+      "detail": "Threat Syndicate: OBSOFT Claimed Victim: Yonsei Universitywww.yonsei.ac.kr Date Published: 2026-12-26 21:00:00 Date Updated (Revisited): 2026-12-26 21:07:55 Date Discovered: 2026-12-24 09:06:49.545893 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/rckzuspeydzjmgpdhrdabwqthcoxii Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T21:00:00+00:00"
+    },
+    {
+      "title": "Blue KC (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "a3723276da742cee643090249fb50fdc",
+      "date": "Sat, 26 Dec 2026 20:08:32 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Blue KC Date Updated (Revisited): 2026-12-27 03:12:43 Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#blue-kc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T20:08:32+00:00"
+    },
+    {
+      "title": "Eating Recovery Center (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "69c62b7dbc2fc8226464a336fdbf1d35",
+      "date": "Sat, 26 Dec 2026 20:08:32 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Eating Recovery Center Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#eating-recovery-center Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T20:08:32+00:00"
+    },
+    {
+      "title": "Blue Cross Blue Shield of North Dakota (Redwire)",
+      "url": "https://cti.fyi/groups/Redwire.html",
+      "feed_id": "51dc33dbc3a87cf5c04c3e2b844f4cbe",
+      "date": "Sat, 26 Dec 2026 20:08:32 +0000",
+      "detail": "Threat Syndicate: Redwire Claimed Victim: Blue Cross Blue Shield of North Dakota Date Discovered: 2026-12-26 20:08:32.641126 Post URL: http://redwire3iwww5itwrmuvwk7z4udog7nxcvmbididr4pulqup3uzea6id.onion/#blue-cross-blue-shield-of-north-dakota Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-26T20:08:32+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 3,
+      "shown": 3,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 50,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 13,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
