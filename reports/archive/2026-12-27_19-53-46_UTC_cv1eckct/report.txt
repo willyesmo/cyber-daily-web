@@ -1,0 +1,98 @@
+CYBER DAILY — 2026-12-27 19:53 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+13 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+Wireshark 5.0.1 Released, (Sun, Dec 27th)
+SANS Internet Storm Center | Research / advisory | 2026-12-27T09:37:43+00:00
+Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33656
+
+Vodafone data breach exposes banking details of some UK customers
+BleepingComputer | Research / advisory | 2026-12-27T16:40:59+00:00
+Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+
+Rogers warns of data breach impacting internet and TV customers
+BleepingComputer | Research / advisory | 2026-12-27T15:37:46+00:00
+Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
+
+All K Dental Group of Menifee 🇺🇸 By bravox
+RansomLook | Ransomware claim / observation | 2026-12-27T19:14:59+00:00
+Dentistry, Orthodontics and Preventive Dental Care Services. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/bravox
+
+Bedford Swan Hotel and Thermal Spa By rhysida
+RansomLook | Ransomware claim / observation | 2026-12-27T17:15:07+00:00
+Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794 coaching-inn roots with an on-site thermal spa and British dining. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+aeonsemi.com By m3rx
+RansomLook | Ransomware claim / observation | 2026-12-27T15:14:43+00:00
++1(650) 308-9669 , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced networking technologies designed for applications in automotive, robotics, and intelligent machines. The company targets clients in industries requiring reliable and efficient communication systems, such as automotive and industrial sectors. Aeonsemi's solutions emphasize low power consumption and high performance, catering to the growing demands of Physical AI and edge infrastructure. Stolen: 738Gb 790k Files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/m3rx
+
+DBESL By emperador
+RansomLook | Ransomware claim / observation | 2026-12-27T14:43:00+00:00
+Deep Blue Energy Services Limited (DBESL) Nigeria, Lagos The company declares the following areas of activity: - Engineering services for the oil and gas industry. - Project management. - Equipment supply and procurement. - Selection and provision of technical personnel. - IT and data management. - Technical training. Publication scheduled: 2027-01-10 14:43:58 UTC Size: 209.0 MB Sectors: Construction, Technology Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/emperador
+
+St Cecelia Interparochial Catholic School By rhysida
+RansomLook | Ransomware claim / observation | 2026-12-27T14:15:20+00:00
+St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from PreK-3 to eighth grade. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/rhysida
+
+ChemPartner (Team13)
+CTI.fyi | Ransomware claim / observation | 2026-12-27T18:08:18+00:00
+Threat Syndicate: Team13 Claimed Victim: ChemPartner Date Discovered: 2026-12-27 18:08:18.118845 Post URL: http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/604ba778-5ec1-4390-8b58-d3386427ca38 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Team13.html
+
+HBN (Team13)
+CTI.fyi | Ransomware claim / observation | 2026-12-27T18:08:18+00:00
+Threat Syndicate: Team13 Claimed Victim: HBN Date Discovered: 2026-12-27 18:08:18.118845 Post URL: http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/c672e3c7-56be-4578-8424-8e6e81cb27f5 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Team13.html
+
+Shanghai EZI Information System (Team13)
+CTI.fyi | Ransomware claim / observation | 2026-12-27T18:08:18+00:00
+Threat Syndicate: Team13 Claimed Victim: Shanghai EZI Information System Date Discovered: 2026-12-27 18:08:18.118845 Post URL: http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/a72a7846-5505-49fb-8ae5-bcb072a56f1f Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Team13.html
+
+ORIX Asia Capital Limited (Team13)
+CTI.fyi | Ransomware claim / observation | 2026-12-27T18:08:18+00:00
+Threat Syndicate: Team13 Claimed Victim: ORIX Asia Capital Limited Date Discovered: 2026-12-27 18:08:18.118845 Post URL: http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/4d2b8b17-0ca0-4984-8432-5df92e35d0c8 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Team13.html
+
+Loxone (Samurai)
+CTI.fyi | Ransomware claim / observation | 2026-12-27T18:08:09+00:00
+Threat Syndicate: Samurai Claimed Victim: Loxone Date Discovered: 2026-12-27 18:08:09.650107 Post URL: http://samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion/breach.html?id=loxone Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://cti.fyi/groups/Samurai.html
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=0; shown=0; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=0; shown=0; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=0; shown=0; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=2; shown=2; undated excluded=0
+SecurityWeek: OK; recent=0; shown=0; undated excluded=0
+RansomLook: OK; recent=50; shown=5; undated excluded=0
+CTI.fyi: OK; recent=23; shown=5; undated excluded=0
