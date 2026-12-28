@@ -1,7 +1,49 @@
-CYBER DAILY — 2026-12-28 11:57 UTC
+CYBER DAILY — 2026-12-28 22:47 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-18 entries selected. Feed excerpts, not full-article or AI analysis.
+25 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-28T00:00:00+00:00
+SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-152654
+Fabricante: SonicWall
+Producto: SMA1000 Appliances
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-31
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654
+
+CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-28T00:00:00+00:00
+Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-139968
+Fabricante: Six Apart
+Producto: Movable Type
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-31
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; https://movabletype.org/news/2026/12/mt-933-released.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139968
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968
+
+CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-28T00:00:00+00:00
+Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-155261
+Fabricante: Rocket Software
+Producto: Rocket Terminal Emulator
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2026-12-31
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261
+
+Abuse With RMMs: The Needle in a Haystack
+Unit 42 | Research / advisory | 2026-12-28T15:00:14+00:00
+Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
 
 What happens after infection? A look at common C2 communication methods
 Securelist | Research / advisory | 2026-12-28T11:00:16+00:00
@@ -9,17 +51,41 @@ Introduction A command-and-control (C2) server is a key part of almost every att
 CVEs: Not stated in feed
 https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/
 
-Vodafone data breach exposes banking details of some UK customers
-BleepingComputer | Research / advisory | 2026-12-27T16:40:59+00:00
-Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
+Blackboard confirms security breach behind global LMS outage
+BleepingComputer | Research / advisory | 2026-12-28T21:37:41+00:00
+Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/
 
-Rogers warns of data breach impacting internet and TV customers
-BleepingComputer | Research / advisory | 2026-12-27T15:37:46+00:00
-Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]
+HaloPSA urges self-hosted users to go offline amid zero-day attacks
+BleepingComputer | Research / advisory | 2026-12-28T19:59:35+00:00
+Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
+https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+
+Mistral AI discloses breach, asks users to rotate credentials
+BleepingComputer | Research / advisory | 2026-12-28T15:45:22+00:00
+Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+
+Anthropic removes Claude app system scanner after privacy backlash
+BleepingComputer | Research / advisory | 2026-12-28T15:23:54+00:00
+Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
+
+Microsoft to disable Exchange Online basic auth by default in January
+BleepingComputer | Research / advisory | 2026-12-28T14:39:18+00:00
+Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/
+
+Mistral AI Discloses Security Breach Affecting Vibe Users
+SecurityWeek | Research / advisory | 2026-12-28T12:15:22+00:00
+An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
 
 UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack
 SecurityWeek | Research / advisory | 2026-12-28T09:57:23+00:00
@@ -45,84 +111,78 @@ PaperCut recommends disconnecting servers from the internet until patches are re
 CVEs: Not stated in feed
 https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/
 
-Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026
-SecurityWeek | Research / advisory | 2026-12-28T05:41:08+00:00
-Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .
+stoneridgeinsurance.ca By brain cipher
+RansomLook | Ransomware claim / observation | 2026-12-28T22:14:55+00:00
+StoneRidge Insurance — DATA BREACH. 17.75 GB of data was leaked, including 38,631 files: policy documents, financial data, internal strategies, and audit records. If you think yo... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/
+https://www.ransomlook.io//group/brain%20cipher
 
-175 Hospital By n0n
-RansomLook | Ransomware claim / observation | 2026-12-28T03:16:23+00:00
-military hospital · Vietnam Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Zebu Share And Wealth Managements Private Limited By bavacai
+RansomLook | Ransomware claim / observation | 2026-12-28T22:14:53+00:00
+Indian stockbroking and wealth management company serving clients across equity, futures and options, and commodity segments on the NSE, BSE and MCX exchanges with CDSL depository services. The archive holds client statements of accounts, contract notes, bill and debit summaries, margin and collateral status reports, delivery and fixed-deposit alerts, open position and allocation workings, demat holding extracts and back-office database scripts. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/bavacai
 
-Hospital Adventista de Belém By n0n
-RansomLook | Ransomware claim / observation | 2026-12-28T03:16:22+00:00
-hospital · Brazil Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Deloitte By wasp
+RansomLook | Ransomware claim / observation | 2026-12-28T21:40:15+00:00
+Website: https://www.deloitte.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:01 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/wasp
 
-Addington Hospital By n0n
-RansomLook | Ransomware claim / observation | 2026-12-28T03:16:21+00:00
-public hospital · South Africa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Krka Pharma India By wasp
+RansomLook | Ransomware claim / observation | 2026-12-28T21:40:12+00:00
+Website: https://krkapharmaindia.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:11 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/wasp
 
-AAA Northeast By n0n
-RansomLook | Ransomware claim / observation | 2026-12-28T03:16:20+00:00
-motor club and insurance · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Franklin Street By atlas
+RansomLook | Ransomware claim / observation | 2026-12-28T21:20:35+00:00
+Our extraction includes the complete group P&L with every general-ledger account to five digits, segment margins, summary dashboards and three years of budget-to-actual variance; the unpublished five-year strategic plan with headcount ramp and twelve departmental P&Ls; the board presentation with growth by line of business and named line-item variance drivers; third-party client engagements at full depth — dispositions and acquisitions with deeds, title and ownership sets, assignments, due-diligence war rooms, tenant certificates of occupancy, lease documents, expired-lease terms, per-site W-9s and business licenses; per-property management engagements with O&M manuals, as-builts, test-and-balance reports, AP commission batches and tax-and-insurance detail; company OKRs, C-suite minutes, receivership and distressed-asset files, offering memoranda and capital-markets templates; and the full brand, recruiting, HR files and office intranet corpus. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://www.ransomlook.io//group/atlas
 
-Hospital Italiano de Buenos Aires By n0n
-RansomLook | Ransomware claim / observation | 2026-12-28T03:16:19+00:00
-university hospital system · Argentina Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+samsung data public part samples (HYFLOCK)
+CTI.fyi | Ransomware claim / observation | 2026-12-28T18:17:20+00:00
+Threat Syndicate: HYFLOCK Claimed Victim: samsung data public part samples Date Published: 2026-12-28 18:17:20 Date Discovered: 2026-12-28 19:04:14.719716 Post URL: http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1798481840731745483_7Ci4cnfy Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/n0n
+https://cti.fyi/groups/HYFLOCK.html
 
-Avient Corporation (Falcon)
-CTI.fyi | Ransomware claim / observation | 2026-12-28T09:03:19+00:00
-Threat Syndicate: Falcon Claimed Victim: Avient Corporation Date Discovered: 2026-12-28 09:03:19.843340 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#avient-corporation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Kornfeld, Trudell, Bowen & Lingenbrink (Ivy Glimmer)
+CTI.fyi | Ransomware claim / observation | 2026-12-28T17:05:00+00:00
+Threat Syndicate: Ivy Glimmer Claimed Victim: Kornfeld, Trudell, Bowen & Lingenbrink Date Published: 2026-12-28 17:05:00 Date Discovered: 2026-12-28 21:08:16.430207 Post URL: http://pondkdvgg3hphaoebns45c3w3rwwet3we2efetn3sijeshuvnr3rkrqd.onion/firm2.html Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Falcon.html
+https://cti.fyi/groups/Ivy Glimmer.html
 
-C******* C*********** (Falcon)
-CTI.fyi | Ransomware claim / observation | 2026-12-28T09:03:19+00:00
-Threat Syndicate: Falcon Claimed Victim: C******* C*********** Date Discovered: 2026-12-28 09:03:19.843340 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#c-c Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+L & Co PLT (incransom)
+CTI.fyi | Ransomware claim / observation | 2026-12-28T14:00:00+00:00
+Threat Syndicate: incransom Claimed Victim: L & Co PLT Date Published: 2026-12-28 14:00:00 Date Updated (Revisited): 2026-12-28 16:04:34 Date Discovered: 2026-12-23 02:05:42.099294 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=ffb867e3-d4d6-484b-8a73-1199b656b824 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Falcon.html
+https://cti.fyi/groups/incransom.html
 
-Alliant Health Plans (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-28T01:02:00+00:00
-Threat Syndicate: N0n Claimed Victim: Alliant Health Plans Date Discovered: 2026-12-28 01:02:00.399546 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#alliant-health-plans Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+REMASA (payload)
+CTI.fyi | Ransomware claim / observation | 2026-12-28T12:08:31+00:00
+Threat Syndicate: payload Claimed Victim: REMASA Date Discovered: 2026-12-28 12:08:31.476879 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/2a5deb73-237e-42a0-aa8f-9e59e09ebea7 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://cti.fyi/groups/payload.html
 
-AvMed (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-28T01:02:00+00:00
-Threat Syndicate: N0n Claimed Victim: AvMed Date Discovered: 2026-12-28 01:02:00.399546 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#avmed Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Silbersiepe Immobilien (payload)
+CTI.fyi | Ransomware claim / observation | 2026-12-28T12:08:31+00:00
+Threat Syndicate: payload Claimed Victim: Silbersiepe Immobilien Date Discovered: 2026-12-28 12:08:31.476879 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/49af0f7d-26a0-4a99-b584-1d23ef1ad843 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
-
-Abbott Northwestern Hospital (N0n)
-CTI.fyi | Ransomware claim / observation | 2026-12-28T01:02:00+00:00
-Threat Syndicate: N0n Claimed Victim: Abbott Northwestern Hospital Date Discovered: 2026-12-28 01:02:00.399546 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#abbott-northwestern-hospital Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
+https://cti.fyi/groups/payload.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=0; shown=0; undated excluded=0
+CISA KEV: OK; recent=3; shown=3; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
 SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
-Unit 42: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
 Securelist: OK; recent=1; shown=1; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=2; shown=2; undated excluded=0
-SecurityWeek: OK; recent=5; shown=5; undated excluded=0
-RansomLook: OK; recent=30; shown=5; undated excluded=0
-CTI.fyi: OK; recent=15; shown=5; undated excluded=0
+BleepingComputer: OK; recent=7; shown=5; undated excluded=0
+SecurityWeek: OK; recent=6; shown=5; undated excluded=0
+RansomLook: OK; recent=49; shown=5; undated excluded=0
+CTI.fyi: OK; recent=13; shown=5; undated excluded=0
