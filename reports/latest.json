@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T22:47:23.654846+00:00",
+  "generated": "2026-12-29T07:27:58.164257+00:00",
   "hours": 24,
   "items": [
     {
@@ -79,6 +79,17 @@
       "published": "2026-12-28T11:00:16+00:00"
     },
     {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "date": "Mon, 28 Dec 2026 17:51:08 -0500",
+      "detail": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T22:51:08+00:00"
+    },
+    {
       "title": "Blackboard confirms security breach behind global LMS outage",
       "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
       "feed_id": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -121,17 +132,6 @@
       "kind": "Research / advisory",
       "source": "BleepingComputer",
       "published": "2026-12-28T15:23:54+00:00"
-    },
-    {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "date": "Mon, 28 Dec 2026 09:39:18 -0500",
-      "detail": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T14:39:18+00:00"
     },
     {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
@@ -178,125 +178,114 @@
       "published": "2026-12-28T07:50:08+00:00"
     },
     {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "feed_id": "https://www.securityweek.com/?p=51721",
-      "date": "Mon, 28 Dec 2026 07:27:09 +0000",
-      "detail": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-28T07:27:09+00:00"
-    },
-    {
-      "title": "stoneridgeinsurance.ca By brain cipher",
-      "url": "https://www.ransomlook.io//group/brain%20cipher",
-      "feed_id": "6f1236a025d4bf7b60669df7138683fce0820c7ac1a1ade2c1f4f928dd89eb5a",
-      "date": "Mon, 28 Dec 2026 22:14:55 GMT",
-      "detail": "StoneRidge Insurance \u2014 DATA BREACH. 17.75 GB of data was leaked, including 38,631 files: policy documents, financial data, internal strategies, and audit records. If you think yo... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #432 By n0n",
+      "url": "https://www.ransomlook.io//group/n0n",
+      "feed_id": "f0c0ca0557ed7f3f592a98cf8c3edf8fc30f0f5616ed77b1962bb88d21f2c821",
+      "date": "Tue, 29 Dec 2026 07:15:08 GMT",
+      "detail": "intellectual property law firm \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-28T22:14:55+00:00"
+      "published": "2026-12-29T07:15:08+00:00"
     },
     {
-      "title": "Zebu Share And Wealth Managements Private Limited By bavacai",
-      "url": "https://www.ransomlook.io//group/bavacai",
-      "feed_id": "8f0808aa88a544b57c0ca44c36fd7650c30c0fe3905c77c7d8e67aee32d3e9de",
-      "date": "Mon, 28 Dec 2026 22:14:53 GMT",
-      "detail": "Indian stockbroking and wealth management company serving clients across equity, futures and options, and commodity segments on the NSE, BSE and MCX exchanges with CDSL depository services. The archive holds client statements of accounts, contract notes, bill and debit summaries, margin and collateral status reports, delivery and fixed-deposit alerts, open position and allocation workings, demat holding extracts and back-office database scripts. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "V.K.D. Transport Limited By emperador",
+      "url": "https://www.ransomlook.io//group/emperador",
+      "feed_id": "594f2b18a16847a6c0980b838c97bcb1c417e76b81591ecb23d0b64830c107f1",
+      "date": "Tue, 29 Dec 2026 06:45:00 GMT",
+      "detail": "V.K.D. Transport Limited Trinidad and Tobago Year founded: 2001 Activities: - Transportation of fuel and cement - Transportation of bulk cargo - Warehouse logistics - Supply chain management The archive mainly contains financial documents (about 4,000 files) Publication scheduled: 2027-01-12 06:45:32 UTC Size: 406.0 MB Sectors: Transportation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-28T22:14:53+00:00"
+      "published": "2026-12-29T06:45:00+00:00"
     },
     {
-      "title": "Deloitte By wasp",
+      "title": "CCDRC By wasp",
       "url": "https://www.ransomlook.io//group/wasp",
-      "feed_id": "5e77ceb0c16d86fba10d6d71f710ad6197f046b381a2540ab634f31e3b4f7e89",
-      "date": "Mon, 28 Dec 2026 21:40:15 GMT",
-      "detail": "Website: https://www.deloitte.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:01 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "f0943316e7aa8df36b458b5ebd5db33e83cafd86282ec68e380966908ce85df2",
+      "date": "Tue, 29 Dec 2026 06:40:13 GMT",
+      "detail": "Website: https://www.ccdrc.pt | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 05:12 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-28T21:40:15+00:00"
+      "published": "2026-12-29T06:40:13+00:00"
     },
     {
-      "title": "Krka Pharma India By wasp",
+      "title": "TriHealth By wasp",
       "url": "https://www.ransomlook.io//group/wasp",
-      "feed_id": "61b1b494265c82f73b42485f8efc02b23daf6c98d530da0931edcefd54cdd92e",
-      "date": "Mon, 28 Dec 2026 21:40:12 GMT",
-      "detail": "Website: https://krkapharmaindia.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:11 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "feed_id": "7ae837a649dca5dffea1acc0b2336d1898a27340ae8a399cc982321c7e43224e",
+      "date": "Tue, 29 Dec 2026 06:40:10 GMT",
+      "detail": "Website: https://www.trihealth.com | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 05:08 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-28T21:40:12+00:00"
+      "published": "2026-12-29T06:40:10+00:00"
     },
     {
-      "title": "Franklin Street By atlas",
-      "url": "https://www.ransomlook.io//group/atlas",
-      "feed_id": "a224a5e02d9a27dba9b74a3d91090f0f897a56ad1212c0a3d1e32523010dd444",
-      "date": "Mon, 28 Dec 2026 21:20:35 GMT",
-      "detail": "Our extraction includes the complete group P&L with every general-ledger account to five digits, segment margins, summary dashboards and three years of budget-to-actual variance; the unpublished five-year strategic plan with headcount ramp and twelve departmental P&Ls; the board presentation with growth by line of business and named line-item variance drivers; third-party client engagements at full depth \u2014 dispositions and acquisitions with deeds, title and ownership sets, assignments, due-diligence war rooms, tenant certificates of occupancy, lease documents, expired-lease terms, per-site W-9s and business licenses; per-property management engagements with O&M manuals, as-builts, test-and-balance reports, AP commission batches and tax-and-insurance detail; company OKRs, C-suite minutes, receivership and distressed-asset files, offering memoranda and capital-markets templates; and the full brand, recruiting, HR files and office intranet corpus. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #431 By n0n",
+      "url": "https://www.ransomlook.io//group/n0n",
+      "feed_id": "8cde2687ad138bf792c1fa7b0b77c5f521d2436940cc474f38910aed317e3492",
+      "date": "Tue, 29 Dec 2026 05:15:10 GMT",
+      "detail": "full service business law firm \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-28T21:20:35+00:00"
+      "published": "2026-12-29T05:15:10+00:00"
     },
     {
-      "title": "samsung data public part samples (HYFLOCK)",
-      "url": "https://cti.fyi/groups/HYFLOCK.html",
-      "feed_id": "76fe981115db3ae1b68ccb50a855a5a1",
-      "date": "Mon, 28 Dec 2026 18:17:20 +0000",
-      "detail": "Threat Syndicate: HYFLOCK Claimed Victim: samsung data public part samples Date Published: 2026-12-28 18:17:20 Date Discovered: 2026-12-28 19:04:14.719716 Post URL: http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1798481840731745483_7Ci4cnfy Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Chewy, Inc (Falcon)",
+      "url": "https://cti.fyi/groups/Falcon.html",
+      "feed_id": "67ab0ce7e801eac2e9247ec3b452b5ff",
+      "date": "Tue, 29 Dec 2026 07:03:11 +0000",
+      "detail": "Threat Syndicate: Falcon Claimed Victim: Chewy, Inc Date Discovered: 2026-12-29 07:03:11.262543 Post URL: http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies#chewy-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-28T18:17:20+00:00"
+      "published": "2026-12-29T07:03:11+00:00"
     },
     {
-      "title": "Kornfeld, Trudell, Bowen & Lingenbrink (Ivy Glimmer)",
-      "url": "https://cti.fyi/groups/Ivy Glimmer.html",
-      "feed_id": "74d7060163b8d73533362247ab14eb5b",
-      "date": "Mon, 28 Dec 2026 17:05:00 +0000",
-      "detail": "Threat Syndicate: Ivy Glimmer Claimed Victim: Kornfeld, Trudell, Bowen & Lingenbrink Date Published: 2026-12-28 17:05:00 Date Discovered: 2026-12-28 21:08:16.430207 Post URL: http://pondkdvgg3hphaoebns45c3w3rwwet3we2efetn3sijeshuvnr3rkrqd.onion/firm2.html Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #433 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "e6b92263952146690f5f632fe265195c",
+      "date": "Tue, 29 Dec 2026 07:00:43 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #433 Date Discovered: 2026-12-29 07:00:43.009606 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-433 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-28T17:05:00+00:00"
+      "published": "2026-12-29T07:00:43+00:00"
     },
     {
-      "title": "L & Co PLT (incransom)",
-      "url": "https://cti.fyi/groups/incransom.html",
-      "feed_id": "34d4e22f6387781c605744c9df04878e",
-      "date": "Mon, 28 Dec 2026 14:00:00 +0000",
-      "detail": "Threat Syndicate: incransom Claimed Victim: L & Co PLT Date Published: 2026-12-28 14:00:00 Date Updated (Revisited): 2026-12-28 16:04:34 Date Discovered: 2026-12-23 02:05:42.099294 Post URL: http://incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion/post?id=ffb867e3-d4d6-484b-8a73-1199b656b824 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #434 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "0b945bb12ef1212688191b38ecf91b30",
+      "date": "Tue, 29 Dec 2026 07:00:43 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #434 Date Discovered: 2026-12-29 07:00:43.009606 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-434 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-28T14:00:00+00:00"
+      "published": "2026-12-29T07:00:43+00:00"
     },
     {
-      "title": "REMASA (payload)",
-      "url": "https://cti.fyi/groups/payload.html",
-      "feed_id": "210e4a0f10cda1eecfa671b4614ba27e",
-      "date": "Mon, 28 Dec 2026 12:08:31 +0000",
-      "detail": "Threat Syndicate: payload Claimed Victim: REMASA Date Discovered: 2026-12-28 12:08:31.476879 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/2a5deb73-237e-42a0-aa8f-9e59e09ebea7 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Company #435 (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "4d8ba089993329a5a8ddb1a7d0a7c779",
+      "date": "Tue, 29 Dec 2026 07:00:43 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Company #435 Date Discovered: 2026-12-29 07:00:43.009606 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#company-435 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-28T12:08:31+00:00"
+      "published": "2026-12-29T07:00:43+00:00"
     },
     {
-      "title": "Silbersiepe Immobilien (payload)",
-      "url": "https://cti.fyi/groups/payload.html",
-      "feed_id": "76d05cd8b2b5c699997bd8c2630d8520",
-      "date": "Mon, 28 Dec 2026 12:08:31 +0000",
-      "detail": "Threat Syndicate: payload Claimed Victim: Silbersiepe Immobilien Date Discovered: 2026-12-28 12:08:31.476879 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/49af0f7d-26a0-4a99-b584-1d23ef1ad843 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "espiredental.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "4ef7051c3eef6e0ee0a342cede6e4384",
+      "date": "Tue, 29 Dec 2026 07:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: espiredental.com Date Published: 2026-12-29 07:00:00 Date Discovered: 2026-12-16 16:08:56.490716 Post URL: https://2027-dataleaks.at/leak/espiredental Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-28T12:08:31+00:00"
+      "published": "2026-12-29T07:00:00+00:00"
     }
   ],
   "sources": [
@@ -373,28 +362,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 7,
+      "recent": 8,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 6,
-      "shown": 5,
+      "recent": 4,
+      "shown": 4,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 49,
+      "recent": 47,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 13,
+      "recent": 31,
       "shown": 5,
       "undated": 0
     }
