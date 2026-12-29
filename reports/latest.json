@@ -1,7 +1,79 @@
 {
-  "generated": "2026-12-29T17:26:08.126954+00:00",
+  "generated": "2026-12-29T23:47:56.642403+00:00",
   "hours": 24,
   "items": [
+    {
+      "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
+      "date": "2026-12-29",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Validator",
+        "Producto": "Nu.Validator",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-01",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://github.com/validator/validator/releases/tag/26.12.22 ; https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728",
+      "date": "2026-12-29",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "pluginsGLPI",
+        "Producto": "GenericObject",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-01",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175",
+      "date": "2026-12-29",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "GLPI Project / Teclib",
+        "Producto": "GLPI",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-01",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
+      "date": "2026-12-29",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "CAREL",
+        "Producto": "boss Supervisors",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-01",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-29T00:00:00+00:00"
+    },
     {
       "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
@@ -16,42 +88,6 @@
         "Fecha l\u00edmite indicada por CISA": "2026-12-31",
         "Uso conocido en ransomware": "Unknown",
         "Notas de CISA": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
-      "date": "2026-12-28",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Six Apart",
-        "Producto": "Movable Type",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-31",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; https://movabletype.org/news/2026/12/mt-933-released.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
-      "date": "2026-12-28",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "Rocket Software",
-        "Producto": "Rocket Terminal Emulator",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-31",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
       },
       "source": "CISA KEV",
       "published": "2026-12-28T00:00:00+00:00"
@@ -77,6 +113,28 @@
       "kind": "Research / advisory",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-29T11:22:43+00:00"
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "date": "Tue, 29 Dec 2026 15:36:45 -0500",
+      "detail": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-29T20:36:45+00:00"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "date": "Tue, 29 Dec 2026 14:17:32 -0500",
+      "detail": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-29T19:17:32+00:00"
     },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -112,26 +170,15 @@
       "published": "2026-12-29T14:43:10+00:00"
     },
     {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "date": "Tue, 29 Dec 2026 07:28:42 -0500",
-      "detail": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "feed_id": "https://www.securityweek.com/?p=51772",
+      "date": "Tue, 29 Dec 2026 17:58:28 +0000",
+      "detail": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T12:28:42+00:00"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "feed_id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "date": "Tue, 29 Dec 2026 05:56:50 -0500",
-      "detail": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T10:56:50+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-29T17:58:28+00:00"
     },
     {
       "title": "CISO Conversations: James Blake, CISO of CISOs",
@@ -178,133 +225,122 @@
       "published": "2026-12-29T10:25:43+00:00"
     },
     {
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "feed_id": "https://www.securityweek.com/?p=51761",
-      "date": "Tue, 29 Dec 2026 08:42:00 +0000",
-      "detail": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-29T08:42:00+00:00"
-    },
-    {
-      "title": "Pinewood Inc By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "37f697b59ff6950a4ea6c7457f1429b5254badda7774c6b9c053d3dfecf6429e",
-      "date": "Tue, 29 Dec 2026 17:15:42 GMT",
-      "detail": "Consumer Services Website: www.pinewoodinc.com Stolen data: 6.5 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "blendresorts.com By m3rx",
+      "url": "https://www.ransomlook.io//group/m3rx",
+      "feed_id": "c2e680ac42260a2e353bd979ee21e524938f8a9e29d4278a53e6a5826bc2b334",
+      "date": "Tue, 29 Dec 2026 22:16:08 GMT",
+      "detail": "+20 221812828 , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests' stays. The resorts are designed to blend seamlessly into their surroundings, offering both tranquility and excitement for all types of travelers. Stolen: 512 GB. 684,706 Files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T17:15:42+00:00"
+      "published": "2026-12-29T22:16:08+00:00"
     },
     {
-      "title": "PLOMBIER.IN By alduin",
-      "url": "https://www.ransomlook.io//group/alduin",
-      "feed_id": "3c61c2027d7631ee1e7e9a8f6884c7d4f96b6220a851d3e31afaf2281c15b580",
-      "date": "Tue, 29 Dec 2026 17:15:40 GMT",
-      "detail": "Date: 29 December 2026 ORCHID NETWORK / equipe.art (operating the multi-tenant web-core platform from Lacanau, Gironde, with plombier.in as the master site), a provider of websites and lead-generation tools for local French service businesses (plumbers, electricians, locksmiths and similar trades), reportedly had a leaked archive containing platform-wide credentials (global admin PIN hashes resolving to plaintext values, commercial onboarding PINs, HMAC event-signing keys, SMTP/IMAP mailbox credentials and secret admin login paths for 27 tenants), 76 customer contact and quote lead submissions with personal data (names, email addresses, phone numbers, free-text messages, timestamps and origin pages) mainly from sites such as plombier-in, bordeaux-plombier.com and plombiertoulouse.eu, associated message event logs in JSONL format, photo attachment access tokens, 27 tenant configuration files including legal entity details (company names, SIRET numbers, contact emails, phone numbers, addresses and publication directors), shared operator contacts linked to APC CANNES, platform management data (domain mappings, installation settings and invoicing configuration), and full source code archives of the web-core platform (719 PHP files). Until release: 2027-01-03 15:37 UTC +700 FILE(S) (locked) Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Oliva & Associates CPAs By insomnia",
+      "url": "https://www.ransomlook.io//group/insomnia",
+      "feed_id": "cc26410ad90c2505c37f49209a58e29a2610e90c9d066620dc25646b16acbc55",
+      "date": "Tue, 29 Dec 2026 22:15:50 GMT",
+      "detail": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks support with tailored, proactive service. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T17:15:40+00:00"
+      "published": "2026-12-29T22:15:50+00:00"
     },
     {
-      "title": "Dalian BJB Infotech Co By shiba",
-      "url": "https://www.ransomlook.io//group/shiba",
-      "feed_id": "5248cbe2e17bb7ff52a0980b197c415aa17d9298a221cc7d93c2ec8100e66148",
-      "date": "Tue, 29 Dec 2026 16:15:38 GMT",
-      "detail": "Software - China Dalian BJB Information Technology Co., Ltd. (DJB) was founded in 2005. Its website is covered in awards: \"High-Tech Enterprise\", \"Double Software Enterprise\", \"Liaoning Gazelle Enterprise\", \"Dalian Top 100 Software Company\". It obtained PIPA personal-information-protection certification and CMMI3 back in 2007. The group employs nearly 800 people, with 300+ in Dalian. Its clients are major Japanese banks, insurers, securities firms and asset managers \u2014 for whom it produces the kind of \"operation reports\" and \"prospectuses\" that are the last documents anyone wants leaked. Its official site lists no fewer than nine information-security measures: senior-management oversight with regular audits; an emergency contact system for every client project; on-site information-security inspections by clients; confidentiality pledges signed on joining and leaving; periodic security training for all staff; controlled offices with access cards and CCTV; development networks physically disconnected from all other networks and strictly managed user permissions; no personal information used in development; and security pledges for work-from-home. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Howard McCray By dark project",
+      "url": "https://www.ransomlook.io//group/dark%20project",
+      "feed_id": "68060a9590cf522477693a4c96bf2e1dab46b5d44e9e3d594bd3288fb20bcd49",
+      "date": "Tue, 29 Dec 2026 22:15:46 GMT",
+      "detail": "The company Howard McCray fell victim to a cyberattack, resulting in the theft of more than 247 GB of confidential data. The stolen data includes confidential documents, financial information, personal data, and other important information about the company. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T16:15:38+00:00"
+      "published": "2026-12-29T22:15:46+00:00"
     },
     {
-      "title": "Montview Boulevard Presbyterian Church By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "8a05a926599a3d36fea9c2ed850059c7256d048a2046eb25c6a0c811a45dbacb",
-      "date": "Tue, 29 Dec 2026 16:15:08 GMT",
-      "detail": "Religious Institutions Website: www.montview.org Stolen data: 18 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Dorsey Trailer By dark project",
+      "url": "https://www.ransomlook.io//group/dark%20project",
+      "feed_id": "901bcc8a5eda182f12b735f153ef214db33a09f61381157d5d688aa840c7efd5",
+      "date": "Tue, 29 Dec 2026 22:15:44 GMT",
+      "detail": "Due to cyberattack on Dorsey Trailer more than 154 Gb of company personal data was stolen. Leakage contains big amount of sensitive data such as personal employees documents, company's customers data, bank and financial information documents. About 248,975 files are not secured by Dorsey Trailer for now. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T16:15:08+00:00"
+      "published": "2026-12-29T22:15:44+00:00"
     },
     {
-      "title": "Greenwich House By booba team",
-      "url": "https://www.ransomlook.io//group/booba%20team",
-      "feed_id": "09f5571b2c383070c896787db76a620f0785829b0f8aca2d9771588c7fe0f35e",
-      "date": "Tue, 29 Dec 2026 16:15:07 GMT",
-      "detail": "Civic and Social Organizations Website: www.greenwichhouse.org Stolen data: 35 GB. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Greater Miami Convention & Visitors Bureau By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "310617a5ffa386edd6192033fae3732ae9051541d85281349eb1fc0f8441e1f7",
+      "date": "Tue, 29 Dec 2026 21:15:51 GMT",
+      "detail": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, 466 tables, 594,230 general ledger lines,147,647 supplier invoices, 58,465 customer invoices,21,871 unique cheques. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T16:15:07+00:00"
+      "published": "2026-12-29T21:15:51+00:00"
     },
     {
-      "title": "Quinault Indian Nation (rhysida)",
-      "url": "https://cti.fyi/groups/rhysida.html",
-      "feed_id": "a4aa75e78c32bf34aa0fb518e8b68cb6",
-      "date": "Tue, 29 Dec 2026 17:04:06 +0000",
-      "detail": "Threat Syndicate: rhysida Claimed Victim: Quinault Indian Nation Date Discovered: 2026-12-29 17:04:06.187964 Post URL: http://rhysidafc6lm7qa2mkiukbezh7zuth3i4wof4mh2audkymscjm6yegad.onion/#quinault-indian-nation Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Dalian BJB Infotech Co (Shiba)",
+      "url": "https://cti.fyi/groups/Shiba.html",
+      "feed_id": "c7a22bf71d4c091532ee1ae12396797c",
+      "date": "Tue, 29 Dec 2026 23:09:19 +0000",
+      "detail": "Threat Syndicate: Shiba Claimed Victim: Dalian BJB Infotech Co Date Discovered: 2026-12-29 23:09:19.450645 Post URL: http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/#dalian-bjb-infotech-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T17:04:06+00:00"
+      "published": "2026-12-29T23:09:19+00:00"
     },
     {
-      "title": "Pinewood Inc (Booba Project)",
-      "url": "https://cti.fyi/groups/Booba Project.html",
-      "feed_id": "fd7a1566b095b94b19b4020806219ad6",
-      "date": "Tue, 29 Dec 2026 15:22:01 +0000",
-      "detail": "Threat Syndicate: Booba Project Claimed Victim: Pinewood Inc Date Published: 2026-12-29 15:22:01 Date Discovered: 2026-12-29 16:02:44.722957 Post URL: http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/#pinewood-inc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "gpdgroup.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "baedada3e6aeb6a59551c796e91f2715",
+      "date": "Tue, 29 Dec 2026 23:08:45 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: gpdgroup.com Date Discovered: 2026-12-29 23:08:45.833786 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/gpdgroupcom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T15:22:01+00:00"
+      "published": "2026-12-29T23:08:45+00:00"
     },
     {
-      "title": "ELECTRONIC PROCESSING SERVICES LLC (Booba Project)",
-      "url": "https://cti.fyi/groups/Booba Project.html",
-      "feed_id": "8d1d49346bfeaf223960f8b6a1fa397d",
-      "date": "Tue, 29 Dec 2026 14:57:21 +0000",
-      "detail": "Threat Syndicate: Booba Project Claimed Victim: ELECTRONIC PROCESSING SERVICES LLC Date Published: 2026-12-29 14:57:21 Date Discovered: 2026-12-29 15:04:26.660169 Post URL: http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/#electronic-processing-services-llc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "mccabes.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "4c3f9595904204b2fefc6fb1b1578969",
+      "date": "Tue, 29 Dec 2026 23:08:45 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: mccabes.com Date Discovered: 2026-12-29 23:08:45.833786 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/mccabes Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T14:57:21+00:00"
+      "published": "2026-12-29T23:08:45+00:00"
     },
     {
-      "title": "Galax Police Dept (Booba Project)",
-      "url": "https://cti.fyi/groups/Booba Project.html",
-      "feed_id": "7ea6b2ceeaa041865840cb620709e039",
-      "date": "Tue, 29 Dec 2026 14:45:05 +0000",
-      "detail": "Threat Syndicate: Booba Project Claimed Victim: Galax Police Dept Date Published: 2026-12-29 14:45:05 Date Discovered: 2026-12-29 15:04:26.660169 Post URL: http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/#galax-police-dept Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "blendresorts.com (m3rx)",
+      "url": "https://cti.fyi/groups/m3rx.html",
+      "feed_id": "4f2a11fc6a959eebc256900b77aebe07",
+      "date": "Tue, 29 Dec 2026 21:05:52 +0000",
+      "detail": "Threat Syndicate: m3rx Claimed Victim: blendresorts.com Date Discovered: 2026-12-29 21:05:52.416262 Post URL: http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion/#blendresorts-com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T14:45:05+00:00"
+      "published": "2026-12-29T21:05:52+00:00"
     },
     {
-      "title": "Southwest Water Authority (Booba Project)",
-      "url": "https://cti.fyi/groups/Booba Project.html",
-      "feed_id": "470f05e1989317f6f7674d91b5230d5c",
-      "date": "Tue, 29 Dec 2026 14:42:28 +0000",
-      "detail": "Threat Syndicate: Booba Project Claimed Victim: Southwest Water Authority Date Published: 2026-12-29 14:42:28 Date Discovered: 2026-12-29 15:04:26.660169 Post URL: http://7t3zi3e7ki6iseun77ofqtr6wmbpgnpc2ada6gstcxp54lw6q2zb7jad.onion/#southwest-water-authority Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Dorsey Trailer (Dark Project)",
+      "url": "https://cti.fyi/groups/Dark Project.html",
+      "feed_id": "460e7bf8588b4230d081f9fb74239df2",
+      "date": "Tue, 29 Dec 2026 20:42:51 +0000",
+      "detail": "Threat Syndicate: Dark Project Claimed Victim: Dorsey Trailer Date Published: 2026-12-29 20:42:51 Date Discovered: 2026-12-29 21:06:22.015788 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dorsey-trailer Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T14:42:28+00:00"
+      "published": "2026-12-29T20:42:51+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 3,
-      "shown": 3,
+      "recent": 7,
+      "shown": 5,
       "undated": 0
     },
     {
@@ -373,28 +409,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 10,
+      "recent": 9,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 6,
+      "recent": 7,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 48,
+      "recent": 42,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 10,
+      "recent": 29,
       "shown": 5,
       "undated": 0
     }
