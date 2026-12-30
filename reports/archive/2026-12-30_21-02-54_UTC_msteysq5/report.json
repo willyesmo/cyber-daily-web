@@ -1,0 +1,416 @@
+{
+  "generated": "2026-12-30T21:02:54.980631+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Trellix",
+        "Producto": "Trellix HX Console",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.trellix.com/trust/information-security/security-advisory/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Broadcom",
+        "Producto": "VMware vCenter",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Trellix",
+        "Producto": "Trellix HX Console",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Trellix",
+        "Producto": "Trellix HX Console",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "PaperCut",
+        "Producto": "PaperCut NG/MF",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "date": "Wed, 30 Dec 2026 11:31:42 -0500",
+      "detail": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T16:31:42+00:00"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "date": "Wed, 30 Dec 2026 10:26:18 -0500",
+      "detail": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T15:26:18+00:00"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "date": "Wed, 30 Dec 2026 08:58:29 -0500",
+      "detail": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T13:58:29+00:00"
+    },
+    {
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "date": "Wed, 30 Dec 2026 08:10:18 -0500",
+      "detail": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T13:10:18+00:00"
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "feed_id": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "date": "Wed, 30 Dec 2026 07:51:52 -0500",
+      "detail": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T12:51:52+00:00"
+    },
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "feed_id": "https://www.securityweek.com/?p=51785",
+      "date": "Wed, 30 Dec 2026 17:34:33 +0000",
+      "detail": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-30T17:34:33+00:00"
+    },
+    {
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "feed_id": "https://www.securityweek.com/?p=51782",
+      "date": "Wed, 30 Dec 2026 09:06:43 +0000",
+      "detail": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-30T09:06:43+00:00"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "feed_id": "https://www.securityweek.com/?p=51779",
+      "date": "Wed, 30 Dec 2026 09:03:21 +0000",
+      "detail": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-30T09:03:21+00:00"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "feed_id": "https://www.securityweek.com/?p=51776",
+      "date": "Wed, 30 Dec 2026 08:22:42 +0000",
+      "detail": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-30T08:22:42+00:00"
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "feed_id": "https://www.securityweek.com/?p=51774",
+      "date": "Wed, 30 Dec 2026 07:23:20 +0000",
+      "detail": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-30T07:23:20+00:00"
+    },
+    {
+      "title": "US Conec By rhysida",
+      "url": "https://www.ransomlook.io//group/rhysida",
+      "feed_id": "9743878dacaa1acdff1d2e4becf53c1da2a776e505f5c3fc0ff75166f326b675",
+      "date": "Wed, 30 Dec 2026 20:15:39 GMT",
+      "detail": "US Conec 3,787,887, 4.3 TB1. Employee PII.Full names, Social Security numbers, dates of birth, home addresses, salaries, gender, and bonus targets.2. Identity documents.I-9 forms, W-4 forms, copies of driver licenses and Social Security cards, passports, marriage licenses.3. Medical and HR files.Doctor notes, garnishment orders, severance agreements, offer letters, payroll registers.4. Customer data.Contacts, phone numbers, emails, prices, discounts, open receivables, shipment records.5. Financial data.P&L, balance sheet, cash flow, five-year plan, dividends, bank letters, corporate cards.6. Export control.ITAR technical data, DS-4076 forms, and voluntary self-disclosure.7. Email.358,798 messages, including customer and shareholder correspondence. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-30T20:15:39+00:00"
+    },
+    {
+      "title": "Inner Net By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "ac7e6af4c1376dab61eefd4cf0ad2c43dd7f432516640d296bd687eb107d264f",
+      "date": "Wed, 30 Dec 2026 18:15:39 GMT",
+      "detail": "Business Services Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-30T18:15:39+00:00"
+    },
+    {
+      "title": "Berger Logistik By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "0fdd2d82c79f44a4372b6c0cd70c9a4fe5a24481bcf7bad24e21a6f44a0d78b1",
+      "date": "Wed, 30 Dec 2026 18:15:38 GMT",
+      "detail": "Manufacturing Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-30T18:15:38+00:00"
+    },
+    {
+      "title": "Amerilodge Group By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "0d2b186ba8d5f3a8d43b09c9c1ce3c8f73e302709af062ec1efafa3a2dc1e981",
+      "date": "Wed, 30 Dec 2026 18:15:37 GMT",
+      "detail": "Hospitality Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-30T18:15:37+00:00"
+    },
+    {
+      "title": "National Beverage By qilin",
+      "url": "https://www.ransomlook.io//group/qilin",
+      "feed_id": "6dbdcf9ecd92f3f496e95ff72ecfee93eb7d1d0f86294e75cddd31acfb829513",
+      "date": "Wed, 30 Dec 2026 18:15:35 GMT",
+      "detail": "Food & Beverage Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-30T18:15:35+00:00"
+    },
+    {
+      "title": "arnamarketing.com (BrainCipher)",
+      "url": "https://cti.fyi/groups/BrainCipher.html",
+      "feed_id": "cc70cc56be85b0053dc54967bcac719e",
+      "date": "Wed, 30 Dec 2026 20:00:39 +0000",
+      "detail": "Threat Syndicate: BrainCipher Claimed Victim: arnamarketing.com Date Discovered: 2026-12-30 20:00:39.350976 Post URL: http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/arnamarketing-com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-30T20:00:39+00:00"
+    },
+    {
+      "title": "US Conec (rhysida)",
+      "url": "https://cti.fyi/groups/rhysida.html",
+      "feed_id": "a776a59fcf6b4313e85c953b4c804936",
+      "date": "Wed, 30 Dec 2026 19:09:12 +0000",
+      "detail": "Threat Syndicate: rhysida Claimed Victim: US Conec Date Discovered: 2026-12-30 19:09:12.537967 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#us-conec Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-30T19:09:12+00:00"
+    },
+    {
+      "title": "Intel (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "4a3ad4cce20883fc40120d1b1a53cf92",
+      "date": "Wed, 30 Dec 2026 18:12:30 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Intel Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#intel Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-30T18:12:30+00:00"
+    },
+    {
+      "title": "NVIDIA (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "50dd908ff0a307dcd0e06b6af888f850",
+      "date": "Wed, 30 Dec 2026 18:12:30 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: NVIDIA Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#nvidia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-30T18:12:30+00:00"
+    },
+    {
+      "title": "Ecopetrol (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "74d22f6349a8242416887020b0e3a90e",
+      "date": "Wed, 30 Dec 2026 18:12:30 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Ecopetrol Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#ecopetrol Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-30T18:12:30+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 12,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "FAILED: ParseError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 7,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 5,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 39,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 31,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
