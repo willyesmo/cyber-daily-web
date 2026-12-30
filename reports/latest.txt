@@ -1,6 +1,6 @@
-CYBER DAILY — 2026-12-29 23:47 UTC
+CYBER DAILY — 2026-12-30 06:53 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
-27 entries selected. Feed excerpts, not full-article or AI analysis.
+26 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
 CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability
@@ -50,18 +50,6 @@ Fecha límite indicada por CISA: 2027-01-01
 Uso conocido en ransomware: Unknown
 Notas de CISA: https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358
 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358
-
-CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability
-CISA KEV | Known exploitation / catalog addition | 2026-12-28T00:00:00+00:00
-SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
-CVEs: CVE-2026-152654
-Fabricante: SonicWall
-Producto: SMA1000 Appliances
-Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Fecha límite indicada por CISA: 2026-12-31
-Uso conocido en ransomware: Unknown
-Notas de CISA: https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654
-https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654
 
 ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)
 SANS Internet Storm Center | Research / advisory | 2026-12-29T15:39:31+00:00
@@ -135,68 +123,68 @@ Halo has patched all hosted instances, but threat actors are targeting self-host
 CVEs: Not stated in feed
 https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
 
-blendresorts.com By m3rx
-RansomLook | Ransomware claim / observation | 2026-12-29T22:16:08+00:00
-+20 221812828 , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests' stays. The resorts are designed to blend seamlessly into their surroundings, offering both tranquility and excitement for all types of travelers. Stolen: 512 GB. 684,706 Files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CommonSpirit By obsoft
+RansomLook | Ransomware claim / observation | 2026-12-30T06:15:28+00:00
+Website: www.commonspirit.org | Status: Exposed | Size: — | Country: United States | Updated: Dec 30, 2026 4:37 AM UTC | Deadline: 2027-01-07T18:00:00.000Z | CommonSpirit Health 1,242,847 Unique portal patients 41,716 Providers by NPI 931,534 Unique referrals 102,482 Unique appointments Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/m3rx
+https://www.ransomlook.io//group/obsoft
 
-Oliva & Associates CPAs By insomnia
-RansomLook | Ransomware claim / observation | 2026-12-29T22:15:50+00:00
-Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks support with tailored, proactive service. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross and Blue Shield of Texas By n0n
+RansomLook | Ransomware claim / observation | 2026-12-30T04:15:29+00:00
+health insurance · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/insomnia
+https://www.ransomlook.io//group/n0n
 
-Howard McCray By dark project
-RansomLook | Ransomware claim / observation | 2026-12-29T22:15:46+00:00
-The company Howard McCray fell victim to a cyberattack, resulting in the theft of more than 247 GB of confidential data. The stolen data includes confidential documents, financial information, personal data, and other important information about the company. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross Blue Shield of Oklahoma By n0n
+RansomLook | Ransomware claim / observation | 2026-12-30T04:15:28+00:00
+health insurance · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/dark%20project
+https://www.ransomlook.io//group/n0n
 
-Dorsey Trailer By dark project
-RansomLook | Ransomware claim / observation | 2026-12-29T22:15:44+00:00
-Due to cyberattack on Dorsey Trailer more than 154 Gb of company personal data was stolen. Leakage contains big amount of sensitive data such as personal employees documents, company's customers data, bank and financial information documents. About 248,975 files are not secured by Dorsey Trailer for now. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross and Blue Shield of Montana By n0n
+RansomLook | Ransomware claim / observation | 2026-12-30T04:15:27+00:00
+health insurance · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/dark%20project
+https://www.ransomlook.io//group/n0n
 
-Greater Miami Convention & Visitors Bureau By rhysida
-RansomLook | Ransomware claim / observation | 2026-12-29T21:15:51+00:00
-Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, 466 tables, 594,230 general ledger lines,147,647 supplier invoices, 58,465 customer invoices,21,871 unique cheques. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross and Blue Shield of Illinois By n0n
+RansomLook | Ransomware claim / observation | 2026-12-30T04:15:26+00:00
+health insurance · United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/rhysida
+https://www.ransomlook.io//group/n0n
 
-Dalian BJB Infotech Co (Shiba)
-CTI.fyi | Ransomware claim / observation | 2026-12-29T23:09:19+00:00
-Threat Syndicate: Shiba Claimed Victim: Dalian BJB Infotech Co Date Discovered: 2026-12-29 23:09:19.450645 Post URL: http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/#dalian-bjb-infotech-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CDN Backup Archive (shinyhunters)
+CTI.fyi | Ransomware claim / observation | 2026-12-30T06:01:41+00:00
+Threat Syndicate: shinyhunters Claimed Victim: CDN Backup Archive Date Updated (Revisited): 2026-12-30 06:01:44 Date Discovered: 2026-12-30 06:01:41.977910 Post URL: http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Shiba.html
+https://cti.fyi/groups/shinyhunters.html
 
-gpdgroup.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-29T23:08:45+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: gpdgroup.com Date Discovered: 2026-12-29 23:08:45.833786 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/gpdgroupcom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CommonSpiritwww.commonspirit.org (OBSOFT)
+CTI.fyi | Ransomware claim / observation | 2026-12-30T04:37:00+00:00
+Threat Syndicate: OBSOFT Claimed Victim: CommonSpiritwww.commonspirit.org Date Published: 2026-12-30 04:37:00 Date Discovered: 2026-12-30 05:06:46.338292 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/pypgxdpkglybakvagozysqiobsjowe Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/OBSOFT.html
 
-mccabes.com (2027 Dataleaks)
-CTI.fyi | Ransomware claim / observation | 2026-12-29T23:08:45+00:00
-Threat Syndicate: 2027 Dataleaks Claimed Victim: mccabes.com Date Discovered: 2026-12-29 23:08:45.833786 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/mccabes Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross and Blue Shield of Illinois (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-30T03:02:26+00:00
+Threat Syndicate: N0n Claimed Victim: Blue Cross and Blue Shield of Illinois Date Discovered: 2026-12-30 03:02:26.988132 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#blue-cross-and-blue-shield-of-illinois Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/2027 Dataleaks.html
+https://cti.fyi/groups/N0n.html
 
-blendresorts.com (m3rx)
-CTI.fyi | Ransomware claim / observation | 2026-12-29T21:05:52+00:00
-Threat Syndicate: m3rx Claimed Victim: blendresorts.com Date Discovered: 2026-12-29 21:05:52.416262 Post URL: http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion/#blendresorts-com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross and Blue Shield of Montana (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-30T03:02:26+00:00
+Threat Syndicate: N0n Claimed Victim: Blue Cross and Blue Shield of Montana Date Discovered: 2026-12-30 03:02:26.988132 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#blue-cross-and-blue-shield-of-montana Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/m3rx.html
+https://cti.fyi/groups/N0n.html
 
-Dorsey Trailer (Dark Project)
-CTI.fyi | Ransomware claim / observation | 2026-12-29T20:42:51+00:00
-Threat Syndicate: Dark Project Claimed Victim: Dorsey Trailer Date Published: 2026-12-29 20:42:51 Date Discovered: 2026-12-29 21:06:22.015788 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dorsey-trailer Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Blue Cross Blue Shield of Oklahoma (N0n)
+CTI.fyi | Ransomware claim / observation | 2026-12-30T03:02:26+00:00
+Threat Syndicate: N0n Claimed Victim: Blue Cross Blue Shield of Oklahoma Date Discovered: 2026-12-30 03:02:26.988132 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#blue-cross-blue-shield-of-oklahoma Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/Dark Project.html
+https://cti.fyi/groups/N0n.html
 
 SOURCE COVERAGE
-CISA KEV: OK; recent=7; shown=5; undated excluded=0
+CISA KEV: OK; recent=4; shown=4; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
 SANS Internet Storm Center: OK; recent=2; shown=2; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
@@ -209,4 +197,4 @@ Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
 BleepingComputer: OK; recent=9; shown=5; undated excluded=0
 SecurityWeek: OK; recent=7; shown=5; undated excluded=0
 RansomLook: OK; recent=42; shown=5; undated excluded=0
-CTI.fyi: OK; recent=29; shown=5; undated excluded=0
+CTI.fyi: OK; recent=38; shown=5; undated excluded=0

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:47:56.642403+00:00",
+  "generated": "2026-12-30T06:53:53.466811+00:00",
   "hours": 24,
   "items": [
     {
@@ -73,24 +73,6 @@
       },
       "source": "CISA KEV",
       "published": "2026-12-29T00:00:00+00:00"
-    },
-    {
-      "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
-      "date": "2026-12-28",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "SonicWall",
-        "Producto": "SMA1000 Appliances",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2026-12-31",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-28T00:00:00+00:00"
     },
     {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
@@ -225,122 +207,122 @@
       "published": "2026-12-29T10:25:43+00:00"
     },
     {
-      "title": "blendresorts.com By m3rx",
-      "url": "https://www.ransomlook.io//group/m3rx",
-      "feed_id": "c2e680ac42260a2e353bd979ee21e524938f8a9e29d4278a53e6a5826bc2b334",
-      "date": "Tue, 29 Dec 2026 22:16:08 GMT",
-      "detail": "+20 221812828 , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests' stays. The resorts are designed to blend seamlessly into their surroundings, offering both tranquility and excitement for all types of travelers. Stolen: 512 GB. 684,706 Files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "CommonSpirit By obsoft",
+      "url": "https://www.ransomlook.io//group/obsoft",
+      "feed_id": "9377f84dd55fedbf88407cef28d0bfc467f4b07245744f589a35c129a3604d6b",
+      "date": "Wed, 30 Dec 2026 06:15:28 GMT",
+      "detail": "Website: www.commonspirit.org | Status: Exposed | Size: \u2014 | Country: United States | Updated: Dec 30, 2026 4:37 AM UTC | Deadline: 2027-01-07T18:00:00.000Z | CommonSpirit Health 1,242,847 Unique portal patients 41,716 Providers by NPI 931,534 Unique referrals 102,482 Unique appointments Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T22:16:08+00:00"
+      "published": "2026-12-30T06:15:28+00:00"
     },
     {
-      "title": "Oliva & Associates CPAs By insomnia",
-      "url": "https://www.ransomlook.io//group/insomnia",
-      "feed_id": "cc26410ad90c2505c37f49209a58e29a2610e90c9d066620dc25646b16acbc55",
-      "date": "Tue, 29 Dec 2026 22:15:50 GMT",
-      "detail": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks support with tailored, proactive service. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross and Blue Shield of Texas By n0n",
+      "url": "https://www.ransomlook.io//group/n0n",
+      "feed_id": "ccc72bf3cb277df48eb01d73e21e185b11f07d7abe787095e75b3cea72e69eda",
+      "date": "Wed, 30 Dec 2026 04:15:29 GMT",
+      "detail": "health insurance \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T22:15:50+00:00"
+      "published": "2026-12-30T04:15:29+00:00"
     },
     {
-      "title": "Howard McCray By dark project",
-      "url": "https://www.ransomlook.io//group/dark%20project",
-      "feed_id": "68060a9590cf522477693a4c96bf2e1dab46b5d44e9e3d594bd3288fb20bcd49",
-      "date": "Tue, 29 Dec 2026 22:15:46 GMT",
-      "detail": "The company Howard McCray fell victim to a cyberattack, resulting in the theft of more than 247 GB of confidential data. The stolen data includes confidential documents, financial information, personal data, and other important information about the company. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross Blue Shield of Oklahoma By n0n",
+      "url": "https://www.ransomlook.io//group/n0n",
+      "feed_id": "80b55c26d96bbaf872356189658ed1b06746be687054266337dbf9bd900fbe86",
+      "date": "Wed, 30 Dec 2026 04:15:28 GMT",
+      "detail": "health insurance \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T22:15:46+00:00"
+      "published": "2026-12-30T04:15:28+00:00"
     },
     {
-      "title": "Dorsey Trailer By dark project",
-      "url": "https://www.ransomlook.io//group/dark%20project",
-      "feed_id": "901bcc8a5eda182f12b735f153ef214db33a09f61381157d5d688aa840c7efd5",
-      "date": "Tue, 29 Dec 2026 22:15:44 GMT",
-      "detail": "Due to cyberattack on Dorsey Trailer more than 154 Gb of company personal data was stolen. Leakage contains big amount of sensitive data such as personal employees documents, company's customers data, bank and financial information documents. About 248,975 files are not secured by Dorsey Trailer for now. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross and Blue Shield of Montana By n0n",
+      "url": "https://www.ransomlook.io//group/n0n",
+      "feed_id": "b866548bfb17cd73ca25ed4fc556ddf89c21afbd4891aad3bff448d1e98f56ae",
+      "date": "Wed, 30 Dec 2026 04:15:27 GMT",
+      "detail": "health insurance \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T22:15:44+00:00"
+      "published": "2026-12-30T04:15:27+00:00"
     },
     {
-      "title": "Greater Miami Convention & Visitors Bureau By rhysida",
-      "url": "https://www.ransomlook.io//group/rhysida",
-      "feed_id": "310617a5ffa386edd6192033fae3732ae9051541d85281349eb1fc0f8441e1f7",
-      "date": "Tue, 29 Dec 2026 21:15:51 GMT",
-      "detail": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, 466 tables, 594,230 general ledger lines,147,647 supplier invoices, 58,465 customer invoices,21,871 unique cheques. More Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross and Blue Shield of Illinois By n0n",
+      "url": "https://www.ransomlook.io//group/n0n",
+      "feed_id": "9ba8ae603866ccb3c46ef5838d36bc207ba14a8f6578e81bcf55e6f8accd059a",
+      "date": "Wed, 30 Dec 2026 04:15:26 GMT",
+      "detail": "health insurance \u00b7 United States Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-29T21:15:51+00:00"
+      "published": "2026-12-30T04:15:26+00:00"
     },
     {
-      "title": "Dalian BJB Infotech Co (Shiba)",
-      "url": "https://cti.fyi/groups/Shiba.html",
-      "feed_id": "c7a22bf71d4c091532ee1ae12396797c",
-      "date": "Tue, 29 Dec 2026 23:09:19 +0000",
-      "detail": "Threat Syndicate: Shiba Claimed Victim: Dalian BJB Infotech Co Date Discovered: 2026-12-29 23:09:19.450645 Post URL: http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/#dalian-bjb-infotech-co Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "CDN Backup Archive (shinyhunters)",
+      "url": "https://cti.fyi/groups/shinyhunters.html",
+      "feed_id": "21366a3d8ff418781d907a27bb132e1b",
+      "date": "Wed, 30 Dec 2026 06:01:41 +0000",
+      "detail": "Threat Syndicate: shinyhunters Claimed Victim: CDN Backup Archive Date Updated (Revisited): 2026-12-30 06:01:44 Date Discovered: 2026-12-30 06:01:41.977910 Post URL: http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion/ Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T23:09:19+00:00"
+      "published": "2026-12-30T06:01:41+00:00"
     },
     {
-      "title": "gpdgroup.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "baedada3e6aeb6a59551c796e91f2715",
-      "date": "Tue, 29 Dec 2026 23:08:45 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: gpdgroup.com Date Discovered: 2026-12-29 23:08:45.833786 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/gpdgroupcom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "CommonSpiritwww.commonspirit.org (OBSOFT)",
+      "url": "https://cti.fyi/groups/OBSOFT.html",
+      "feed_id": "713c277d4afa1ed3e5c804448347b98b",
+      "date": "Wed, 30 Dec 2026 04:37:00 +0000",
+      "detail": "Threat Syndicate: OBSOFT Claimed Victim: CommonSpiritwww.commonspirit.org Date Published: 2026-12-30 04:37:00 Date Discovered: 2026-12-30 05:06:46.338292 Post URL: http://6hzpdc5pxt57jmjxyegwjyhcinr2z3ajucizndehykz7zfrtaptln5qd.onion/posts/pypgxdpkglybakvagozysqiobsjowe Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T23:08:45+00:00"
+      "published": "2026-12-30T04:37:00+00:00"
     },
     {
-      "title": "mccabes.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "4c3f9595904204b2fefc6fb1b1578969",
-      "date": "Tue, 29 Dec 2026 23:08:45 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: mccabes.com Date Discovered: 2026-12-29 23:08:45.833786 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/mccabes Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross and Blue Shield of Illinois (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "78653ebd59e8f76ecf5b2b1e4f8d56c2",
+      "date": "Wed, 30 Dec 2026 03:02:26 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Blue Cross and Blue Shield of Illinois Date Discovered: 2026-12-30 03:02:26.988132 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#blue-cross-and-blue-shield-of-illinois Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T23:08:45+00:00"
+      "published": "2026-12-30T03:02:26+00:00"
     },
     {
-      "title": "blendresorts.com (m3rx)",
-      "url": "https://cti.fyi/groups/m3rx.html",
-      "feed_id": "4f2a11fc6a959eebc256900b77aebe07",
-      "date": "Tue, 29 Dec 2026 21:05:52 +0000",
-      "detail": "Threat Syndicate: m3rx Claimed Victim: blendresorts.com Date Discovered: 2026-12-29 21:05:52.416262 Post URL: http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion/#blendresorts-com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross and Blue Shield of Montana (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "699a53ad4300b46ac85cae59ef53071e",
+      "date": "Wed, 30 Dec 2026 03:02:26 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Blue Cross and Blue Shield of Montana Date Discovered: 2026-12-30 03:02:26.988132 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#blue-cross-and-blue-shield-of-montana Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T21:05:52+00:00"
+      "published": "2026-12-30T03:02:26+00:00"
     },
     {
-      "title": "Dorsey Trailer (Dark Project)",
-      "url": "https://cti.fyi/groups/Dark Project.html",
-      "feed_id": "460e7bf8588b4230d081f9fb74239df2",
-      "date": "Tue, 29 Dec 2026 20:42:51 +0000",
-      "detail": "Threat Syndicate: Dark Project Claimed Victim: Dorsey Trailer Date Published: 2026-12-29 20:42:51 Date Discovered: 2026-12-29 21:06:22.015788 Post URL: http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dorsey-trailer Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Blue Cross Blue Shield of Oklahoma (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "afd2c065f012b039652c632a2300dbd7",
+      "date": "Wed, 30 Dec 2026 03:02:26 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Blue Cross Blue Shield of Oklahoma Date Discovered: 2026-12-30 03:02:26.988132 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#blue-cross-blue-shield-of-oklahoma Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2026-12-29T20:42:51+00:00"
+      "published": "2026-12-30T03:02:26+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 7,
-      "shown": 5,
+      "recent": 4,
+      "shown": 4,
       "undated": 0
     },
     {
@@ -430,7 +412,7 @@
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 29,
+      "recent": 38,
       "shown": 5,
       "undated": 0
     }
