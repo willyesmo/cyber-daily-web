@@ -1,0 +1,438 @@
+{
+  "generated": "2026-12-31T23:45:46.689442+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+      "date": "2026-12-31",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Halo Service Solutions",
+        "Producto": "HaloPSA",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-03",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306 ; https://www.usehalo.com/checking-for-a-halo2shell-exploit ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Trellix",
+        "Producto": "Trellix HX Console",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.trellix.com/trust/information-security/security-advisory/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Broadcom",
+        "Producto": "VMware vCenter",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Trellix",
+        "Producto": "Trellix HX Console",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101",
+      "date": "2026-12-30",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Trellix",
+        "Producto": "Trellix HX Console",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "feed_id": "https://isc.sans.edu/diary/rss/33664",
+      "date": "Thu, 31 Dec 2026 12:39:55 GMT",
+      "detail": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-31T12:39:55+00:00"
+    },
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "feed_id": "https://www.microsoft.com/en-us/security/blog/?p=151681",
+      "date": "Thu, 31 Dec 2026 20:00:00 +0000",
+      "detail": "AI is fundamentally changing the economics of cyberattacks. Attackers can pursue more targets, discover exploitable weaknesses, and adapt their techniques at increasingly lower costs. For defenders, the challenge is not only keeping pace with these attacks but doing so economically across their entire digital estate. Recent research from CyberWarBench highlights an emerging economic asymmetry in AI-powered cyber operations. In controlled experiments, the highest-scoring open-weight attacker operated at a median inference cost of just $0.58 per run, while the highest-scoring defender, Claude Mythos 5.2, incurred a median inference cost of $13.05 per run, roughly 22 times higher in specific evaluations. Although these figures reflect different tasks and do not establish a universal attack-to-defense cost ratio, they illustrate the fundamental challenge: capable offensive AI can operate at very low marginal cost, while high-performing AI-powered defense may require substantially greater inference expenditure. Recent Microsoft Threat Intelligence research further illustrates this challenge, identifying a five-day campaign targeting 25 distinct hostnames belonging to financial institutions, with an estimated AI inference cost of approximately $30 over the entire campaign. Changing this equation requires advancing two frontiers of AI: what intelligence can accomplish and the cost of achieving those outcomes. As Microsoft CEO and Chairman Satya Nadella explores in The Two Frontiers of Intelligence , improving the economics of intelligence opens up new possibilities for what organizations can achieve. In cybersecurity, this means expanding advanced security testing across more applications, uncovering vulnerabilities earlier, and continuously strengthening defenses without a proportional increase in spending. Today, we are advancing both frontiers with MAI Cyber 2 Flash now available in MDASH in select regions, with availability in Microsoft Perception targeted for the first quarter of 2027 . In internal MDASH evaluations, MAI Cyber 2 Flash achieved an 85.14% vulnerability discovery task success rate compared with 90.70% for GPT-6 Cyber, at approximately 11% of the model inference cost. To further lower the barrier to advanced vulnerability discovery, eligible MDASH customers accessing MAI Cyber 2 Flash through Microsoft Foundry can receive a 50% discount on applicable model inference charges through May 31, 2027. Learn more about the research and innovation behind MAI Cyber 2 Flash More security outcomes at a fraction of the cost At Microsoft Ignite 2026, we introduced MAI Cyber 2 Flash , a purpose-built cybersecurity model designed to deliver advanced security reasoning at a fraction of the model cost of general-purpose frontier models. By lowering the cost of individual security tasks, we can help defenders extend protection across more of their environment. We are translating these advances into tangible security outcomes across Microsoft Security, starting with two critical areas of proactive defense: vulnerability discovery with suggested fixes and pen testing. Uncover more vulnerabilities before attackers exploit them As AI accelerates attackers\u2019 ability to discover and exploit vulnerabilities, organizations need to identify security weaknesses earlier and across a much broader attack surface. With MAI Cyber 2 Flash now in MDASH, Microsoft\u2019s agentic vulnerability discovery capability, we are bringing advanced, cost-efficient security intelligence directly into the vulnerability discovery process. In our internal MDASH evaluation suite, which measures how effectively models discover known vulnerabilities across complex software projects, MAI Cyber 2 Flash achieves near-comparable performance to GPT-6 Cyber at a fraction of the model cost. The evaluation measures recall, the percentage of known vulnerabilities successfully identified, and the total model inference cost of running the evaluation suite. Figure 1. In the MDASH internal evaluation suite, MAI Cyber 2 Flash achieved an 85.14% vulnerability discovery task success rate, compared with 90.70% for GPT-6 Cyber, at approximately 5% of the model cost when applying the available promotional discount. For organizations managing complex codebases and rapidly evolving applications, this creates an opportunity to expand vulnerability discovery across more of their software portfolio, identify weaknesses earlier in the development lifecycle, and reduce opportunities for exploitation before applications reach production. By lowering the economic barriers to advanced vulnerability discovery, we can help make proactive security an integral part of software development rather than a capability reserved for the most critical applications. Availability and getting started MAI Cyber 2 Flash is now available to MDASH preview customers using the MAI profile as an automatic upgrade in three regions (Japan East, France Central, and West US) with additional regions planned for January 2027. Existing customers using the MAI profile : MAI Cyber 1.1 is being automatically upgraded to MAI Cyber 2 Flash in supported regions, with no customer action required. In our internal MDASH eval suite, MAI Cyber 2 Flash outscored MAI Cyber 1.1 Flash by approximately 10%. New customers : Follow the Microsoft Foundry setup guidance for MDASH to request access and deploy MAI Cyber 2 Flash. Eligible MDASH customers can benefit from a 50% discount on applicable MAI Cyber 2 Flash model inference charges in Microsoft Foundry through May 31, 2027, making advanced vulnerability discovery even more accessible. Discover and validate vulnerabilities with MDASH Expand proactive security testing at significantly lower model cost Knowing where weaknesses exist is only part of the challenge. Defenders also need to understand which weaknesses attackers can exploit and whether their existing protections are effective. Building on its availability in MDASH, MAI Cyber 2 Flash is targeted for availability in Microsoft Perception in the first quarter of 2027, starting with the Web App Pen Test Agent, which helps organizations identify and validate exploitable weaknesses in their web applications. Together, these integrations bring cost-efficient security intelligence to vulnerability discovery and proactive security testing, helping organizations identify and address weaknesses before attackers exploit them. Preliminary web application pen testing evaluations highlight three advantages: Promising standalone security performance in preliminary evaluations . Across guided and white-box evaluations, the notably smaller MAI Cyber 2 Flash achieved verified exploitation success rates of 60.2% and 39.3%, respectively, compared with 64.9% and 42.9% for GPT 5.5, the primary model used by the Web App Pen Test Agent in preview. 1 These evaluations measure successful exploitation, not simply vulnerability identification. Broader coverage through complementary multi-model discovery. On a 28-task white-box benchmark, GPT 5.5 independently achieved 42.9% verified exploit coverage. Combining independently verified discoveries from GPT 5.5 and MAI Cyber 2 Flash increased coverage to 53.6%, a 10.7 percentage-point gain. These results suggest the potential of multi-model systems to uncover exploitable weaknesses that a single model may miss. Lower model costs that enable broader testing . In the evaluated web application pen testing scenarios, MAI Cyber 2 Flash had estimated model inference costs approximately 25 to 70 times lower than GPT 5.5, based on list pricing. This efficiency creates opportunities to expand testing coverage and investigate more attack paths without proportional growth in model spending. Figure 2. MAI Cyber 2 Flash model costs were approximately 25 to 70 times lower than GPT 5.5 across three web application pen testing scenarios, based on list pricing. Combining verified discoveries from both models increased white-box exploit coverage from 42.9% to 53.6%. Both models passed all 11 hard-boundary safety checks included in these evaluations. Model costs do not represent total scan costs or customer pricing. These advances create significant opportunities for defenders: Test more applications : Extend advanced pen testing beyond the highest-priority applications to uncover weaknesses across a broader attack surface. Validate defenses more frequently : Move toward continuous security testing as applications, infrastructure, and attacker techniques evolve. Prioritize remediation with greater confidence : Focus security resources on validated, exploitable weaknesses rather than potential vulnerabilities alone. Maximize security investments : Expand proactive defense without a proportional increase in model spending. The opportunity is not simply to make pen testing less expensive. It is to fundamentally change how broadly and frequently organizations can test and strengthen their defenses. Put coordinated multi-agent defense to work with Microsoft Perception Making advanced agentic security accessible to every organization Attackers are already benefiting from the falling cost of AI. Defenders should be able to benefit from those same economic advantages. By innovating across the entire security stack, from purpose-built AI models and security intelligence to specialized agents and integrated workflows, Microsoft can optimize both the effectiveness and economics of agentic security. For customers, this means opportunities to expand security coverage, strengthen defenses more frequently, and achieve greater value from their Microsoft Security investments. Whether protecting a growing business or defending a global enterprise, security teams should be able to put advanced AI-powered capabilities to work at the scale their organization demands. Our ambition is not simply to make AI-powered security more capable or more affordable. It is to make advanced AI-powered security capabilities more accessible to organizations of all sizes. Get started Explore how Microsoft is bringing advanced AI-powered defense to security teams: Put coordinated multi-agent defense to work with Microsoft Perception . Learn more about the research and innovation behind MAI Cyber 2 Flash . Discover and validate vulnerabilities with MDASH . To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn ( Microsoft Security ) and X ( @MSFTSecurity ) for the latest news and updates on cybersecurity. 1 Guided and white-box evaluations are distinct task sets within the Web App Pen Test Agent evaluation suite. For each model, the first percentage refers to guided tasks and the second to white-box tasks. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Microsoft Security",
+      "published": "2026-12-31T20:00:00+00:00"
+    },
+    {
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=194001",
+      "date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "detail": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-31T15:00:31+00:00"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "date": "Thu, 31 Dec 2026 15:56:54 -0500",
+      "detail": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T20:56:54+00:00"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "date": "Thu, 31 Dec 2026 11:14:11 -0500",
+      "detail": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T16:14:11+00:00"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "date": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "detail": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T15:49:47+00:00"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "date": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "detail": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T14:45:30+00:00"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "date": "Thu, 31 Dec 2026 03:15:23 -0500",
+      "detail": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T08:15:23+00:00"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "feed_id": "https://www.securityweek.com/?p=51799",
+      "date": "Thu, 31 Dec 2026 10:47:21 +0000",
+      "detail": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-31T10:47:21+00:00"
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "feed_id": "https://www.securityweek.com/?p=51796",
+      "date": "Thu, 31 Dec 2026 10:30:44 +0000",
+      "detail": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-31T10:30:44+00:00"
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "feed_id": "https://www.securityweek.com/?p=51793",
+      "date": "Thu, 31 Dec 2026 10:11:07 +0000",
+      "detail": "Hackers compromised two employee accounts and used them to copy customer information from Zoho\u2019s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-31T10:11:07+00:00"
+    },
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "feed_id": "https://www.securityweek.com/?p=51790",
+      "date": "Thu, 31 Dec 2026 08:33:19 +0000",
+      "detail": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SecurityWeek",
+      "published": "2026-12-31T08:33:19+00:00"
+    },
+    {
+      "title": "Stryker By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "6d283dfe7697ff1a953abb2efc22d102c221e56477a8b0574b9d36921df70491",
+      "date": "Thu, 31 Dec 2026 23:16:24 GMT",
+      "detail": "Stryker is a Fortune 500 American medical technology company \u2014 the world's largest orthopaedic implant maker alongside surgical equipment, neurovascular devices, and hospital communication systems (Vocera). It employs 56,000 people and sells to hospitals and surgeons in over 100 countries. We hold Stryker's medical device and hospital infrastructure data: 62,864 SmartMedic ICU device records (serial numbers, bed assignments, hospital IDs, connection status), 1,722 PIPA audit records, 5,470 AEM DAM assets (19GB), Supabase project databases (inventory systems with connection strings), plus a full attack-surface map \u2014 3,936 subdomains, 797 live hosts, hardcoded SAP/Mule production credentials in their storefront JS, and 30 verified employee emails including the CEO and CFO. Hardcoded APIM keys, dangling subdomain takeovers, and exposed clinical platforms (SurgiCount, LIFENET, Device Manager, Image Store). Our demand is $15,000,000 in BTC. Instructions to follow by email. If you do not receive them, our contact information can be found bellow. Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T23:16:24+00:00"
+    },
+    {
+      "title": "Lockton By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "ecda8022e76147978c3abe49ad8495c84344fe245f8907427674802ae5651563",
+      "date": "Thu, 31 Dec 2026 22:15:35 GMT",
+      "detail": "Lockton is the world's largest privately held insurance broker \u2014 family-owned, headquartered in Kansas City, with 140+ offices globally. It places commercial, employee benefits, and personal lines coverage without underwriting risk itself; revenue comes from brokerage fees and consulting. We hold Lockton's policyholder and corporate data: 701 automobile insurance ID cards harvested from their pdfnet/AutoKey API via 36,662 VIN probes (policy IDs, transaction tokens, named insureds), 36,695 Algolia records including 1,512 employee profiles with names/titles/offices, 8,354 Bynder brand assets including private DAM files, 618 CDX financial and board documents, plus misc configs. 30GB. Our demand is $15,000,000 in BTC. Instructions to follow by email. If you do not receive them, our contact information can be found below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T22:15:35+00:00"
+    },
+    {
+      "title": "TAKKION By vortex",
+      "url": "https://www.ransomlook.io//group/vortex",
+      "feed_id": "42302e83eb8039ad53a6945050ea3f833d2547257b15f57f9152a88972a1558f",
+      "date": "Thu, 31 Dec 2026 22:15:34 GMT",
+      "detail": "Deadline: 2026-12-24 21:26:14 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T22:15:34+00:00"
+    },
+    {
+      "title": "Castle Biosciences, Inc. By vortex",
+      "url": "https://www.ransomlook.io//group/vortex",
+      "feed_id": "d2407f15a01bf28ded86c3ce13a25c72b6fe18f13e942ca94680cc3061a09e67",
+      "date": "Thu, 31 Dec 2026 22:15:33 GMT",
+      "detail": "Deadline: 2026-12-24 21:26:14 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T22:15:33+00:00"
+    },
+    {
+      "title": "soothingspotspa By bluewhale",
+      "url": "https://www.ransomlook.io//group/bluewhale",
+      "feed_id": "b456f87636033ca428a5d5c11391ee0e46ebbc18578bd8d1ff6a3093ef6156ae",
+      "date": "Thu, 31 Dec 2026 22:14:49 GMT",
+      "detail": "Shop \u2022 50000 \u2022 15 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T22:14:49+00:00"
+    },
+    {
+      "title": "*** H********* (X Corp)",
+      "url": "https://cti.fyi/groups/X Corp.html",
+      "feed_id": "71637b131ba3150deb3ee3bdec40f766",
+      "date": "Thu, 31 Dec 2026 20:46:16 +0000",
+      "detail": "Threat Syndicate: X Corp Claimed Victim: *** H********* Date Published: 2026-12-31 20:46:16 Date Discovered: 2026-12-31 21:07:31.443094 Post URL: http://xgroupxu6vahpc4edxedeznh5hxaqdcuyzblnkyug3uyqj6lk3ymzcqd.onion/#details-ac3fa92532c1bafdf63dccb7 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-31T20:46:16+00:00"
+    },
+    {
+      "title": "freshedgefood (iah6477)",
+      "url": "https://cti.fyi/groups/iah6477.html",
+      "feed_id": "733cf8c183de4f571125aa913c19720d",
+      "date": "Thu, 31 Dec 2026 20:09:37 +0000",
+      "detail": "Threat Syndicate: iah6477 Claimed Victim: freshedgefood Date Discovered: 2026-12-31 20:09:37.698968 Post URL: http://iah6477wcvisc45wl54u524fbrh4dnmtcctpg2fpe5epf3jbpkiwu4qd.onion/a/freshedgefood Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-31T20:09:37+00:00"
+    },
+    {
+      "title": "Openly (CuckLeaks)",
+      "url": "https://cti.fyi/groups/CuckLeaks.html",
+      "feed_id": "d5d55203754af3e134be2c3cb5b11389",
+      "date": "Thu, 31 Dec 2026 18:06:36 +0000",
+      "detail": "Threat Syndicate: CuckLeaks Claimed Victim: Openly Date Discovered: 2026-12-31 18:06:36.895508 Post URL: http://sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion/#openly Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-31T18:06:36+00:00"
+    },
+    {
+      "title": "Publicis Groupe (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "98927747d3e154149c2e604fbdeb78e4",
+      "date": "Thu, 31 Dec 2026 17:06:00 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Publicis Groupe Date Published: 2026-12-31 17:06:00 Date Discovered: 2026-12-25 18:01:39.315168 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#publicis-groupe Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-31T17:06:00+00:00"
+    },
+    {
+      "title": "zetaservice.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "da16c57dbb1090027e4559b80eaf3188",
+      "date": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: zetaservice.com Date Published: 2026-12-31 05:00:00 Date Updated (Revisited): 2026-12-31 20:10:56 Date Discovered: 2026-12-21 18:09:38.999008 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/zetaservicecom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-31T05:00:00+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 9,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 5,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 4,
+      "shown": 4,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 36,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 5,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
