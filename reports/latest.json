@@ -1,7 +1,25 @@
 {
-  "generated": "2026-12-31T06:56:12.627990+00:00",
+  "generated": "2026-12-31T17:23:28.670075+00:00",
   "hours": 24,
   "items": [
+    {
+      "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+      "date": "2026-12-31",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Halo Service Solutions",
+        "Producto": "HaloPSA",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-03",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306 ; https://www.usehalo.com/checking-for-a-halo2shell-exploit ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-31T00:00:00+00:00"
+    },
     {
       "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
@@ -75,33 +93,15 @@
       "published": "2026-12-30T00:00:00+00:00"
     },
     {
-      "title": "CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182",
-      "date": "2026-12-30",
-      "kind": "Known exploitation / catalog addition",
-      "detail": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
-      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
-      "facts": {
-        "Fabricante": "PaperCut",
-        "Producto": "PaperCut NG/MF",
-        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "Fecha l\u00edmite indicada por CISA": "2027-01-02",
-        "Uso conocido en ransomware": "Unknown",
-        "Notas de CISA": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
-      },
-      "source": "CISA KEV",
-      "published": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33662",
-      "feed_id": "https://isc.sans.edu/diary/rss/33662",
-      "date": "Wed, 30 Dec 2026 15:45:03 GMT",
-      "detail": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "feed_id": "https://isc.sans.edu/diary/rss/33664",
+      "date": "Thu, 31 Dec 2026 12:39:55 GMT",
+      "detail": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SANS Internet Storm Center",
-      "published": "2026-12-30T15:45:03+00:00"
+      "published": "2026-12-31T12:39:55+00:00"
     },
     {
       "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
@@ -115,6 +115,17 @@
       "published": "2026-12-30T21:00:00+00:00"
     },
     {
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "feed_id": "https://unit42.paloaltonetworks.com/?p=194001",
+      "date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "detail": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "Unit 42",
+      "published": "2026-12-31T15:00:31+00:00"
+    },
+    {
       "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
       "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
       "feed_id": "https://unit42.paloaltonetworks.com/?p=194300",
@@ -124,6 +135,50 @@
       "kind": "Research / advisory",
       "source": "Unit 42",
       "published": "2026-12-30T21:00:43+00:00"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "date": "Thu, 31 Dec 2026 11:14:11 -0500",
+      "detail": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T16:14:11+00:00"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "date": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "detail": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T15:49:47+00:00"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "date": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "detail": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T14:45:30+00:00"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "date": "Thu, 31 Dec 2026 03:15:23 -0500",
+      "detail": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T08:15:23+00:00"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -137,48 +192,48 @@
       "published": "2026-12-30T22:47:28+00:00"
     },
     {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "date": "Wed, 30 Dec 2026 11:31:42 -0500",
-      "detail": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "feed_id": "https://www.securityweek.com/?p=51799",
+      "date": "Thu, 31 Dec 2026 10:47:21 +0000",
+      "detail": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-30T16:31:42+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-31T10:47:21+00:00"
     },
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "date": "Wed, 30 Dec 2026 10:26:18 -0500",
-      "detail": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "feed_id": "https://www.securityweek.com/?p=51796",
+      "date": "Thu, 31 Dec 2026 10:30:44 +0000",
+      "detail": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-30T15:26:18+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-31T10:30:44+00:00"
     },
     {
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "date": "Wed, 30 Dec 2026 08:58:29 -0500",
-      "detail": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "feed_id": "https://www.securityweek.com/?p=51793",
+      "date": "Thu, 31 Dec 2026 10:11:07 +0000",
+      "detail": "Hackers compromised two employee accounts and used them to copy customer information from Zoho\u2019s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-30T13:58:29+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-31T10:11:07+00:00"
     },
     {
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "date": "Wed, 30 Dec 2026 08:10:18 -0500",
-      "detail": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "feed_id": "https://www.securityweek.com/?p=51790",
+      "date": "Thu, 31 Dec 2026 08:33:19 +0000",
+      "detail": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-30T13:10:18+00:00"
+      "source": "SecurityWeek",
+      "published": "2026-12-31T08:33:19+00:00"
     },
     {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
@@ -192,48 +247,48 @@
       "published": "2026-12-30T17:34:33+00:00"
     },
     {
-      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-      "feed_id": "https://www.securityweek.com/?p=51782",
-      "date": "Wed, 30 Dec 2026 09:06:43 +0000",
-      "detail": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-30T09:06:43+00:00"
+      "title": "Thrustmaster By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "977b8217c3e95bf447fe4172a3e4608c390944af1aa1ff89f2be9c7c177448fc",
+      "date": "Thu, 31 Dec 2026 16:15:31 GMT",
+      "detail": "Thrustmaster is an American designer, developer and manufacturer of joysticks, game controllers, and steering wheels for PCs and video gaming consoles. It has licensing agreements with third party brands including Airbus, Boeing, Ferrari, Gran Turismo, and the U.S. Air Force and it licenses some products under Sony's PlayStation and Microsoft's Xbox licenses, the company originally being founded in 1990 in the United States. It was acquired by the Guillemot Corporation in 1999. We hold approximately 34 GB of data from your production and development platform: - 67,462 production customer accounts and 67,461 with CRM contact GUID - 773 Dynamics CRM systemusers, 482 of them corporate Guillemo addresses, with names, job titles and 51 mobile numbers. - 1,949 Dynamics CRM contacts - 896 employee email addresses, 668 of them deduplicated to named people - 3,215 mobile push tokens and 3,872 refresh tokens - 2,942 Jira issues and 9,971 attachments from Thrustmaster's Yoshi project - 2,077 Android and iOS release builds, plus the production JWT signing key, the Azure Blob storage key, the Dynamics CRM application secret and the SendGrid key. You have 20 days to contact us and pay USD $2,000,000 in Bitcoin or Monero. Emails with instructions will be sent to you shortly, if you have failed to receive them, you may contact us below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrrr@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T16:15:31+00:00"
     },
     {
-      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-      "feed_id": "https://www.securityweek.com/?p=51779",
-      "date": "Wed, 30 Dec 2026 09:03:21 +0000",
-      "detail": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-30T09:03:21+00:00"
+      "title": "WorkWell By spirals",
+      "url": "https://www.ransomlook.io//group/spirals",
+      "feed_id": "8b8048c2943b2c82a1500443596ffcdd53b9ca1603f849be996a1df2e0a1fa5f",
+      "date": "Thu, 31 Dec 2026 13:16:10 GMT",
+      "detail": "WorkWell provides comprehensive occupational medicine solutions. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T13:16:10+00:00"
     },
     {
-      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-      "feed_id": "https://www.securityweek.com/?p=51776",
-      "date": "Wed, 30 Dec 2026 08:22:42 +0000",
-      "detail": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-30T08:22:42+00:00"
+      "title": "profileproducts.com.au By m3rx",
+      "url": "https://www.ransomlook.io//group/m3rx",
+      "feed_id": "4f6ace32e1e4a48128509d6c7477f391715101c7095203274a00c256e8f48564",
+      "date": "Thu, 31 Dec 2026 13:16:03 GMT",
+      "detail": "+61 294764568 , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and decorative wall art. Their products are designed to help customers cherish and display their precious memories, catering to both individual consumers and retailers. Profile Australia prides itself on using the finest materials and providing a lifetime warranty on their frames. Stolen: 365 GB. 227,641 Files Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T13:16:03+00:00"
     },
     {
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "feed_id": "https://www.securityweek.com/?p=51774",
-      "date": "Wed, 30 Dec 2026 07:23:20 +0000",
-      "detail": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-30T07:23:20+00:00"
+      "title": "tdk.com By brain cipher",
+      "url": "https://www.ransomlook.io//group/brain%20cipher",
+      "feed_id": "ff95dff3d58505556ab7b9c562ea8bf4a60b2886d4cadcd317f5e75dbd7ba9fd",
+      "date": "Thu, 31 Dec 2026 09:15:03 GMT",
+      "detail": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T09:15:03+00:00"
     },
     {
       "title": "Wilshire Law Firm By sub-rosa",
@@ -247,55 +302,66 @@
       "published": "2026-12-31T05:15:31+00:00"
     },
     {
-      "title": "Mr.Hi Smart+ By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "8f7111d2ef4127d67eb409b0965ee25171629448cd5785f190df381ad09e78b7",
-      "date": "Thu, 31 Dec 2026 04:15:19 GMT",
-      "detail": "0 posts Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "medsimple.com (Kodot)",
+      "url": "https://cti.fyi/groups/Kodot.html",
+      "feed_id": "9c7e94021fe38f34e120834cb328f915",
+      "date": "Thu, 31 Dec 2026 16:10:48 +0000",
+      "detail": "Threat Syndicate: Kodot Claimed Victim: medsimple.com Date Published: 2026-12-31 16:10:48 Date Discovered: 2026-12-31 17:07:01.531311 Post URL: http://kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion/blog/efcc06636b8343665024cac5fca80b93a04e96c5a54ccf8c4fbe7f3c1986c5c6 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-31T04:15:19+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-12-31T16:10:48+00:00"
     },
     {
-      "title": "health and life AG By everest",
-      "url": "https://www.ransomlook.io//group/everest",
-      "feed_id": "f3eafce2163379c8e29cb86bd4779b70eebd5a07203eaec341e1accb303f8c39",
-      "date": "Thu, 31 Dec 2026 04:15:18 GMT",
-      "detail": "2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "INTERLAB S.A. (spacebears)",
+      "url": "https://cti.fyi/groups/spacebears.html",
+      "feed_id": "4f2a399c2fb5c60215aeac5b6cdf58a8",
+      "date": "Thu, 31 Dec 2026 13:00:00 +0000",
+      "detail": "Threat Syndicate: spacebears Claimed Victim: INTERLAB S.A. Date Published: 2026-12-31 13:00:00 Date Discovered: 2026-12-21 20:03:49.516209 Post URL: http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/99/interlab-sa Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-31T04:15:18+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-12-31T13:00:00+00:00"
     },
     {
-      "title": "Palm Beach County By wasp",
-      "url": "https://www.ransomlook.io//group/wasp",
-      "feed_id": "d6e0319ccde885e5f70b460101f07ca688397c9518382033a7132faff01c2e17",
-      "date": "Thu, 31 Dec 2026 03:40:28 GMT",
-      "detail": "Website: https://www.pbcgov.org | Posted: Dec 31, 2026 | Publication deadline Jan 14, 2027, 02:10 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "nshorehc.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "a09f4f5f0006a53b137a10898ed35033",
+      "date": "Thu, 31 Dec 2026 08:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: nshorehc.com Date Published: 2026-12-31 08:00:00 Date Updated (Revisited): 2026-12-31 12:08:34 Date Discovered: 2026-12-17 05:10:27.905459 Post URL: https://2027-dataleaks.at/leak/nshorehccom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-31T03:40:28+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-12-31T08:00:00+00:00"
     },
     {
-      "title": "N.A.B Accounting and Tax Services Texas USA (Access Code:SQKW6Z32) By nullset",
-      "url": "https://www.ransomlook.io//group/nullset",
-      "feed_id": "67b7520020f96691076ffe3e5c20d432769f2d5a86c92823a71a204023175b29",
-      "date": "Thu, 31 Dec 2026 02:16:12 GMT",
-      "detail": "N.A.B Accounting and Tax Services LLC \u2014 cpa / tax prep \u2014 Texas, USA Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
+      "title": "tonkin.com.au (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "15e09b141eb49ab52e16258c919fd3b9",
+      "date": "Thu, 31 Dec 2026 05:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: tonkin.com.au Date Published: 2026-12-31 05:00:00 Date Updated (Revisited): 2026-12-31 12:08:34 Date Discovered: 2026-12-21 17:10:48.805176 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/tonkincomau Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-31T02:16:12+00:00"
+      "source": "CTI.fyi",
+      "published": "2026-12-31T05:00:00+00:00"
+    },
+    {
+      "title": "julhiet-sterwen.com (2027 Dataleaks)",
+      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
+      "feed_id": "22bad71889269b0eb95a28fa643619ac",
+      "date": "Thu, 31 Dec 2026 03:00:00 +0000",
+      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: julhiet-sterwen.com Date Published: 2026-12-31 03:00:00 Date Updated (Revisited): 2026-12-31 12:08:34 Date Discovered: 2026-12-21 16:10:06.952316 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/julhiet-sterwencom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2026-12-31T03:00:00+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 8,
+      "recent": 9,
       "shown": 5,
       "undated": 0
     },
@@ -337,8 +403,8 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
@@ -365,7 +431,7 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 8,
+      "recent": 5,
       "shown": 5,
       "undated": 0
     },
@@ -379,15 +445,15 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 34,
+      "recent": 21,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 0,
-      "shown": 0,
+      "recent": 14,
+      "shown": 5,
       "undated": 0
     }
   ]
