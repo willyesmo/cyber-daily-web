@@ -1,0 +1,188 @@
+CYBER DAILY — 2026-12-31 06:56 UTC
+Publication window: last 24 hours (day precision for CISA KEV).
+23 entries selected. Feed excerpts, not full-article or AI analysis.
+Publication dates do not establish when an attack occurred. Research may describe older events.
+
+CVE-2026-107105: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-30T00:00:00+00:00
+Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-107101, CVE-2026-107105, CVE-2026-13403
+Fabricante: Trellix
+Producto: Trellix HX Console
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2027-01-02
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.trellix.com/trust/information-security/security-advisory/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107105
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105
+
+CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-30T00:00:00+00:00
+Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-149566
+Fabricante: Broadcom
+Producto: VMware vCenter
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2027-01-02
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149566
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566
+
+CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-30T00:00:00+00:00
+Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-107101, CVE-2026-107105, CVE-2026-13403
+Fabricante: Trellix
+Producto: Trellix HX Console
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2027-01-02
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-13403
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403
+
+CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-30T00:00:00+00:00
+Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-107101, CVE-2026-107105, CVE-2026-13403
+Fabricante: Trellix
+Producto: Trellix HX Console
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2027-01-02
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-107101
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101
+
+CVE-2026-94182: PaperCut NG/MF Weak Authentication Vulnerability
+CISA KEV | Known exploitation / catalog addition | 2026-12-30T00:00:00+00:00
+PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.
+CVEs: CVE-2026-94182
+Fabricante: PaperCut
+Producto: PaperCut NG/MF
+Acción requerida: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Fecha límite indicada por CISA: 2027-01-02
+Uso conocido en ransomware: Unknown
+Notas de CISA: https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-94182
+https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182
+
+People Remember how you Make them Feel, (Wed, Dec 30th)
+SANS Internet Storm Center | Research / advisory | 2026-12-30T15:45:03+00:00
+All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!
+CVEs: Not stated in feed
+https://isc.sans.edu/diary/rss/33662
+
+Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks
+Microsoft Security | Research / advisory | 2026-12-30T21:00:00+00:00
+Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026 , this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. Each section helps security teams answer three questions: Am I exposed? Have I been compromised? How do I remove the attacker and help prevent their return? Get started with the Microsoft Perception trial What we’re seeing Abuse of trusted application integrations. Since December 18, 2026, Microsoft Defender Experts have investigated a campaign in which Storm-3429 signed in to Microsoft Entra ID tenants as Ivanti IT Service Management (ITSM) integrations, using credentials stored in Ivanti ITSM. Ivanti has confirmed that a database holding those credentials was accessed. In affected tenants, the actor mapped users and applications through Microsoft Graph and, in some, searched mailboxes for credentials and added credentials to other applications. Microsoft assesses that the actor used an AOF to automate the activity. Because these integrations are registered in each organization’s own tenant, organizations can act directly to contain them. Read the Storm-3429 research and Ivanti’s advisory . A critical Node.js vulnerability. On December 17, the Node.js project disclosed CVE-2026-143945, which affects how Node.js 26 parses JSON. Public proof-of-concept code can crash a vulnerable application, and under specific conditions the flaw can allow code to run on the server. Customers who installed Node.js 26.15.0 still need to upgrade to version 26.15.1 or later. As of December 30, 2026, Microsoft has not observed exploitation or related customer compromise, and we assess denial of service as the more immediate risk. Read our Node.js research . What attackers’ own conversations reveal. Our December 23, 2026, research provided a rare look into how attackers use agentic offensive frameworks, revealing both the limitations of AI agents and the economics driving their adoption. In one case, we estimated that an attacker incurred just $30 in AI inference costs over five days while targeting financial institutions around the world. These findings suggest that relatively low operating costs could enable some attackers to operate at greater scale. Read Behind the prompts . Microsoft Perception and Microsoft Defender help security teams put this intelligence to work by assessing exposure, investigating potential compromise, prioritizing remediation, and reducing the risk of future attacks. Applying Microsoft Perception and Microsoft Defender to this week’s threats at a glance Determine organizational impact: Investigate whether Storm-3429 has impacted your organization using the Hunt for a threat playbook in Perception that runs the Threat Intelligence Agent and Threat Hunting Agent, now in preview. Accelerate investigation and containment: Enable automatic triggers for the Triage alert and Investigate attack playbooks in Perception to validate findings and scope compromise as supported alerts and incidents emerge. Use attack disruption in Defender to contain active attacks. Remediate compromised application identities: Help enable targeted, evidence-backed remediation using the Remediate incident playbook in Perception that runs the Incident Remediation Agent, starting with service principal compromise. Identify and reduce vulnerability exposure: Find and prioritize vulnerable Node.js runtimes using the Protect against a threat and Identify attack paths playbooks in Microsoft Perception, alongside vulnerability management in Defender. Putting these capabilities to work 1. Determine whether Storm-3429 reached your tenant Storm-3429 rotated through cloud-hosted addresses, so searching for known IP addresses alone can miss its activity. Security teams also need to look for the pattern the campaign leaves behind: application sign-ins followed by broad Microsoft Graph reconnaissance, mailbox searches for credential terms, and new credentials added to applications by another application. The Hunt for a threat playbook in Perception coordinates the Threat Intelligence Agent and the Threat Hunting Agent to turn threat intelligence into targeted hunts across your available security telemetry. Select the Storm-3429 research or threat analytics report to run the playbook and generate an impact assessment that distinguishes four outcomes: impacted, suspected, no evidence of impact, or insufficient information. Teams also receive supporting hunting queries and a view of telemetry gaps, so they can see where the evidence is thin. To conduct a targeted hunt using their own queries and investigation workflows, security teams can use Microsoft Defender’s built-in detections and advanced hunting capabilities. Start by identifying every application whose name or purpose relates to Ivanti, and every application whose credentials were stored in Ivanti ITSM. Microsoft Defender also alerts on failed service principal sign-ins across multiple applications from a suspicious IP address, and on suspicious service principal sign-ins from threat-associated IP addresses. Because the absence of an alert does not rule out this activity, run the advanced hunting queries in our Storm-3429 research as well, and export the sign-in logs you need (kept for 7 days with Entra ID Free and 30 days with P1 or P2) without delaying containment. 2. Accelerate investigation and determine the scope of compromise When hunting or detections surface evidence of potential compromise, security teams need to quickly validate findings, establish the full scope of attacker activity, and identify affected assets to inform targeted remediation. Automated attacks may move quickly from initial access to impact, making it important to investigate potential threats promptly. Enable automatic triggers for the Triage alert and Investigate attack playbooks so workflows can begin as supported alerts and incidents emerge. The Triage Agent provides evidence-based assessments and helps identify potential false positives. The Attack Investigation Agent correlates evidence across available signals to help reconstruct the attack timeline, identify affected assets, and recommend response actions for analyst review. Contain attacks in progress with Microsoft Defender attack disruption capabilities, which can help automatically contain active attacks in supported scenarios, subject to applicable requirements and configurations. Ensure automatic remediation is enabled and review exclusions for critical devices and identities. Now available in preview. Attack disruption contains compromised application identities (service principals) associated with ARTEX to help limit the attacker’s ability to misuse identities to access sensitive resources and move laterally across the environment. Learn more . 3. Remove persistent access from compromised applications Once the scope of compromise is understood, take targeted remediation actions to help remove identified attacker access and reduce the risk of subsequent unauthorized access. Containing a compromised application does not necessarily remove the attacker. In this campaign, the actor added client secrets and certificates to other applications and service principals, not only to the Ivanti integrations, and later signed in with them. Rotating only the original secret may leave those added credentials in place. The Remediate incident playbook in Perception, powered by the Incident Remediation Agent, helps extend the workflow from investigation to targeted remediation, starting with service principal compromise. It analyzes evidence of service principal compromise in Defender, recommends targeted remediation actions, and prepares supported actions for execution upon approval. Security teams maintain control over supported changes to their environment. To fully evict the attacker and prevent renewed access, extend remediation beyond service principal recovery to address unauthorized client secrets, certificates, and other forms of persistence. Disable sign-in for affected service principals rather than deleting them, to preserve their configuration and evidence. Review Microsoft Entra audit logs from December 17, 2026, onward for unauthorized credentials, owners, role assignments, and consent grants. Rotate credentials found in potentially accessed mailboxes and follow Ivanti’s guidance for credentials stored in Ivanti ITSM. To reduce the risk and impact of future compromises, use the Assess identity risks playbook in Perception to identify identity-related exposures and prioritize security improvements. Remove unnecessary integration permissions and use Conditional Access for workload identities to limit where single-tenant applications can sign in from. 4. Find and prioritize vulnerable Node.js runtimes Node.js often runs in more places than an inventory shows: servers, container images, developer workstations, build pipelines, managed cloud services, and products that bundle their own runtime. The challenge is identifying vulnerable installations and prioritizing those most exposed to attackers. Upgrade Node.js 26 to version 26.15.1 or later and existing Node.js 27 alpha builds to version 27.0.0-alpha.0.4.0 or later, prioritizing internet-facing applications that accept untrusted JSON. Restart affected processes, rebuild containers using patched base images, and verify running versions. Until upgrades are complete, restrict inbound access. Reverse proxies and web application firewalls provide additional protection but do not replace patching. Vulnerability management in Microsoft Defender can help identify supported devices and container images running affected Node.js versions, and the hunting queries in our Node.js research list internet-facing devices first, based on available inventory and telemetry. Run the Protect against a threat playbook in Perception using the CVE-2026-143945 threat analytics report to identify relevant exposures, assess detection coverage, and prioritize remediation. Focus first on internet-facing applications that accept untrusted JSON, particularly those supporting business-critical services. Apply the same approach using Storm-3429 threat intelligence to strengthen detection coverage for suspicious application authentication, reconnaissance, and unauthorized application credential changes. Run the Identify attack paths playbook in Perception on Azure subscriptions hosting critical applications. The Recon Agent helps identify how an attacker could reach sensitive data, privileged identities, or other critical resources from compromised workloads, and recommends which attack paths to close. Use the Reduce exposure risk playbook in Perception to plan vulnerability remediation and apply temporary vulnerability shielding to reduce the risk of exploitation while patches are deployed. (Note: vulnerability shielding for this scenario will be available starting December 31, 2026.) Take action to defend against AI-powered attacks Apply patches and mitigations. Apply security updates as soon as possible, prioritizing internet-facing and business-critical systems, and use recommended mitigations where immediate patching is not possible. For runtimes such as Node.js, confirm that running processes use the updated version, not only that the update is installed. Strengthen application identity hygiene. Inventory the applications whose credentials you share with third-party services, grant each only the permissions it needs, and remove applications you no longer use. Where integrations support it, move away from stored client secrets and shorten credential lifetimes. Turn on Microsoft Graph activity logs now, so the evidence is there if you need to investigate. Additional guidance on application and identity hygiene is available at Microsoft Secure Now . Put agentic security to work with Microsoft Perception. Use ready-to-use playbooks with coordinated agents directly in Microsoft Defender. Eligible Microsoft 365 E7 and E5 commercial customers new to Perception can get a 30-day trial with up to $6,000 USD in usage when they sign up by January 31, 2027.* Activate the trial . The attacks driven by the actor we track as Storm-3429 offer another example of why containing an attack is not enough if unauthorized access remains. On the other hand, the Node.js vulnerability illustrates the opportunity to reduce exposure if exploitation occurs. In both cases, security teams should verify that the actions they have taken address the identified risks. As attackers accelerate their operations, security teams should continuously incorporate the latest threat intelligence into their protection, detection, and response efforts. Microsoft will continue to share emerging threat intelligence and actionable guidance as our research teams uncover new activity and insights. To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn ( Microsoft Security ) and X ( @MSFTSecurity ) for the latest news and updates on cybersecurity. * Qualifying customers can activate their trial through MCA-E, Enterprise Agreement, CSP, and Web Direct channels. The 30-day trial period begins when you set up Perception under the trial offer. If usage exceeds $6,000 USD during the 30-day trial period, the additional usage will be charged to your selected pay-as-you-go or AI Flex plan at the applicable rates. After the 30-day trial period ends, all additional usage will be charged to your selected plan at the applicable rates. Sign up requires security administrator access to the Microsoft Defender portal, and URBAC enabled. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog .
+CVEs: CVE-2026-143945
+https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/
+
+Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails
+Unit 42 | Research / advisory | 2026-12-30T21:00:43+00:00
+Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .
+CVEs: Not stated in feed
+https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/
+
+NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
+BleepingComputer | Research / advisory | 2026-12-30T22:47:28+00:00
+The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
+
+Princess Cruises phishing emails use real customer booking data
+BleepingComputer | Research / advisory | 2026-12-30T16:31:42+00:00
+Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/
+
+Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes
+BleepingComputer | Research / advisory | 2026-12-30T15:26:18+00:00
+An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/
+
+Apache Software Foundation discloses breach, resets credentials
+BleepingComputer | Research / advisory | 2026-12-30T13:58:29+00:00
+The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+
+Webinar: Why protecting passwords is no longer enough
+BleepingComputer | Research / advisory | 2026-12-30T13:10:18+00:00
+Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]
+CVEs: Not stated in feed
+https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/
+
+CISA Urges Immediate Patching of Seven Exploited Vulnerabilities
+SecurityWeek | Research / advisory | 2026-12-30T17:34:33+00:00
+The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
+
+Oscar Health Data Breaches Impact 8.1 Million People
+SecurityWeek | Research / advisory | 2026-12-30T09:06:43+00:00
+Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/
+
+Wyoming Becomes Fourth State to Declare Cyber Emergency in December
+SecurityWeek | Research / advisory | 2026-12-30T09:03:21+00:00
+Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/
+
+Critical ByteDance AI Agent Vulnerability Exploited in Attacks
+SecurityWeek | Research / advisory | 2026-12-30T08:22:42+00:00
+The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/
+
+ezTaxReturn Data Breach Impacts 2.6 Million People
+SecurityWeek | Research / advisory | 2026-12-30T07:23:20+00:00
+ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .
+CVEs: Not stated in feed
+https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/
+
+Wilshire Law Firm By sub-rosa
+RansomLook | Ransomware claim / observation | 2026-12-31T05:15:31+00:00
+published 2026-12-31 · no contact received 4,851 emails · 489 OneDrive files · full mailbox taken The complete internal data of Wilshire Law Firm, a Los Angeles-based plaintiff firm. The entire firm mailbox was exported, together with the firm's OneDrive document store. Everything is released in full below. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/sub-rosa
+
+Mr.Hi Smart+ By everest
+RansomLook | Ransomware claim / observation | 2026-12-31T04:15:19+00:00
+0 posts Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/everest
+
+health and life AG By everest
+RansomLook | Ransomware claim / observation | 2026-12-31T04:15:18+00:00
+2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/everest
+
+Palm Beach County By wasp
+RansomLook | Ransomware claim / observation | 2026-12-31T03:40:28+00:00
+Website: https://www.pbcgov.org | Posted: Dec 31, 2026 | Publication deadline Jan 14, 2027, 02:10 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/wasp
+
+N.A.B Accounting and Tax Services Texas USA (Access Code:SQKW6Z32) By nullset
+RansomLook | Ransomware claim / observation | 2026-12-31T02:16:12+00:00
+N.A.B Accounting and Tax Services LLC — cpa / tax prep — Texas, USA Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/nullset
+
+SOURCE COVERAGE
+CISA KEV: OK; recent=8; shown=5; undated excluded=0
+MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
+SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+Cisco Talos: OK; recent=0; shown=0; undated excluded=0
+Microsoft Security: OK; recent=1; shown=1; undated excluded=0
+Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
+Unit 42: OK; recent=1; shown=1; undated excluded=0
+Securelist: OK; recent=0; shown=0; undated excluded=0
+ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
+Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
+BleepingComputer: OK; recent=8; shown=5; undated excluded=0
+SecurityWeek: OK; recent=5; shown=5; undated excluded=0
+RansomLook: OK; recent=34; shown=5; undated excluded=0
+CTI.fyi: OK; recent=0; shown=0; undated excluded=0

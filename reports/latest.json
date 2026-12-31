@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:49:28.466536+00:00",
+  "generated": "2026-12-31T06:56:12.627990+00:00",
   "hours": 24,
   "items": [
     {
@@ -236,121 +236,66 @@
       "published": "2026-12-30T07:23:20+00:00"
     },
     {
-      "title": "Origin Cranes Group Pty Ltd (Australia) By nullset",
-      "url": "https://www.ransomlook.io//group/nullset",
-      "feed_id": "2af4527e8a4b33ad090eee0545c35126808bb7b9fb79dfd60e9b2d9fbea0200a",
-      "date": "Wed, 30 Dec 2026 23:15:35 GMT",
-      "detail": "Origin Cranes Group Pty Ltd \u2014 crane hire / lifting \u2014 Australia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Wilshire Law Firm By sub-rosa",
+      "url": "https://www.ransomlook.io//group/sub-rosa",
+      "feed_id": "bc50cf218471b189f1a51711a98d2d00fc9fb7fcb68dacebac9e2323daf19c8a",
+      "date": "Thu, 31 Dec 2026 05:15:31 GMT",
+      "detail": "published 2026-12-31 \u00b7 no contact received 4,851 emails \u00b7 489 OneDrive files \u00b7 full mailbox taken The complete internal data of Wilshire Law Firm, a Los Angeles-based plaintiff firm. The entire firm mailbox was exported, together with the firm's OneDrive document store. Everything is released in full below. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-30T23:15:35+00:00"
+      "published": "2026-12-31T05:15:31+00:00"
     },
     {
-      "title": "N.A.B Accounting and Tax Services Texas USA By nullset",
+      "title": "Mr.Hi Smart+ By everest",
+      "url": "https://www.ransomlook.io//group/everest",
+      "feed_id": "8f7111d2ef4127d67eb409b0965ee25171629448cd5785f190df381ad09e78b7",
+      "date": "Thu, 31 Dec 2026 04:15:19 GMT",
+      "detail": "0 posts Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T04:15:19+00:00"
+    },
+    {
+      "title": "health and life AG By everest",
+      "url": "https://www.ransomlook.io//group/everest",
+      "feed_id": "f3eafce2163379c8e29cb86bd4779b70eebd5a07203eaec341e1accb303f8c39",
+      "date": "Thu, 31 Dec 2026 04:15:18 GMT",
+      "detail": "2 posts - 1h Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T04:15:18+00:00"
+    },
+    {
+      "title": "Palm Beach County By wasp",
+      "url": "https://www.ransomlook.io//group/wasp",
+      "feed_id": "d6e0319ccde885e5f70b460101f07ca688397c9518382033a7132faff01c2e17",
+      "date": "Thu, 31 Dec 2026 03:40:28 GMT",
+      "detail": "Website: https://www.pbcgov.org | Posted: Dec 31, 2026 | Publication deadline Jan 14, 2027, 02:10 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2026-12-31T03:40:28+00:00"
+    },
+    {
+      "title": "N.A.B Accounting and Tax Services Texas USA (Access Code:SQKW6Z32) By nullset",
       "url": "https://www.ransomlook.io//group/nullset",
-      "feed_id": "1db0007748906b7e507ed058eab286168a15aaa0289d337f69fc7ac0f6b3b728",
-      "date": "Wed, 30 Dec 2026 23:15:34 GMT",
+      "feed_id": "67b7520020f96691076ffe3e5c20d432769f2d5a86c92823a71a204023175b29",
+      "date": "Thu, 31 Dec 2026 02:16:12 GMT",
       "detail": "N.A.B Accounting and Tax Services LLC \u2014 cpa / tax prep \u2014 Texas, USA Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-30T23:15:34+00:00"
-    },
-    {
-      "title": "Openly By cuckleaks",
-      "url": "https://www.ransomlook.io//group/cuckleaks",
-      "feed_id": "876054958f19eeaa5d8ae961f24c7c90705a58825a980327782c926fd3e256d2",
-      "date": "Wed, 30 Dec 2026 23:15:07 GMT",
-      "detail": "Openly is a Boston-based home insurance company founded in 2017 that offers homeowners policies through independent insurance agents. It is privately held and partners with unaffiliated insurers that underwrite its policies. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-30T23:15:07+00:00"
-    },
-    {
-      "title": "Sotheby's By cuckleaks",
-      "url": "https://www.ransomlook.io//group/cuckleaks",
-      "feed_id": "88ce0ede4d3a65107a60f2a0e21fd2b419facd59c5bc7aa9dcc61a654faae0ad",
-      "date": "Wed, 30 Dec 2026 23:15:06 GMT",
-      "detail": "Sotheby's is a British multinational corporation and one of the world's oldest and largest brokers of fine and decorative art, jewellery, and collectibles Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-30T23:15:06+00:00"
-    },
-    {
-      "title": "arnamarketing.com By brain cipher",
-      "url": "https://www.ransomlook.io//group/brain%20cipher",
-      "feed_id": "cfc7586e2f05a08fcc95b795900765e120c840a18576a37cf04d08edeb19a692",
-      "date": "Wed, 30 Dec 2026 21:15:08 GMT",
-      "detail": "ARNA MARKETING DATA BREACH. 1+ TB of healthcare operations data leaked including 160K+ PHI records, medical decision documents, employee salary history, client pricing for Aetna an... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de RansomLook",
-      "kind": "Ransomware claim / observation",
-      "source": "RansomLook",
-      "published": "2026-12-30T21:15:08+00:00"
-    },
-    {
-      "title": "arnamarketing.com (BrainCipher)",
-      "url": "https://cti.fyi/groups/BrainCipher.html",
-      "feed_id": "cc70cc56be85b0053dc54967bcac719e",
-      "date": "Wed, 30 Dec 2026 20:00:39 +0000",
-      "detail": "Threat Syndicate: BrainCipher Claimed Victim: arnamarketing.com Date Discovered: 2026-12-30 20:00:39.350976 Post URL: http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/arnamarketing-com Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-30T20:00:39+00:00"
-    },
-    {
-      "title": "US Conec (rhysida)",
-      "url": "https://cti.fyi/groups/rhysida.html",
-      "feed_id": "a776a59fcf6b4313e85c953b4c804936",
-      "date": "Wed, 30 Dec 2026 19:09:12 +0000",
-      "detail": "Threat Syndicate: rhysida Claimed Victim: US Conec Date Discovered: 2026-12-30 19:09:12.537967 Post URL: http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/#us-conec Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-30T19:09:12+00:00"
-    },
-    {
-      "title": "Intel (thegentlemen)",
-      "url": "https://cti.fyi/groups/thegentlemen.html",
-      "feed_id": "4a3ad4cce20883fc40120d1b1a53cf92",
-      "date": "Wed, 30 Dec 2026 18:12:30 +0000",
-      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Intel Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#intel Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-30T18:12:30+00:00"
-    },
-    {
-      "title": "NVIDIA (thegentlemen)",
-      "url": "https://cti.fyi/groups/thegentlemen.html",
-      "feed_id": "50dd908ff0a307dcd0e06b6af888f850",
-      "date": "Wed, 30 Dec 2026 18:12:30 +0000",
-      "detail": "Threat Syndicate: thegentlemen Claimed Victim: NVIDIA Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#nvidia Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-30T18:12:30+00:00"
-    },
-    {
-      "title": "Ecopetrol (thegentlemen)",
-      "url": "https://cti.fyi/groups/thegentlemen.html",
-      "feed_id": "74d22f6349a8242416887020b0e3a90e",
-      "date": "Wed, 30 Dec 2026 18:12:30 +0000",
-      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Ecopetrol Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#ecopetrol Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2026-12-30T18:12:30+00:00"
+      "published": "2026-12-31T02:16:12+00:00"
     }
   ],
   "sources": [
     {
       "source": "CISA KEV",
       "status": "OK",
-      "recent": 12,
+      "recent": 8,
       "shown": 5,
       "undated": 0
     },
@@ -434,15 +379,15 @@
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 38,
+      "recent": 34,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 16,
-      "shown": 5,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     }
   ]
