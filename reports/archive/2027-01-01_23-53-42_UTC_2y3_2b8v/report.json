@@ -1,0 +1,256 @@
+{
+  "generated": "2027-01-01T23:53:42.045968+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+      "date": "2026-12-31",
+      "kind": "Known exploitation / catalog addition",
+      "detail": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Catalog addition date is not the attack date.",
+      "detail_origin": "Cat\u00e1logo oficial CISA KEV",
+      "facts": {
+        "Fabricante": "Halo Service Solutions",
+        "Producto": "HaloPSA",
+        "Acci\u00f3n requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "Fecha l\u00edmite indicada por CISA": "2027-01-03",
+        "Uso conocido en ransomware": "Unknown",
+        "Notas de CISA": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306 ; https://www.usehalo.com/checking-for-a-halo2shell-exploit ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+      },
+      "source": "CISA KEV",
+      "published": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "feed_id": "https://isc.sans.edu/diary/rss/33666",
+      "date": "Fri, 01 Jan 2027 13:20:57 GMT",
+      "detail": "Introduction",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "SANS Internet Storm Center",
+      "published": "2027-01-01T13:20:57+00:00"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "date": "Fri, 01 Jan 2027 08:31:39 -0500",
+      "detail": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2027-01-01T13:31:39+00:00"
+    },
+    {
+      "title": "ISOGROUPE By payload",
+      "url": "https://www.ransomlook.io//group/payload",
+      "feed_id": "df628db3349386b680e0a5891688685832d120ccd870c12b5631a08d341b3238",
+      "date": "Fri, 01 Jan 2027 23:18:10 GMT",
+      "detail": "ISOGROUPE is a Luxembourg-based group of seven specialised companies providing services in construction, renovation, building maintenance, electrical works, cleaning, landscaping and visual communications. Based in Soleuvre, Luxembourg, the group employs over 200 people and offers integrated solutions for a wide range of projects. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-01T23:18:10+00:00"
+    },
+    {
+      "title": "RUMP STRAHLANLAGEN GmbH & Co. KG By payload",
+      "url": "https://www.ransomlook.io//group/payload",
+      "feed_id": "63efabba11c2416748b9d4983cded07de5ab330ac888df5398fd4cfba1666b14",
+      "date": "Fri, 01 Jan 2027 23:18:09 GMT",
+      "detail": "RUMP STRAHLANLAGEN GmbH & Co. KG is a German family-owned engineering company founded in 1969 and based in Salzkotten, Germany. The company specializes in the design and manufacture of industrial shot blasting equipment and systems for surface cleaning, finishing, and strengthening of metal components. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-01T23:18:09+00:00"
+    },
+    {
+      "title": "Springer GmbH By payload",
+      "url": "https://www.ransomlook.io//group/payload",
+      "feed_id": "fdd8eae763cda425ad0530f3da48d7a336a736f8de38361f034d31201e5efb00",
+      "date": "Fri, 01 Jan 2027 23:18:08 GMT",
+      "detail": "Springer GmbH is a German manufacturing and trading company specializing in the production and supply of stainless steel pipe fittings, flanges, bends, valves, and other industrial components. The company serves industrial clients and wholesale distributors across Europe, with production and warehousing facilities in Germany and ISO 9001:2015 certification. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-01T23:18:08+00:00"
+    },
+    {
+      "title": "Chartwell Law By paradox",
+      "url": "https://www.ransomlook.io//group/paradox",
+      "feed_id": "cb468e73ba6573883baf269211632e893c2f46eaf98417327355d4ebea505873",
+      "date": "Fri, 01 Jan 2027 23:18:07 GMT",
+      "detail": "No contact. Time wasted. Full publication. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-01T23:18:07+00:00"
+    },
+    {
+      "title": "rupp.edu.kh By kodot",
+      "url": "https://www.ransomlook.io//group/kodot",
+      "feed_id": "f2bcf2014910290386945f39734cab4f9511456fb2775ab42f2e08376e6b9ebb",
+      "date": "Fri, 01 Jan 2027 20:17:27 GMT",
+      "detail": "Royal University of Phnom Penh (RUPP), Cambodia's oldest and largest public university, established in 1960. It provides information about academic programs, admissions, scholarships, research, university news, and student services. The university offers undergraduate and postgraduate programs in science, engineering, education, humanities, social sciences, and foreign languages. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-01T20:17:27+00:00"
+    },
+    {
+      "title": "Mix Media Group, LLC (N0n)",
+      "url": "https://cti.fyi/groups/N0n.html",
+      "feed_id": "32a5743b895d0e7e07fcc90411f428e7",
+      "date": "Fri, 01 Jan 2027 23:00:00 +0000",
+      "detail": "Threat Syndicate: N0n Claimed Victim: Mix Media Group, LLC Date Published: 2027-01-01 23:00:00 Date Discovered: 2026-12-23 17:08:08.524390 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#mix-media-group-llc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-01T23:00:00+00:00"
+    },
+    {
+      "title": "Chartwell Law (Paradox)",
+      "url": "https://cti.fyi/groups/Paradox.html",
+      "feed_id": "013db357dba7dbe4b2c17b9d0df884f2",
+      "date": "Fri, 01 Jan 2027 22:06:48 +0000",
+      "detail": "Threat Syndicate: Paradox Claimed Victim: Chartwell Law Date Discovered: 2027-01-01 22:06:48.219238 Post URL: http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/post/y7hi7zds Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-01T22:06:48+00:00"
+    },
+    {
+      "title": "Sanlorenzoyacht.com (Appdealer customer records + Staff) (h4x0r LAaB)",
+      "url": "https://cti.fyi/groups/h4x0r LAaB.html",
+      "feed_id": "ba3ff44efe4c87923e8dca5a0c3a0ef5",
+      "date": "Fri, 01 Jan 2027 22:02:14 +0000",
+      "detail": "Threat Syndicate: h4x0r LAaB Claimed Victim: Sanlorenzoyacht.com (Appdealer customer records + Staff) Date Discovered: 2027-01-01 22:02:14.146838 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#sanlorenzoyachtcom-appdealer-customer-records-staff Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-01T22:02:14+00:00"
+    },
+    {
+      "title": "Y.CO (moodboard PII + gated inventory exposure) (h4x0r LAaB)",
+      "url": "https://cti.fyi/groups/h4x0r LAaB.html",
+      "feed_id": "7a101a256692da3dc815580de833f592",
+      "date": "Fri, 01 Jan 2027 22:02:14 +0000",
+      "detail": "Threat Syndicate: h4x0r LAaB Claimed Victim: Y.CO (moodboard PII + gated inventory exposure) Date Discovered: 2027-01-01 22:02:14.146838 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#yco-moodboard-pii-gated-inventory-exposure Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-01T22:02:14+00:00"
+    },
+    {
+      "title": "Burgess Yachts (h4x0r LAaB)",
+      "url": "https://cti.fyi/groups/h4x0r LAaB.html",
+      "feed_id": "9bc3533e6d302e174d74040ad0ac156c",
+      "date": "Fri, 01 Jan 2027 22:02:14 +0000",
+      "detail": "Threat Syndicate: h4x0r LAaB Claimed Victim: Burgess Yachts Date Discovered: 2027-01-01 22:02:14.146838 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#burgess-yachts Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-01T22:02:14+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 1,
+      "shown": 1,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 41,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 5,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
