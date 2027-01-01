@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T07:19:51.819023+00:00",
+  "generated": "2027-01-01T17:37:06.384831+00:00",
   "hours": 24,
   "items": [
     {
@@ -21,15 +21,15 @@
       "published": "2026-12-31T00:00:00+00:00"
     },
     {
-      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
-      "url": "https://isc.sans.edu/diary/rss/33664",
-      "feed_id": "https://isc.sans.edu/diary/rss/33664",
-      "date": "Thu, 31 Dec 2026 12:39:55 GMT",
-      "detail": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "feed_id": "https://isc.sans.edu/diary/rss/33666",
+      "date": "Fri, 01 Jan 2027 13:20:57 GMT",
+      "detail": "Introduction",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
       "source": "SANS Internet Storm Center",
-      "published": "2026-12-31T12:39:55+00:00"
+      "published": "2027-01-01T13:20:57+00:00"
     },
     {
       "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
@@ -43,15 +43,15 @@
       "published": "2026-12-31T20:00:00+00:00"
     },
     {
-      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
-      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
-      "feed_id": "https://unit42.paloaltonetworks.com/?p=194001",
-      "date": "Thu, 31 Dec 2026 15:00:31 +0000",
-      "detail": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "date": "Fri, 01 Jan 2027 08:31:39 -0500",
+      "detail": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
       "detail_origin": "Contenido publicado en el feed de la fuente",
       "kind": "Research / advisory",
-      "source": "Unit 42",
-      "published": "2026-12-31T15:00:31+00:00"
+      "source": "BleepingComputer",
+      "published": "2027-01-01T13:31:39+00:00"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -65,180 +65,103 @@
       "published": "2026-12-31T20:56:54+00:00"
     },
     {
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "date": "Thu, 31 Dec 2026 11:14:11 -0500",
-      "detail": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-31T16:14:11+00:00"
-    },
-    {
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "date": "Thu, 31 Dec 2026 10:49:47 -0500",
-      "detail": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-31T15:49:47+00:00"
-    },
-    {
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "date": "Thu, 31 Dec 2026 09:45:30 -0500",
-      "detail": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-31T14:45:30+00:00"
-    },
-    {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "feed_id": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "date": "Thu, 31 Dec 2026 03:15:23 -0500",
-      "detail": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "BleepingComputer",
-      "published": "2026-12-31T08:15:23+00:00"
-    },
-    {
-      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
-      "feed_id": "https://www.securityweek.com/?p=51799",
-      "date": "Thu, 31 Dec 2026 10:47:21 +0000",
-      "detail": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-31T10:47:21+00:00"
-    },
-    {
-      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
-      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
-      "feed_id": "https://www.securityweek.com/?p=51796",
-      "date": "Thu, 31 Dec 2026 10:30:44 +0000",
-      "detail": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-31T10:30:44+00:00"
-    },
-    {
-      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
-      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
-      "feed_id": "https://www.securityweek.com/?p=51793",
-      "date": "Thu, 31 Dec 2026 10:11:07 +0000",
-      "detail": "Hackers compromised two employee accounts and used them to copy customer information from Zoho\u2019s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-31T10:11:07+00:00"
-    },
-    {
-      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
-      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
-      "feed_id": "https://www.securityweek.com/?p=51790",
-      "date": "Thu, 31 Dec 2026 08:33:19 +0000",
-      "detail": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
-      "detail_origin": "Contenido publicado en el feed de la fuente",
-      "kind": "Research / advisory",
-      "source": "SecurityWeek",
-      "published": "2026-12-31T08:33:19+00:00"
-    },
-    {
-      "title": "FPM Heat Treating By anubis",
-      "url": "https://www.ransomlook.io//group/anubis",
-      "feed_id": "20742bf7186fdbb7834a4b6c1e6a2a6426530b870c299e2c30af1a1c7e0ab931",
-      "date": "Fri, 01 Jan 2027 06:20:36 GMT",
-      "detail": "Too hot to handle. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "islandsmilesdental.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "6f33d86cd98e87b245638c5c1a5fe9db3157708820508b7b3448a9c272966f12",
+      "date": "Fri, 01 Jan 2027 17:18:41 GMT",
+      "detail": "Island Smiles Dental Care Where Your Smile Becomes Our Passion! At Island Smiles Dental Care, we d... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2027-01-01T06:20:36+00:00"
+      "published": "2027-01-01T17:18:41+00:00"
     },
     {
-      "title": "Volvo Car Retail Solutions (TACDIS) By wasp",
-      "url": "https://www.ransomlook.io//group/wasp",
-      "feed_id": "821cec9cd480fd59909aac4c4e8571ad11abf2a9a5c959add3cb465aa2fd818c",
-      "date": "Fri, 01 Jan 2027 01:40:16 GMT",
-      "detail": "Website: https://www.volvocarretailsolutions.com | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 00:17 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "tokengroup.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "418d4eaaaf9fefc82342b76c86b1b53d264bd3f8cbe03223ba43d8865fb57b24",
+      "date": "Fri, 01 Jan 2027 17:18:39 GMT",
+      "detail": "Wuhu Token Sciences Co. Ltd, founded in 2000 and headquartered in Wuhu, Anhui, China, is a publicly... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2027-01-01T01:40:16+00:00"
+      "published": "2027-01-01T17:18:39+00:00"
     },
     {
-      "title": "Cabrini Health By wasp",
-      "url": "https://www.ransomlook.io//group/wasp",
-      "feed_id": "ef3aaa278c9cfabb9f573e63aa6312d403de5a04774a29f4e07bd91d3563230b",
-      "date": "Fri, 01 Jan 2027 01:40:13 GMT",
-      "detail": "Website: https://www.cabrini.com.au | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 00:17 UTC Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "posteitaliane.it By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "d916339e175f0887bbdbde01f0f14954da0607ad490e9588de910f0973890238",
+      "date": "Fri, 01 Jan 2027 17:18:38 GMT",
+      "detail": "Poste Italiane is an integrated omni-channel services platform headquartered in Rome. Listed on the... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2027-01-01T01:40:13+00:00"
+      "published": "2027-01-01T17:18:38+00:00"
     },
     {
-      "title": "Stryker By whitearmor",
-      "url": "https://www.ransomlook.io//group/whitearmor",
-      "feed_id": "6d283dfe7697ff1a953abb2efc22d102c221e56477a8b0574b9d36921df70491",
-      "date": "Thu, 31 Dec 2026 23:16:24 GMT",
-      "detail": "Stryker is a Fortune 500 American medical technology company \u2014 the world's largest orthopaedic implant maker alongside surgical equipment, neurovascular devices, and hospital communication systems (Vocera). It employs 56,000 people and sells to hospitals and surgeons in over 100 countries. We hold Stryker's medical device and hospital infrastructure data: 62,864 SmartMedic ICU device records (serial numbers, bed assignments, hospital IDs, connection status), 1,722 PIPA audit records, 5,470 AEM DAM assets (19GB), Supabase project databases (inventory systems with connection strings), plus a full attack-surface map \u2014 3,936 subdomains, 797 live hosts, hardcoded SAP/Mule production credentials in their storefront JS, and 30 verified employee emails including the CEO and CFO. Hardcoded APIM keys, dangling subdomain takeovers, and exposed clinical platforms (SurgiCount, LIFENET, Device Manager, Image Store). Our demand is $15,000,000 in BTC. Instructions to follow by email. If you do not receive them, our contact information can be found bellow. Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "elmobadara.com By lockbit5",
+      "url": "https://www.ransomlook.io//group/lockbit5",
+      "feed_id": "226db57b6dc17220f6423ba780a49782bd478280cb02e86d74ca51719eb530a6",
+      "date": "Fri, 01 Jan 2027 17:18:37 GMT",
+      "detail": "Elmobadara is a friendly nonprofit organization that helps small business owners in Egypt turn their... Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-31T23:16:24+00:00"
+      "published": "2027-01-01T17:18:37+00:00"
     },
     {
-      "title": "Lockton By whitearmor",
-      "url": "https://www.ransomlook.io//group/whitearmor",
-      "feed_id": "ecda8022e76147978c3abe49ad8495c84344fe245f8907427674802ae5651563",
-      "date": "Thu, 31 Dec 2026 22:15:35 GMT",
-      "detail": "Lockton is the world's largest privately held insurance broker \u2014 family-owned, headquartered in Kansas City, with 140+ offices globally. It places commercial, employee benefits, and personal lines coverage without underwriting risk itself; revenue comes from brokerage fees and consulting. We hold Lockton's policyholder and corporate data: 701 automobile insurance ID cards harvested from their pdfnet/AutoKey API via 36,662 VIN probes (policy IDs, transaction tokens, named insureds), 36,695 Algolia records including 1,512 employee profiles with names/titles/offices, 8,354 Bynder brand assets including private DAM files, 618 CDX financial and board documents, plus misc configs. 30GB. Our demand is $15,000,000 in BTC. Instructions to follow by email. If you do not receive them, our contact information can be found below: Session: 0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67 Email: whitearmorrxd@proton.me Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "4633517D196712BB By redpipe",
+      "url": "https://www.ransomlook.io//group/redpipe",
+      "feed_id": "857e186b424752309ab53b46800dc654e9c6759c40777b289479076bd8125a41",
+      "date": "Fri, 01 Jan 2027 15:29:32 GMT",
+      "detail": "4633517D196712BB \u00b7 Unknown Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de RansomLook",
       "kind": "Ransomware claim / observation",
       "source": "RansomLook",
-      "published": "2026-12-31T22:15:35+00:00"
+      "published": "2027-01-01T15:29:32+00:00"
     },
     {
-      "title": "CNY Fertility (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "82e7793a60e944c0c66f2371751bcf17",
-      "date": "Fri, 01 Jan 2027 07:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: CNY Fertility Date Published: 2027-01-01 07:00:00 Date Discovered: 2026-12-16 16:08:56.490716 Post URL: https://2027-dataleaks.at/leak/cnyfertility Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "Springer GmbH (payload)",
+      "url": "https://cti.fyi/groups/payload.html",
+      "feed_id": "2cc343062cf7e909e25f6e8c4a511a22",
+      "date": "Fri, 01 Jan 2027 13:09:37 +0000",
+      "detail": "Threat Syndicate: payload Claimed Victim: Springer GmbH Date Discovered: 2027-01-01 13:09:37.119801 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/b5a5e113-04c5-4749-b931-a341661ab734 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2027-01-01T07:00:00+00:00"
+      "published": "2027-01-01T13:09:37+00:00"
     },
     {
-      "title": "adpconsulting.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "1925a1b5f0806fd4e51e972ffc742005",
-      "date": "Fri, 01 Jan 2027 07:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: adpconsulting.com Date Published: 2027-01-01 07:00:00 Date Discovered: 2026-12-21 15:09:39.632300 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/adpconsulting Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "RUMP STRAHLANLAGEN GmbH & Co. KG (payload)",
+      "url": "https://cti.fyi/groups/payload.html",
+      "feed_id": "e4d3bd4d6d66b63ee982b798c4997f39",
+      "date": "Fri, 01 Jan 2027 13:09:37 +0000",
+      "detail": "Threat Syndicate: payload Claimed Victim: RUMP STRAHLANLAGEN GmbH & Co. KG Date Discovered: 2027-01-01 13:09:37.119801 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/4cd1aed7-9fb0-4a77-9fbe-4d16faf214ad Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2027-01-01T07:00:00+00:00"
+      "published": "2027-01-01T13:09:37+00:00"
     },
     {
-      "title": "accace.com (2027 Dataleaks)",
-      "url": "https://cti.fyi/groups/2027 Dataleaks.html",
-      "feed_id": "ed8ddf15b6032fead661297af48bdea0",
-      "date": "Fri, 01 Jan 2027 07:00:00 +0000",
-      "detail": "Threat Syndicate: 2027 Dataleaks Claimed Victim: accace.com Date Published: 2027-01-01 07:00:00 Date Discovered: 2026-12-21 15:09:39.632300 Post URL: http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion/leak/accacecom Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "title": "ISOGROUPE (payload)",
+      "url": "https://cti.fyi/groups/payload.html",
+      "feed_id": "6fb72a99ae0ab2b2ba96eecb8a3ae5cd",
+      "date": "Fri, 01 Jan 2027 13:09:37 +0000",
+      "detail": "Threat Syndicate: payload Claimed Victim: ISOGROUPE Date Discovered: 2027-01-01 13:09:37.119801 Post URL: http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion/posts/1dc536de-7442-4d31-9642-56dfada9c947 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
       "detail_origin": "Feed oficial de CTI.fyi",
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
-      "published": "2027-01-01T07:00:00+00:00"
+      "published": "2027-01-01T13:09:37+00:00"
+    },
+    {
+      "title": "T** (Paradox)",
+      "url": "https://cti.fyi/groups/Paradox.html",
+      "feed_id": "0831dbb7c25c8917ec1c3c3d347eee8a",
+      "date": "Fri, 01 Jan 2027 10:08:27 +0000",
+      "detail": "Threat Syndicate: Paradox Claimed Victim: T** Date Updated (Revisited): 2027-01-01 15:07:07 Date Discovered: 2027-01-01 10:08:27.764417 Post URL: http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/#t Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-01T10:08:27+00:00"
     },
     {
       "title": "DFD Russell Medical (incransom)",
@@ -250,17 +173,6 @@
       "kind": "Ransomware claim / observation",
       "source": "CTI.fyi",
       "published": "2027-01-01T06:53:00+00:00"
-    },
-    {
-      "title": "FPM Heat Treating (anubis)",
-      "url": "https://cti.fyi/groups/anubis.html",
-      "feed_id": "c6da3695216232845db39cdf96b72f52",
-      "date": "Fri, 01 Jan 2027 06:03:36 +0000",
-      "detail": "Threat Syndicate: anubis Claimed Victim: FPM Heat Treating Date Discovered: 2027-01-01 06:03:36.507395 Post URL: http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/2qaHSwjr77uKbVxH1Nn6SNfJr6lrTivRkRqF1YlAIJHNSdMU59EOlM7grQTCSKlh0nuNQGwKji2dq5gjTmRjNyMDFIbGdk Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
-      "detail_origin": "Feed oficial de CTI.fyi",
-      "kind": "Ransomware claim / observation",
-      "source": "CTI.fyi",
-      "published": "2027-01-01T06:03:36+00:00"
     }
   ],
   "sources": [
@@ -309,8 +221,8 @@
     {
       "source": "Unit 42",
       "status": "OK",
-      "recent": 1,
-      "shown": 1,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
@@ -337,28 +249,28 @@
     {
       "source": "BleepingComputer",
       "status": "OK",
-      "recent": 5,
-      "shown": 5,
+      "recent": 2,
+      "shown": 2,
       "undated": 0
     },
     {
       "source": "SecurityWeek",
       "status": "OK",
-      "recent": 4,
-      "shown": 4,
+      "recent": 0,
+      "shown": 0,
       "undated": 0
     },
     {
       "source": "RansomLook",
       "status": "OK",
-      "recent": 32,
+      "recent": 50,
       "shown": 5,
       "undated": 0
     },
     {
       "source": "CTI.fyi",
       "status": "OK",
-      "recent": 11,
+      "recent": 19,
       "shown": 5,
       "undated": 0
     }
