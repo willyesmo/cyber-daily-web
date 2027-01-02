@@ -1,19 +1,37 @@
-CYBER DAILY — 2027-01-02 06:50 UTC
+CYBER DAILY — 2027-01-02 16:27 UTC
 Publication window: last 24 hours (day precision for CISA KEV).
 12 entries selected. Feed excerpts, not full-article or AI analysis.
 Publication dates do not establish when an attack occurred. Research may describe older events.
 
-Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)
-SANS Internet Storm Center | Research / advisory | 2027-01-01T13:20:57+00:00
-Introduction
+Roblox warns of malicious games that can hack players' Windows PCs
+BleepingComputer | Research / advisory | 2027-01-02T16:04:44+00:00
+Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]
 CVEs: Not stated in feed
-https://isc.sans.edu/diary/rss/33666
+https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/
 
-New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
-BleepingComputer | Research / advisory | 2027-01-01T13:31:39+00:00
-A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]
+The biggest cybersecurity and cyberattack stories of 2026
+BleepingComputer | Research / advisory | 2027-01-02T15:11:21+00:00
+2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]
 CVEs: Not stated in feed
-https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/
+
+The Evaluation Company By shiba
+RansomLook | Ransomware claim / observation | 2027-01-02T16:21:33+00:00
+Credential evaluation / relocation services - United States of America Founded in 1982, based in New York City, New York, The Evaluation Company human expertise and industry-leading technology to provide credential evaluations, expert opinions, and verifications that unlock opportunities around the world Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/shiba
+
+ne***al By redpipe
+RansomLook | Ransomware claim / observation | 2027-01-02T10:17:23+00:00
+46A969F8CEC6EBC1 · Unknown Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/redpipe
+
+MarineMax.com & Boatyard.com | PII exposure By h4x0r laab
+RansomLook | Ransomware claim / observation | 2027-01-02T08:17:20+00:00
+Status: EXPOSED Domain: marinemax.com Sector: Marine retail & marine SaaS — Oldsmar / Fort Lauderdale, FL (USA) Affected individuals: ~360* Records exposed: 543 Data categories: 6 Geographic scope: US · CA · +7 Data period: N/D Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+CVEs: Not stated in feed
+https://www.ransomlook.io//group/h4x0r%20laab
 
 Clayton Homes By whitearmor
 RansomLook | Ransomware claim / observation | 2027-01-02T03:18:25+00:00
@@ -27,58 +45,40 @@ GreenFi is a climate-focused financial technology company offering checking, sav
 CVEs: Not stated in feed
 https://www.ransomlook.io//group/cuckleaks
 
-Movement Mortgage By the gentlemen
-RansomLook | Ransomware claim / observation | 2027-01-02T02:00:49+00:00
-movement.com Revenue $1.8 Billion. We have taken critical 242215 files/324GB DATA! Movement Mortgage, LLC of Indian Land, SC, founded in 2008 by Casey Crawford, who remains CEO, is a top-10 US retail mortgage lender (NMLS 39179) with more than 3,500 employees and 775-plus locations; Steve Smith is president and CFO. In 2025 it funded $20.4bn for 59,914 families, about $19.9bn and 57,781 loans on HMDA data, and carries a servicing portfolio of some $61-67bn. Scotsman Guide ranks it 10th overall and 7th in retail, J.D. Power placed it 5th for customer satisfaction, and it is the top lender in Washington state. As an Impact Lender it gives 40-50% of profits to the Movement Foundation, which has received $409m since 2012 and funds six Movement Schools; the Foundation is its largest shareholder. Official Tox ID for negotiations with this company: 1E05FCA5DBD32D0DB33A9F6****************************E9C681FB56B0025320714E4243 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+ABIOMED (thegentlemen)
+CTI.fyi | Ransomware claim / observation | 2027-01-02T02:35:10+00:00
+Threat Syndicate: thegentlemen Claimed Victim: ABIOMED Date Published: 2027-01-02 02:35:10 Date Updated (Revisited): 2027-01-02 14:09:18 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#abiomed Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/the%20gentlemen
+https://cti.fyi/groups/thegentlemen.html
 
-Sovos By whitearmor
-RansomLook | Ransomware claim / observation | 2027-01-02T01:18:40+00:00
-Sovos is a global tax compliance and regulatory technology (RegTech) company that provides cloud-based software to help businesses automate tax calculations, e-invoicing, tax reporting and regulatory compliance. Operating across approximately 200 countries, Sovos serves multinational corporations and large enterprises, helping them navigate complex and evolving tax regulations while reducing compliance risks and administrative costs. We hold ~26.5M records: SAF-T production data across 118 orgs (114 active) and 2,275 projects — 24,405,348 useful PII rows with names, tax IDs, emails, phones and addresses — plus 2,126,443 insured rows from IPT bordereaux and attachments, the SCI/Salesforce directory, developer-portal API keys for 16 EMEA production products, Belgian and ES/PT/DE tax returns, and a 600-user Zendesk dump. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Diamonds Factory (thegentlemen)
+CTI.fyi | Ransomware claim / observation | 2027-01-02T02:34:58+00:00
+Threat Syndicate: thegentlemen Claimed Victim: Diamonds Factory Date Published: 2027-01-02 02:34:58 Date Updated (Revisited): 2027-01-02 14:09:18 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#diamonds-factory Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/whitearmor
+https://cti.fyi/groups/thegentlemen.html
 
-Burgess Yachts By h4x0r laab
-RansomLook | Ransomware claim / observation | 2027-01-02T00:18:02+00:00
-Status: NOT YET EXPOSED - DISCLOSURE STRATEGY IN PROGRESS Deadline: 2027-01-08T21:26:53+01:00 Domain: burgessyachts.com Sector: Luxury Superyacht Services — London (United Kingdom) Affected individuals: ~155,964* Records exposed: 575,946 Data categories: 9 Geographic scope: US · UK · FR · 200+ countries Data period: 2007–2026 Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Vale (thegentlemen)
+CTI.fyi | Ransomware claim / observation | 2027-01-02T02:34:07+00:00
+Threat Syndicate: thegentlemen Claimed Victim: Vale Date Published: 2027-01-02 02:34:07 Date Updated (Revisited): 2027-01-02 14:09:14 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#vale Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://www.ransomlook.io//group/h4x0r%20laab
+https://cti.fyi/groups/thegentlemen.html
 
-GreenFi (CuckLeaks)
-CTI.fyi | Ransomware claim / observation | 2027-01-02T02:05:33+00:00
-Threat Syndicate: CuckLeaks Claimed Victim: GreenFi Date Discovered: 2027-01-02 02:05:33.845013 Post URL: http://sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion/#greenfi Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Cemex (thegentlemen)
+CTI.fyi | Ransomware claim / observation | 2027-01-02T02:33:55+00:00
+Threat Syndicate: thegentlemen Claimed Victim: Cemex Date Published: 2027-01-02 02:33:55 Date Updated (Revisited): 2027-01-02 14:09:14 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#cemex Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/CuckLeaks.html
+https://cti.fyi/groups/thegentlemen.html
 
-Openly (CuckLeaks)
-CTI.fyi | Ransomware claim / observation | 2027-01-01T23:42:33+00:00
-Threat Syndicate: CuckLeaks Claimed Victim: Openly Date Published: 2027-01-01 23:42:33 Date Discovered: 2026-12-31 18:06:36.895508 Post URL: http://sdc3xmlcg3ujxmfgfsora3bm2z7ofjmyj37eeao3mbzgvepcpcnp3cad.onion/#openly Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
+Coca-Cola (thegentlemen)
+CTI.fyi | Ransomware claim / observation | 2027-01-02T02:33:39+00:00
+Threat Syndicate: thegentlemen Claimed Victim: Coca-Cola Date Published: 2027-01-02 02:33:39 Date Updated (Revisited): 2027-01-02 14:09:14 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#coca-cola Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
 CVEs: Not stated in feed
-https://cti.fyi/groups/CuckLeaks.html
-
-Mix Media Group, LLC (N0n)
-CTI.fyi | Ransomware claim / observation | 2027-01-01T23:00:00+00:00
-Threat Syndicate: N0n Claimed Victim: Mix Media Group, LLC Date Published: 2027-01-01 23:00:00 Date Discovered: 2026-12-23 17:08:08.524390 Post URL: http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion/#mix-media-group-llc Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/N0n.html
-
-Chartwell Law (Paradox)
-CTI.fyi | Ransomware claim / observation | 2027-01-01T22:06:48+00:00
-Threat Syndicate: Paradox Claimed Victim: Chartwell Law Date Discovered: 2027-01-01 22:06:48.219238 Post URL: http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion/post/y7hi7zds Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/Paradox.html
-
-Sanlorenzoyacht.com (Appdealer customer records + Staff) (h4x0r LAaB)
-CTI.fyi | Ransomware claim / observation | 2027-01-01T22:02:14+00:00
-Threat Syndicate: h4x0r LAaB Claimed Victim: Sanlorenzoyacht.com (Appdealer customer records + Staff) Date Discovered: 2027-01-01 22:02:14.146838 Post URL: http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion/#sanlorenzoyachtcom-appdealer-customer-records-staff Ransomware group claim; not independently verified. The observation/publication date is not the attack date.
-CVEs: Not stated in feed
-https://cti.fyi/groups/h4x0r LAaB.html
+https://cti.fyi/groups/thegentlemen.html
 
 SOURCE COVERAGE
 CISA KEV: OK; recent=0; shown=0; undated excluded=0
 MalwareBazaar: NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required; recent=0; shown=0; undated excluded=0
-SANS Internet Storm Center: OK; recent=1; shown=1; undated excluded=0
+SANS Internet Storm Center: OK; recent=0; shown=0; undated excluded=0
 Cisco Talos: OK; recent=0; shown=0; undated excluded=0
 Microsoft Security: OK; recent=0; shown=0; undated excluded=0
 Google Threat Intelligence: OK; recent=0; shown=0; undated excluded=0
@@ -86,7 +86,7 @@ Unit 42: OK; recent=0; shown=0; undated excluded=0
 Securelist: OK; recent=0; shown=0; undated excluded=0
 ESET WeLiveSecurity: OK; recent=0; shown=0; undated excluded=0
 Sophos: FAILED: TimeoutError; recent=0; shown=0; undated excluded=0
-BleepingComputer: OK; recent=1; shown=1; undated excluded=0
+BleepingComputer: OK; recent=2; shown=2; undated excluded=0
 SecurityWeek: OK; recent=0; shown=0; undated excluded=0
-RansomLook: OK; recent=45; shown=5; undated excluded=0
-CTI.fyi: OK; recent=7; shown=5; undated excluded=0
+RansomLook: OK; recent=21; shown=5; undated excluded=0
+CTI.fyi: OK; recent=14; shown=5; undated excluded=0

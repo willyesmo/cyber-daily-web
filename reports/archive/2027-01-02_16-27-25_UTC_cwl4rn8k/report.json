@@ -1,0 +1,238 @@
+{
+  "generated": "2027-01-02T16:27:25.580716+00:00",
+  "hours": 24,
+  "items": [
+    {
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "date": "Sat, 02 Jan 2027 11:04:44 -0500",
+      "detail": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2027-01-02T16:04:44+00:00"
+    },
+    {
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "feed_id": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "date": "Sat, 02 Jan 2027 10:11:21 -0500",
+      "detail": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]",
+      "detail_origin": "Contenido publicado en el feed de la fuente",
+      "kind": "Research / advisory",
+      "source": "BleepingComputer",
+      "published": "2027-01-02T15:11:21+00:00"
+    },
+    {
+      "title": "The Evaluation Company By shiba",
+      "url": "https://www.ransomlook.io//group/shiba",
+      "feed_id": "c13d5b0b597793094187d58060a03faffb30fc37421208fecfa58de158a4b601",
+      "date": "Sat, 02 Jan 2027 16:21:33 GMT",
+      "detail": "Credential evaluation / relocation services - United States of America Founded in 1982, based in New York City, New York, The Evaluation Company human expertise and industry-leading technology to provide credential evaluations, expert opinions, and verifications that unlock opportunities around the world Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-02T16:21:33+00:00"
+    },
+    {
+      "title": "ne***al By redpipe",
+      "url": "https://www.ransomlook.io//group/redpipe",
+      "feed_id": "076faab0cf5f7e957d8ab79bdf61a5c1bcfafa66ff3c5893aa1a392c5aa16f53",
+      "date": "Sat, 02 Jan 2027 10:17:23 GMT",
+      "detail": "46A969F8CEC6EBC1 \u00b7 Unknown Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-02T10:17:23+00:00"
+    },
+    {
+      "title": "MarineMax.com & Boatyard.com | PII exposure By h4x0r laab",
+      "url": "https://www.ransomlook.io//group/h4x0r%20laab",
+      "feed_id": "95a0d2fce0c86cee47254044d07021df18dc388c6834eb019357469f7b5d7a16",
+      "date": "Sat, 02 Jan 2027 08:17:20 GMT",
+      "detail": "Status: EXPOSED Domain: marinemax.com Sector: Marine retail & marine SaaS \u2014 Oldsmar / Fort Lauderdale, FL (USA) Affected individuals: ~360* Records exposed: 543 Data categories: 6 Geographic scope: US \u00b7 CA \u00b7 +7 Data period: N/D Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-02T08:17:20+00:00"
+    },
+    {
+      "title": "Clayton Homes By whitearmor",
+      "url": "https://www.ransomlook.io//group/whitearmor",
+      "feed_id": "6280fc0ab13e2c4d415e6779cffecfdf110a01050f42cf541bb1aaf2ff63ba96",
+      "date": "Sat, 02 Jan 2027 03:18:25 GMT",
+      "detail": "Clayton Homes is a leading American homebuilding company specializing in manufactured, modular, and site-built homes. Founded in 1956, the company focuses on providing affordable, high-quality housing with customizable designs and modern features. Clayton Homes is committed to making homeownership more accessible through innovative construction methods, customer-focused services, and a wide range of housing solutions. What we currently hold includes the following tables : employees_directory,worker_records,org_chart,sharepoint_compliance which contains ~15.4K rows of employee records, and 15,444 unique private identifiable information (PII) of your employees. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-02T03:18:25+00:00"
+    },
+    {
+      "title": "GreenFi By cuckleaks",
+      "url": "https://www.ransomlook.io//group/cuckleaks",
+      "feed_id": "7fa3803a25438a24a377aa55133731e5f3bffc802bed45eea54a246cc4079116",
+      "date": "Sat, 02 Jan 2027 03:17:57 GMT",
+      "detail": "GreenFi is a climate-focused financial technology company offering checking, savings, and debit card services through Coastal Community Bank, an FDIC-member bank. Its features include cash back, optional purchase round-ups for tree planting, and savings interest; rates and terms can change. Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de RansomLook",
+      "kind": "Ransomware claim / observation",
+      "source": "RansomLook",
+      "published": "2027-01-02T03:17:57+00:00"
+    },
+    {
+      "title": "ABIOMED (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "81ec6618a64c04cc43fedfabaf43edf0",
+      "date": "Sat, 02 Jan 2027 02:35:10 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: ABIOMED Date Published: 2027-01-02 02:35:10 Date Updated (Revisited): 2027-01-02 14:09:18 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#abiomed Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-02T02:35:10+00:00"
+    },
+    {
+      "title": "Diamonds Factory (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "80dd9ca57d1f4a70830e2887cf42f37d",
+      "date": "Sat, 02 Jan 2027 02:34:58 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Diamonds Factory Date Published: 2027-01-02 02:34:58 Date Updated (Revisited): 2027-01-02 14:09:18 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#diamonds-factory Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-02T02:34:58+00:00"
+    },
+    {
+      "title": "Vale (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "036d029e1a92260074eea8d8b22aeceb",
+      "date": "Sat, 02 Jan 2027 02:34:07 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Vale Date Published: 2027-01-02 02:34:07 Date Updated (Revisited): 2027-01-02 14:09:14 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#vale Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-02T02:34:07+00:00"
+    },
+    {
+      "title": "Cemex (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "c86ec891d5c2a792464b5ce8ee236846",
+      "date": "Sat, 02 Jan 2027 02:33:55 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Cemex Date Published: 2027-01-02 02:33:55 Date Updated (Revisited): 2027-01-02 14:09:14 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#cemex Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-02T02:33:55+00:00"
+    },
+    {
+      "title": "Coca-Cola (thegentlemen)",
+      "url": "https://cti.fyi/groups/thegentlemen.html",
+      "feed_id": "e45aa3ec64cf1adc81ef508f1d3c3875",
+      "date": "Sat, 02 Jan 2027 02:33:39 +0000",
+      "detail": "Threat Syndicate: thegentlemen Claimed Victim: Coca-Cola Date Published: 2027-01-02 02:33:39 Date Updated (Revisited): 2027-01-02 14:09:14 Date Discovered: 2026-12-30 18:12:30.156803 Post URL: http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#coca-cola Ransomware group claim; not independently verified. The observation/publication date is not the attack date.",
+      "detail_origin": "Feed oficial de CTI.fyi",
+      "kind": "Ransomware claim / observation",
+      "source": "CTI.fyi",
+      "published": "2027-01-02T02:33:39+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "CISA KEV",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "MalwareBazaar",
+      "status": "NOT CONFIGURED: MALWAREBAZAAR_AUTH_KEY required",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Cisco Talos",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Microsoft Security",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Unit 42",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Securelist",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "Sophos",
+      "status": "FAILED: TimeoutError",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "BleepingComputer",
+      "status": "OK",
+      "recent": 2,
+      "shown": 2,
+      "undated": 0
+    },
+    {
+      "source": "SecurityWeek",
+      "status": "OK",
+      "recent": 0,
+      "shown": 0,
+      "undated": 0
+    },
+    {
+      "source": "RansomLook",
+      "status": "OK",
+      "recent": 21,
+      "shown": 5,
+      "undated": 0
+    },
+    {
+      "source": "CTI.fyi",
+      "status": "OK",
+      "recent": 14,
+      "shown": 5,
+      "undated": 0
+    }
+  ]
+}
